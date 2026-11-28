@@ -1,10 +1,11 @@
 :type: person
+:card_ref: pappus:index
 :death_year: 350
 :death_label: 350
 :lifespan: c. 290–350 AD
 :site_url: https://geometor.github.io/pappus/
 :github_url: https://github.com/geometor/pappus
-:excerpt: Original Name / Form: Πάππος ὁ Ἀλεξανδρεύς*
+:description: Author of the Mathematical Collection (Synagoge), preserver of the 13 Archimedean Solids
 
 .. _person-pappus:
 

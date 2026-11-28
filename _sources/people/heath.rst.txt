@@ -1,8 +1,9 @@
 :type: person
+:card_ref: catalog:people/heath
 :death_year: 1940
 :death_label: 1940
 :lifespan: 1861–1940
-:excerpt: Original Name / Form: Thomas Little Heath*
+:description: Editor & translator of The Works of Archimedes (1897) and The Method (1912)
 
 .. _person-heath:
 

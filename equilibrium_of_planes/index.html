@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
@@ -94,7 +94,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane">
+    <article class="book-layout book-reading-pane" data-pagename="equilibrium_of_planes/index" data-outline-src="outline-data.js" data-outline-url="outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -106,13 +106,17 @@
             <a class="book-nav-btn" href="../quadrature_of_the_parabola/prop_24.html" title="Proposition 24: Pure Geometric Quadrature of the Parabola (4/3 ΔABC)">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <strong class="book-track-item is-active" aria-current="page">Overview</strong>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="summary.html">Summary</a>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="notes.html">Notes</a>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="postulates.html" title="Book I: Axiomatic Statics &amp; Postulates 1–7"><span class="nav-label">Next</span> &rarr;</a>
@@ -122,138 +126,342 @@
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="on-the-equilibrium-of-planes">
         <span id="unit-equilibrium-of-planes-en"></span><span id="works-equilibrium-of-planes"></span><h1>On the Equilibrium of Planes<a class="headerlink" href="#on-the-equilibrium-of-planes" title="Link to this heading">¶</a></h1>
-        <p class="rubric"><em>De Planorum Aequilibriis</em>, Books I &amp; II — <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (ed. <a class="person-ref" id="occ-person-heath-1" href="../people/heath.html#person-heath" data-person="heath" title="Sir Thomas Little Heath (1861–1940) — Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">T. L. Heath</a>, 1897, pp. 189–220; <a class="person-ref" id="occ-person-heiberg-1" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">J. L. Heiberg</a>, Vol. II, pp. 142–241)</p>
+        <p class="rubric"><em>De Planorum Aequilibriis</em>, Books I &amp; II — <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (ed. <a class="person-ref" id="occ-person-heath-1" href="../people/heath.html" data-person="heath" title="Sir Thomas Little Heath (1861–1940): Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">T. L. Heath</a>, 1897, pp. 189–220; <a class="person-ref" id="occ-person-heiberg-1" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">J. L. Heiberg</a>, Vol. II, pp. 142–241)</p>
         <div class="admonition note">
         <p class="admonition-title">Note</p>
-        <p><strong>Edition Track (English)</strong>: Public-domain translation from <a class="citation-ref" id="occ-cite-heath-1897-1" href="../bibliography.html#cite-heath-1897" data-cite="heath:1897" title="Archimedes of Syracuse (ed. &amp; trans. T. L. Heath) — The Works of Archimedes, edited in modern notation with introductory chapters (Cambridge: At the University Press, 1897 (clxxxvi + 326 pp.))">heath:1897</a> (pp. 189–220), verified against 300 DPI scans of Heath (1897) and collated with <a class="person-ref" id="occ-person-heiberg-2" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Heiberg's</a> critical Syracusan Doric text (<a class="citation-ref" id="occ-cite-heiberg-1881-1" href="../bibliography.html#cite-heiberg-1881" data-cite="heiberg:1881" title="Archimedes of Syracuse (ed. Johan Ludvig Heiberg) — Archimedis Opera Omnia cum commentariis Eutocii, Vol. II (Leipzig: B. G. Teubner, 1881 (2nd rev. ed. 1913))">heiberg:1881</a>, Vol. II, pp. 142–241). Switch tracks above for the <strong>Summary</strong> or <strong>Notes</strong>.</p>
+        <p><strong>Edition Track (English)</strong>: Public-domain translation from <a class="citation-ref" id="occ-cite-heath-1897-1" href="../bibliography.html#cite-heath-1897" data-cite="heath:1897" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">heath:1897</a> (pp. 189–220), verified against 300 DPI scans of Heath (1897) and collated with <a class="person-ref" id="occ-person-heiberg-2" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Heiberg's</a> critical Syracusan Doric text (<a class="citation-ref" id="occ-cite-heiberg-1881-1" href="../bibliography.html#cite-heiberg-1881" data-cite="heiberg:1881" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">heiberg:1881</a>, Vol. II, pp. 142–241). Switch tracks above for the <strong>Summary</strong> or <strong>Notes</strong>.</p>
         </div>
         <div class="title-page docutils container">
         <div class="line-block">
         <div class="line"><strong>ΕΠΙΠΕΔΩΝ ΙΣΟΡΡΟΠΙΩΝ Αʹ Βʹ</strong></div>
         <div class="line"><em>ARCHIMEDIS DE PLANORUM AEQUILIBRIIS</em></div>
         <div class="line"><br /></div>
-        <div class="line"><strong>Author</strong>: <a class="person-ref" id="occ-person-archimedes-2" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (c. 287–212 BC)</div>
-        <div class="line"><strong>Critical Greek Edition</strong>: <a class="person-ref" id="occ-person-heiberg-3" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Johan Ludvig Heiberg</a> (Leipzig: Teubner, 1880–1881 / 1910–1915)</div>
-        <div class="line"><strong>Public-Domain English Edition</strong>: <a class="person-ref" id="occ-person-heath-2" href="../people/heath.html#person-heath" data-person="heath" title="Sir Thomas Little Heath (1861–1940) — Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">Sir Thomas Little Heath</a> (Cambridge University Press, 1897 &amp; 1912)</div>
+        <div class="line"><strong>Author</strong>: <a class="person-ref" id="occ-person-archimedes-2" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (c. 287–212 BC)</div>
+        <div class="line"><strong>Critical Greek Edition</strong>: <a class="person-ref" id="occ-person-heiberg-3" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Johan Ludvig Heiberg</a> (Leipzig: Teubner, 1880–1881 / 1910–1915)</div>
+        <div class="line"><strong>Public-Domain English Edition</strong>: <a class="person-ref" id="occ-person-heath-2" href="../people/heath.html" data-person="heath" title="Sir Thomas Little Heath (1861–1940): Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">Sir Thomas Little Heath</a> (Cambridge University Press, 1897 &amp; 1912)</div>
         </div>
         </div>
         <blockquote class="epigraph">
         <div><p>“Commensurable magnitudes balance at distances reciprocally proportional to the weights.”</p>
-        <p class="attribution">—<a class="person-ref" id="occ-person-archimedes-3" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, <em>On the Equilibrium of Planes</em>, Book I, Proposition 6</p>
+        <p class="attribution">—<a class="person-ref" id="occ-person-archimedes-3" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, <em>On the Equilibrium of Planes</em>, Book I, Proposition 6</p>
         </div></blockquote>
         <hr class="docutils" />
         <section class="level-2" id="table-of-contents">
         <h2>Table of Contents<a class="headerlink" href="#table-of-contents" title="Link to this heading">¶</a></h2>
             <section class="collection ">
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="postulates.html">Book I: Axiomatic Statics & Postulates 1–7</a></h2>
-                      <p>“I postulate the following (<em>Αἰτούμεθα τάδε</em>):”</p>
-                  </section>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/postulates"
+                 data-card-type="section"
+                 data-title="Book I: Axiomatic Statics &amp; Postulates 1–7"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I: Axiomatic Statics &amp; Postulates 1–7 “I postulate the following (Αἰτούμεθα τάδε):”">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="postulates.html">Book I: Axiomatic Statics & Postulates 1–7</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_01.html">Book I, Proposition 1: Equal Weights at Equal Distances</a></h2>
-                      <div class="enunciation"><strong>Proposition 1.</strong> Weights which balance at equal distances are equal.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>“I postulate the following (<em>Αἰτούμεθα τάδε</em>):”</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_01"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 1: Equal Weights at Equal Distances"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 1: Equal Weights at Equal Distances Proposition 1. Weights which balance at equal distances are equal.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_01.html">Book I, Proposition 1: Equal Weights at Equal Distances</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_02.html">Book I, Proposition 2: Unequal Weights at Equal Distances</a></h2>
-                      <div class="enunciation"><strong>Proposition 2.</strong> Unequal weights at equal distances will not balance, but will incline towards the greater weight.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 1.</strong> Weights which balance at equal distances are equal.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_02"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 2: Unequal Weights at Equal Distances"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 2: Unequal Weights at Equal Distances Proposition 2. Unequal weights at equal distances will not balance, but will incline towards the greater weight.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_02.html">Book I, Proposition 2: Unequal Weights at Equal Distances</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_03.html">Book I, Proposition 3: Unequal Weights at Unequal Distances</a></h2>
-                      <div class="enunciation"><strong>Proposition 3.</strong> Unequal weights will balance at unequal distances, the greater weight being at the lesser distance (and conversely, if two unequal weights balance, the greater weight is at the lesser distance).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 2.</strong> Unequal weights at equal distances will not balance, but will incline towards the greater weight.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_03"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 3: Unequal Weights at Unequal Distances"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 3: Unequal Weights at Unequal Distances Proposition 3. Unequal weights will balance at unequal distances, the greater weight being at the lesser distance (and conversely, if two unequal weights balance, the greater weight is at the lesser distance).">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_03.html">Book I, Proposition 3: Unequal Weights at Unequal Distances</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_04.html">Book I, Proposition 4: Centre of Gravity of Two Equal Magnitudes</a></h2>
-                      <div class="enunciation"><strong>Proposition 4.</strong> If two equal magnitudes have not the same <span class="term-ref glossary-term">centre of gravity</span>, the centre of gravity of both taken together is at the middle point of the straight line joining their centres of gravity.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 3.</strong> Unequal weights will balance at unequal distances, the greater weight being at the lesser distance (and conversely, if two unequal weights balance, the greater weight is at the lesser distance).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_04"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 4: Centre of Gravity of Two Equal Magnitudes"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 4: Centre of Gravity of Two Equal Magnitudes Proposition 4. If two equal magnitudes have not the same centre of gravity, the centre of gravity of both taken together is at the middle point of the straight line joining their centres of gravity.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_04.html">Book I, Proposition 4: Centre of Gravity of Two Equal Magnitudes</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_05.html">Book I, Proposition 5: Centre of Gravity of Equally Spaced Equal Magnitudes</a></h2>
-                      <div class="enunciation"><strong>Proposition 5 (with Corollaries 1–2).</strong> If three equal magnitudes have their <span class="term-ref glossary-term">centres of gravity</span> on a straight line at equal distances, the centre of gravity of the system will coincide with that of the middle magnitude. (<em>Corollaries 1–2</em>: The same holds for any odd number of equally spaced equal magnitudes; for any even number, it lies at the midpoint between the two middle magnitudes.)</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 4.</strong> If two equal magnitudes have not the same <span class="term-ref glossary-term">centre of gravity</span>, the centre of gravity of both taken together is at the middle point of the straight line joining their centres of gravity.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_05"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 5: Centre of Gravity of Equally Spaced Equal Magnitudes"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 5: Centre of Gravity of Equally Spaced Equal Magnitudes Proposition 5 (with Corollaries 1–2). If three equal magnitudes have their centres of gravity on a straight line at equal distances, the centre of gravity of the system will coincide with that of the middle magnitude. (Corollaries 1–2…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_05.html">Book I, Proposition 5: Centre of Gravity of Equally Spaced Equal Magnitudes</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_06.html">Book I, Proposition 6: Law of the Lever for Commensurable Magnitudes</a></h2>
-                      <div class="enunciation"><strong>Proposition 6.</strong> Commensurable magnitudes balance at distances <span class="term-ref glossary-term">reciprocally proportional</span> to the weights.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 5 (with Corollaries 1–2).</strong> If three equal magnitudes have their <span class="term-ref glossary-term">centres of gravity</span> on a straight line at equal distances, the centre of gravity of the system will coincide with that of the middle magnitude. (<em>Corollaries 1–2</em>: The same holds for any odd number of equally spaced equal magnitudes; for any even number, it lies at the midpoint between the two middle magnitudes.)</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_06"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 6: Law of the Lever for Commensurable Magnitudes"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 6: Law of the Lever for Commensurable Magnitudes Proposition 6. Commensurable magnitudes balance at distances reciprocally proportional to the weights.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_06.html">Book I, Proposition 6: Law of the Lever for Commensurable Magnitudes</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_07.html">Book I, Proposition 7: Law of the Lever for Incommensurable Magnitudes</a></h2>
-                      <div class="enunciation"><strong>Proposition 7.</strong> And even if the magnitudes are incommensurable, they will likewise balance at distances <span class="term-ref glossary-term">reciprocally proportional</span> to the magnitudes (<span class="citation-ref">archimedes:equilibrium-of-planes:i-7</span>).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 6.</strong> Commensurable magnitudes balance at distances <span class="term-ref glossary-term">reciprocally proportional</span> to the weights.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_07"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 7: Law of the Lever for Incommensurable Magnitudes"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 7: Law of the Lever for Incommensurable Magnitudes Proposition 7. And even if the magnitudes are incommensurable, they will likewise balance at distances reciprocally proportional to the magnitudes (archimedes:equilibrium-of-planes:i-7).">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_07.html">Book I, Proposition 7: Law of the Lever for Incommensurable Magnitudes</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_08.html">Book I, Proposition 8: Centre of Gravity of a Remainder Magnitude</a></h2>
-                      <div class="enunciation"><strong>Proposition 8.</strong> If <span class="geom-ref" data-ref="AB" title="AB">AB</span> be a magnitude whose <span class="term-ref glossary-term">centre of gravity</span> is <span class="geom-ref" data-ref="C" title="C">C</span>, and <span class="geom-ref" data-ref="AD" title="AD">AD</span> a part of it whose centre of gravity is <span class="geom-ref" data-ref="F" title="F">F</span>, then the centre of gravity <span class="geom-ref" data-ref="G" title="G">G</span> of the remaining part <span class="geom-ref" data-ref="DE" title="DE">DE</span> lies on <span class="geom-ref" data-ref="FC" title="FC">FC</span> produced so that <span class="geom-eq-marker" data-assert-equal="GC : CF = AD : DE" hidden></span>.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 7.</strong> And even if the magnitudes are incommensurable, they will likewise balance at distances <span class="term-ref glossary-term">reciprocally proportional</span> to the magnitudes (<span class="citation-ref">archimedes:equilibrium-of-planes:i-7</span>).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_08"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 8: Centre of Gravity of a Remainder Magnitude"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 8: Centre of Gravity of a Remainder Magnitude Proposition 8. If AB be a magnitude whose centre of gravity is C, and AD a part of it whose centre of gravity is F, then the centre of gravity G of the remaining part DE lies on FC produced so that .">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_08.html">Book I, Proposition 8: Centre of Gravity of a Remainder Magnitude</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_09.html">Book I, Proposition 9: Parallelogram Centre of Gravity on Bimedians</a></h2>
-                      <div class="enunciation"><strong>Proposition 9.</strong> In any parallelogram (<em>Παντὸς παραλληλογράμμου τὸ κέντρον τοῦ βάρεός ἐστιν…</em>, Heiberg II, 162), the <span class="term-ref glossary-term">centre of gravity</span> lies on the straight line joining the middle points of opposite sides.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 8.</strong> If <span class="geom-ref" data-ref="AB" title="AB">AB</span> be a magnitude whose <span class="term-ref glossary-term">centre of gravity</span> is <span class="geom-ref" data-ref="C" title="C">C</span>, and <span class="geom-ref" data-ref="AD" title="AD">AD</span> a part of it whose centre of gravity is <span class="geom-ref" data-ref="F" title="F">F</span>, then the centre of gravity <span class="geom-ref" data-ref="G" title="G">G</span> of the remaining part <span class="geom-ref" data-ref="DE" title="DE">DE</span> lies on <span class="geom-ref" data-ref="FC" title="FC">FC</span> produced so that <span class="geom-eq-marker" data-assert-equal="GC : CF = AD : DE" hidden></span>.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_09"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 9: Parallelogram Centre of Gravity on Bimedians"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 9: Parallelogram Centre of Gravity on Bimedians Proposition 9. In any parallelogram (Παντὸς παραλληλογράμμου τὸ κέντρον τοῦ βάρεός ἐστιν…, Heiberg II, 162), the centre of gravity lies on the straight line joining the middle points of opposite sides.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_09.html">Book I, Proposition 9: Parallelogram Centre of Gravity on Bimedians</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_10.html">Book I, Proposition 10: Parallelogram Centre of Gravity at Diagonal Intersection</a></h2>
-                      <div class="enunciation"><strong>Proposition 10 (with Alternative Proof).</strong> In any parallelogram, the <span class="term-ref glossary-term">centre of gravity</span> is the point of intersection of its diagonals.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 9.</strong> In any parallelogram (<em>Παντὸς παραλληλογράμμου τὸ κέντρον τοῦ βάρεός ἐστιν…</em>, Heiberg II, 162), the <span class="term-ref glossary-term">centre of gravity</span> lies on the straight line joining the middle points of opposite sides.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_10"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 10: Parallelogram Centre of Gravity at Diagonal Intersection"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 10: Parallelogram Centre of Gravity at Diagonal Intersection Proposition 10 (with Alternative Proof). In any parallelogram, the centre of gravity is the point of intersection of its diagonals.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_10.html">Book I, Proposition 10: Parallelogram Centre of Gravity at Diagonal Intersection</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_11.html">Book I, Proposition 11: Centres of Gravity in Similar Triangles (I)</a></h2>
-                      <div class="enunciation"><strong>Proposition 11.</strong> If two triangles be similar, and two points within them be similarly situated with respect to the triangles, and if one point is the <span class="term-ref glossary-term">centre of gravity</span> of the first triangle, the other point is likewise the centre of gravity of the second triangle.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 10 (with Alternative Proof).</strong> In any parallelogram, the <span class="term-ref glossary-term">centre of gravity</span> is the point of intersection of its diagonals.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_11"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 11: Centres of Gravity in Similar Triangles (I)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 11: Centres of Gravity in Similar Triangles (I) Proposition 11. If two triangles be similar, and two points within them be similarly situated with respect to the triangles, and if one point is the centre of gravity of the first triangle, the other point is likewise the centre of…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_11.html">Book I, Proposition 11: Centres of Gravity in Similar Triangles (I)</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_12.html">Book I, Proposition 12: Centres of Gravity in Similar Triangles (II)</a></h2>
-                      <div class="enunciation"><strong>Proposition 12.</strong> If two triangles be similar, and the <span class="term-ref glossary-term">centre of gravity</span> of one of them lie on the straight line joining an angle to the middle point of the opposite side, the centre of gravity of the other will also lie on the straight line similarly drawn in it.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 11.</strong> If two triangles be similar, and two points within them be similarly situated with respect to the triangles, and if one point is the <span class="term-ref glossary-term">centre of gravity</span> of the first triangle, the other point is likewise the centre of gravity of the second triangle.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_12"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 12: Centres of Gravity in Similar Triangles (II)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 12: Centres of Gravity in Similar Triangles (II) Proposition 12. If two triangles be similar, and the centre of gravity of one of them lie on the straight line joining an angle to the middle point of the opposite side, the centre of gravity of the other will also lie on the straight…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_12.html">Book I, Proposition 12: Centres of Gravity in Similar Triangles (II)</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure class="excerpt-svg">
-                    <a href="prop_13.html" aria-label="Book I, Proposition 13: Triangle Centre of Gravity Lies on Each Median">
-                      <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 298" width="580" height="298" data-graphic-id="fig_triangle_centroid" data-proposition="Equilibrium I.6-7, 13-14" data-svg-scope="s-5285771d">
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 12.</strong> If two triangles be similar, and the <span class="term-ref glossary-term">centre of gravity</span> of one of them lie on the straight line joining an angle to the middle point of the opposite side, the centre of gravity of the other will also lie on the straight line similarly drawn in it.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_13"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 13: Triangle Centre of Gravity Lies on Each Median"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 13: Triangle Centre of Gravity Lies on Each Median Proposition 13. In any triangle, the centre of gravity lies on the straight line joining any angle to the middle point of the opposite side.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="prop_13.html" aria-label="Book I, Proposition 13: Triangle Centre of Gravity Lies on Each Median">
+                <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 298" width="580" height="298" data-graphic-id="fig_triangle_centroid" data-proposition="Equilibrium I.6-7, 13-14" data-svg-scope="s-5285771d">
           <style>
             svg[data-svg-scope="s-5285771d"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-5285771d"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; fill: none }
@@ -356,114 +564,296 @@
             <text x="415.00" y="282.00" text-anchor="middle" class="geom-label-assert">Barycentric (1 : 1 : 1) · AG : GD = 2 : 1</text>
           </g>
         </svg>
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="prop_13.html">Book I, Proposition 13: Triangle Centre of Gravity Lies on Each Median</a></h2>
-                      <div class="enunciation"><strong>Proposition 13.</strong> In any triangle, the <span class="term-ref glossary-term">centre of gravity</span> lies on the straight line joining any angle to the middle point of the opposite side.</div>
-                  </section>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_13.html">Book I, Proposition 13: Triangle Centre of Gravity Lies on Each Median</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_14.html">Book I, Proposition 14: Concurrency of Medians at Triangle Centroid X(2)</a></h2>
-                      <div class="enunciation"><strong>Proposition 14.</strong> It follows at once that the <span class="term-ref glossary-term">centre of gravity</span> of any triangle is at the intersection of the lines drawn from any two angles to the middle points of the opposite sides respectively.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 13.</strong> In any triangle, the <span class="term-ref glossary-term">centre of gravity</span> lies on the straight line joining any angle to the middle point of the opposite side.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_14"
+                 data-card-type="proposition"
+                 data-title="Book I, Proposition 14: Concurrency of Medians at Triangle Centroid X(2)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I, Proposition 14: Concurrency of Medians at Triangle Centroid X(2) Proposition 14. It follows at once that the centre of gravity of any triangle is at the intersection of the lines drawn from any two angles to the middle points of the opposite sides respectively.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_14.html">Book I, Proposition 14: Concurrency of Medians at Triangle Centroid X(2)</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_15.html">Book I: Proposition 15: Centre of Gravity of a Trapezium</a></h2>
-                      <div class="enunciation">
-                      <p><strong>Proposition 15.</strong> In any trapezium having two sides parallel to one another, the centre of gravity lies on the straight line joining the middle points of the parallel sides, at the point dividing it so that the segment adjacent to the smaller parallel side is to the remaining segment as twice the greater parallel side together with the smaller is to twice the smaller together with the greater:</p>
-                      <div class="math notranslate nohighlight">
-                      \[GE : GF = (2 \cdot BC + AD) : (2 \cdot AD + BC).\]</div>
-                      </div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 14.</strong> It follows at once that the <span class="term-ref glossary-term">centre of gravity</span> of any triangle is at the intersection of the lines drawn from any two angles to the middle points of the opposite sides respectively.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/prop_15"
+                 data-card-type="proposition"
+                 data-title="Book I: Proposition 15: Centre of Gravity of a Trapezium"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book I: Proposition 15: Centre of Gravity of a Trapezium Proposition 15. In any trapezium having two sides parallel to one another, the centre of gravity lies on the straight line joining the middle points of the parallel sides, at the point dividing it so that the segment adjacent to the…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_15.html">Book I: Proposition 15: Centre of Gravity of a Trapezium</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_01.html">Book II, Proposition 1: Equilibrium of Equal or Unequal Parabolic Segments</a></h2>
-                      <div class="enunciation"><strong>Proposition 1.</strong> If two <span class="term-ref glossary-term">parabolic segments</span> have equal areas, or if their areas have a given ratio, they balance at equal distances or at distances reciprocally proportional to their areas as plane laminae (<span class="justification">Book I, Props. 6–7</span>).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 15.</strong> In any trapezium having two sides parallel to one another, the centre of gravity lies on the straight line joining the middle points of the parallel sides, at the point dividing it so that the segment adjacent to the smaller parallel side is to the remaining segment as twice the greater parallel side together with the smaller is to twice the smaller together with the greater:</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_01"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 1: Equilibrium of Equal or Unequal Parabolic Segments"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 1: Equilibrium of Equal or Unequal Parabolic Segments Proposition 1. If two parabolic segments have equal areas, or if their areas have a given ratio, they balance at equal distances or at distances reciprocally proportional to their areas as plane laminae (Book I, Props. 6–7).">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_01.html">Book II, Proposition 1: Equilibrium of Equal or Unequal Parabolic Segments</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_02.html">Book II, Proposition 2: Centre of Gravity of Parabolic Segment Lies on Diameter</a></h2>
-                      <div class="enunciation"><strong>Proposition 2.</strong> If a triangle <span class="geom-ref" data-ref="\triangle ABC" title="\triangle ABC">triangleABC</span> be inscribed in a <span class="term-ref glossary-term">parabolic segment</span> in the known manner (with base <span class="geom-ref" data-ref="BC" title="BC">BC</span> and vertex <span class="geom-ref" data-ref="A" title="A">A</span>), and two further triangles <span class="geom-ref" data-ref="\triangle ADB" title="\triangle ADB">triangleADB</span>, <span class="geom-ref" data-ref="\triangle BEC" title="\triangle BEC">triangleBEC</span> be inscribed in the remaining segments, and so on recursively, the <span class="term-ref glossary-term">centre of gravity</span> of the whole segment lies on its diameter <span class="geom-ref" data-ref="AO" title="AO">AO</span>.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 1.</strong> If two <span class="term-ref glossary-term">parabolic segments</span> have equal areas, or if their areas have a given ratio, they balance at equal distances or at distances reciprocally proportional to their areas as plane laminae (<span class="justification">Book I, Props. 6–7</span>).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_02"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 2: Centre of Gravity of Parabolic Segment Lies on Diameter"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 2: Centre of Gravity of Parabolic Segment Lies on Diameter Proposition 2. If a triangle triangleABC be inscribed in a parabolic segment in the known manner (with base BC and vertex A), and two further triangles triangleADB, triangleBEC be inscribed in the remaining segments, and so on…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_02.html">Book II, Proposition 2: Centre of Gravity of Parabolic Segment Lies on Diameter</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_03.html">Book II, Proposition 3: Exhaustion Polygons of Equal-Base Parabolic Segments</a></h2>
-                      <div class="enunciation"><strong>Proposition 3.</strong> If two <span class="term-ref glossary-term">parabolic segments</span> have equal bases and equal heights, and rectilinear figures be inscribed in them in the known manner with the same number of sides, the centres of gravity of the two inscribed figures divide their respective diameters in the same ratio.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 2.</strong> If a triangle <span class="geom-ref" data-ref="\triangle ABC" title="\triangle ABC">triangleABC</span> be inscribed in a <span class="term-ref glossary-term">parabolic segment</span> in the known manner (with base <span class="geom-ref" data-ref="BC" title="BC">BC</span> and vertex <span class="geom-ref" data-ref="A" title="A">A</span>), and two further triangles <span class="geom-ref" data-ref="\triangle ADB" title="\triangle ADB">triangleADB</span>, <span class="geom-ref" data-ref="\triangle BEC" title="\triangle BEC">triangleBEC</span> be inscribed in the remaining segments, and so on recursively, the <span class="term-ref glossary-term">centre of gravity</span> of the whole segment lies on its diameter <span class="geom-ref" data-ref="AO" title="AO">AO</span>.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_03"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 3: Exhaustion Polygons of Equal-Base Parabolic Segments"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 3: Exhaustion Polygons of Equal-Base Parabolic Segments Proposition 3. If two parabolic segments have equal bases and equal heights, and rectilinear figures be inscribed in them in the known manner with the same number of sides, the centres of gravity of the two inscribed figures divide their…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_03.html">Book II, Proposition 3: Exhaustion Polygons of Equal-Base Parabolic Segments</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_04.html">Book II, Proposition 4: Diameter-Division Invariance of Inscribed Polygons</a></h2>
-                      <div class="enunciation"><strong>Proposition 4.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of any inscribed exhaustion polygon in a <span class="term-ref glossary-term">parabolic segment</span> lies on the diameter and approaches the segment’s centre of gravity as the number of subdivisions increases.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 3.</strong> If two <span class="term-ref glossary-term">parabolic segments</span> have equal bases and equal heights, and rectilinear figures be inscribed in them in the known manner with the same number of sides, the centres of gravity of the two inscribed figures divide their respective diameters in the same ratio.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_04"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 4: Diameter-Division Invariance of Inscribed Polygons"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 4: Diameter-Division Invariance of Inscribed Polygons Proposition 4. The centre of gravity of any inscribed exhaustion polygon in a parabolic segment lies on the diameter and approaches the segment’s centre of gravity as the number of subdivisions increases.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_04.html">Book II, Proposition 4: Diameter-Division Invariance of Inscribed Polygons</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_05.html">Book II, Proposition 5: Inscribed Polygon Centroid Closer to Base than Segment</a></h2>
-                      <div class="enunciation"><strong>Proposition 5.</strong> If a rectilinear figure be inscribed in a <span class="term-ref glossary-term">parabolic segment</span> in the known manner, the <span class="term-ref glossary-term">centre of gravity</span> of the whole segment is nearer to the vertex of the segment than is the centre of gravity of the inscribed figure.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 4.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of any inscribed exhaustion polygon in a <span class="term-ref glossary-term">parabolic segment</span> lies on the diameter and approaches the segment’s centre of gravity as the number of subdivisions increases.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_05"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 5: Inscribed Polygon Centroid Closer to Base than Segment"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 5: Inscribed Polygon Centroid Closer to Base than Segment Proposition 5. If a rectilinear figure be inscribed in a parabolic segment in the known manner, the centre of gravity of the whole segment is nearer to the vertex of the segment than is the centre of gravity of the inscribed figure.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_05.html">Book II, Proposition 5: Inscribed Polygon Centroid Closer to Base than Segment</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_06.html">Book II, Proposition 6: Bounded Approach of Inscribed Centroids</a></h2>
-                      <div class="enunciation"><strong>Proposition 6.</strong> Given a <span class="term-ref glossary-term">parabolic segment</span>, it is possible to inscribe in it a rectilinear figure in the known manner such that the distance between the <span class="term-ref glossary-term">centres of gravity</span> of the segment and of the inscribed figure is less than any assigned length.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 5.</strong> If a rectilinear figure be inscribed in a <span class="term-ref glossary-term">parabolic segment</span> in the known manner, the <span class="term-ref glossary-term">centre of gravity</span> of the whole segment is nearer to the vertex of the segment than is the centre of gravity of the inscribed figure.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_06"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 6: Bounded Approach of Inscribed Centroids"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 6: Bounded Approach of Inscribed Centroids Proposition 6. Given a parabolic segment, it is possible to inscribe in it a rectilinear figure in the known manner such that the distance between the centres of gravity of the segment and of the inscribed figure is less than any assigned…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_06.html">Book II, Proposition 6: Bounded Approach of Inscribed Centroids</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_07.html">Book II, Proposition 7: Constant Diameter Ratio Across All Parabolic Segments</a></h2>
-                      <div class="enunciation"><strong>Proposition 7.</strong> If two <span class="term-ref glossary-term">parabolic segments</span> have their <span class="term-ref glossary-term">centres of gravity</span> on their respective diameters, the centres of gravity divide the two diameters in the <strong>same ratio</strong> across all parabolic segments (whether right or oblique).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 6.</strong> Given a <span class="term-ref glossary-term">parabolic segment</span>, it is possible to inscribe in it a rectilinear figure in the known manner such that the distance between the <span class="term-ref glossary-term">centres of gravity</span> of the segment and of the inscribed figure is less than any assigned length.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_07"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 7: Constant Diameter Ratio Across All Parabolic Segments"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 7: Constant Diameter Ratio Across All Parabolic Segments Proposition 7. If two parabolic segments have their centres of gravity on their respective diameters, the centres of gravity divide the two diameters in the same ratio across all parabolic segments (whether right or oblique).">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_07.html">Book II, Proposition 7: Constant Diameter Ratio Across All Parabolic Segments</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_08.html">Book II, Proposition 8: Centre of Gravity of a Parabolic Segment (3 : 2)</a></h2>
-                      <div class="enunciation"><strong>Proposition 8 (Fundamental Centroid of the Parabola).</strong> If <span class="geom-ref" data-ref="AO" title="AO">AO</span> be the diameter of a <span class="term-ref glossary-term">parabolic segment</span>, and <span class="geom-ref" data-ref="G" title="G">G</span> its <span class="term-ref glossary-term">centre of gravity</span>, then <span class="geom-eq-marker" data-assert-equal="AG = \frac{3}{2} GO" hidden></span> (that is, <span class="geom-eq-marker" data-assert-equal="AG = \frac{3}{5} AO" hidden></span> from the vertex <span class="geom-ref" data-ref="A" title="A">A</span> and <span class="geom-eq-marker" data-assert-equal="GO = \frac{2}{5} AO" hidden></span> from the base midpoint <span class="geom-ref" data-ref="O" title="O">O</span>).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 7.</strong> If two <span class="term-ref glossary-term">parabolic segments</span> have their <span class="term-ref glossary-term">centres of gravity</span> on their respective diameters, the centres of gravity divide the two diameters in the <strong>same ratio</strong> across all parabolic segments (whether right or oblique).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_08"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 8: Centre of Gravity of a Parabolic Segment (3 : 2)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 8: Centre of Gravity of a Parabolic Segment (3 : 2) Proposition 8 (Fundamental Centroid of the Parabola). If AO be the diameter of a parabolic segment, and G its centre of gravity, then (that is, from the vertex A and from the base midpoint O).">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_08.html">Book II, Proposition 8: Centre of Gravity of a Parabolic Segment (3 : 2)</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_09.html">Book II, Proposition 9: Continued-Proportion Lemma for Parabolic Frusta</a></h2>
-                      <div class="enunciation"><strong>Proposition 9.</strong> Establishes a pure proportion-algebraic lemma on six magnitudes <span class="geom-ref" data-ref="a, b, c, d, e, f" title="a, b, c, d, e, f">abcdef</span> in continued proportion, simplifying the weighted moment difference between two nested parabolic segments in Proposition 10.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 8 (Fundamental Centroid of the Parabola).</strong> If <span class="geom-ref" data-ref="AO" title="AO">AO</span> be the diameter of a <span class="term-ref glossary-term">parabolic segment</span>, and <span class="geom-ref" data-ref="G" title="G">G</span> its <span class="term-ref glossary-term">centre of gravity</span>, then <span class="geom-eq-marker" data-assert-equal="AG = \frac{3}{2} GO" hidden></span> (that is, <span class="geom-eq-marker" data-assert-equal="AG = \frac{3}{5} AO" hidden></span> from the vertex <span class="geom-ref" data-ref="A" title="A">A</span> and <span class="geom-eq-marker" data-assert-equal="GO = \frac{2}{5} AO" hidden></span> from the base midpoint <span class="geom-ref" data-ref="O" title="O">O</span>).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_09"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 9: Continued-Proportion Lemma for Parabolic Frusta"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 9: Continued-Proportion Lemma for Parabolic Frusta Proposition 9. Establishes a pure proportion-algebraic lemma on six magnitudes abcdef in continued proportion, simplifying the weighted moment difference between two nested parabolic segments in Proposition 10.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_09.html">Book II, Proposition 9: Continued-Proportion Lemma for Parabolic Frusta</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="book_02_prop_10.html">Book II, Proposition 10: Centre of Gravity of a Parabolic Frustum</a></h2>
-                      <div class="enunciation"><strong>Proposition 10.</strong> If a frustum be cut off from a parabola by two parallel chords <span class="geom-ref" data-ref="BC" title="BC">BC</span>, <span class="geom-ref" data-ref="DE" title="DE">DE</span> bisected by diameter <span class="geom-ref" data-ref="HK" title="HK">HK</span> (with <span class="geom-ref" data-ref="H" title="H">H</span> on the smaller chord <span class="geom-ref" data-ref="DE" title="DE">DE</span> and <span class="geom-ref" data-ref="K" title="K">K</span> on the larger chord <span class="geom-ref" data-ref="BC" title="BC">BC</span>), its <span class="term-ref glossary-term">centre of gravity</span> divides <span class="geom-ref" data-ref="HK" title="HK">HK</span> in the exact rational ratio determined by combining <span class="justification">Prop. 8</span> (parabolic segment centroid) with the remainder law (<span class="justification">Book I, Prop. 8</span>) and the continued-proportion lemma (<span class="justification">Prop. 9</span>).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 9.</strong> Establishes a pure proportion-algebraic lemma on six magnitudes <span class="geom-ref" data-ref="a, b, c, d, e, f" title="a, b, c, d, e, f">abcdef</span> in continued proportion, simplifying the weighted moment difference between two nested parabolic segments in Proposition 10.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="equilibrium_of_planes/book_02_prop_10"
+                 data-card-type="proposition"
+                 data-title="Book II, Proposition 10: Centre of Gravity of a Parabolic Frustum"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book II, Proposition 10: Centre of Gravity of a Parabolic Frustum Proposition 10. If a frustum be cut off from a parabola by two parallel chords BC, DE bisected by diameter HK (with H on the smaller chord DE and K on the larger chord BC), its centre of gravity divides HK in the exact rational ratio…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="book_02_prop_10.html">Book II, Proposition 10: Centre of Gravity of a Parabolic Frustum</a></h2>
                 </div>
-              </article>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 10.</strong> If a frustum be cut off from a parabola by two parallel chords <span class="geom-ref" data-ref="BC" title="BC">BC</span>, <span class="geom-ref" data-ref="DE" title="DE">DE</span> bisected by diameter <span class="geom-ref" data-ref="HK" title="HK">HK</span> (with <span class="geom-ref" data-ref="H" title="H">H</span> on the smaller chord <span class="geom-ref" data-ref="DE" title="DE">DE</span> and <span class="geom-ref" data-ref="K" title="K">K</span> on the larger chord <span class="geom-ref" data-ref="BC" title="BC">BC</span>), its <span class="term-ref glossary-term">centre of gravity</span> divides <span class="geom-ref" data-ref="HK" title="HK">HK</span> in the exact rational ratio determined by combining <span class="justification">Prop. 8</span> (parabolic segment centroid) with the remainder law (<span class="justification">Book I, Prop. 8</span>) and the continued-proportion lemma (<span class="justification">Prop. 9</span>).</p>
+              </div>
+            </section>
+          </div>
+        </article>
             </section><div class="toctree-wrapper compound">
         </div>
         <div class="toctree-wrapper compound">
@@ -479,13 +869,38 @@
             <a class="book-nav-btn" href="../quadrature_of_the_parabola/prop_24.html" title="Proposition 24: Pure Geometric Quadrature of the Parabola (4/3 ΔABC)">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="#">Equilibrium of Planes</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="#">Equilibrium of Planes</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="postulates.html" title="Book I: Axiomatic Statics &amp; Postulates 1–7"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Equilibrium of Planes</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -571,11 +986,10 @@
   <script src="../_static/documentation_options.js?v=59fadc99"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor_interactive.js?v=219c1955"></script>
-  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
-  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>

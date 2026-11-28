@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
@@ -94,7 +94,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane">
+    <article class="book-layout book-reading-pane" data-pagename="measurement_of_a_circle/index" data-outline-src="outline-data.js" data-outline-url="outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -106,13 +106,17 @@
             <a class="book-nav-btn" href="../index.html" title="Archimedes of Syracuse">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <strong class="book-track-item is-active" aria-current="page">Overview</strong>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="summary.html">Summary</a>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="notes.html">Notes</a>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="prop_01.html" title="Proposition 1: Circle Area Equal to Right-Angled Triangle"><span class="nav-label">Next</span> &rarr;</a>
@@ -122,34 +126,43 @@
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="measurement-of-a-circle">
         <span id="unit-measurement-of-a-circle-en"></span><span id="works-measurement-of-a-circle"></span><h1>Measurement of a Circle<a class="headerlink" href="#measurement-of-a-circle" title="Link to this heading">¶</a></h1>
-        <p class="rubric"><em>Dimensio Circuli</em> — <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (ed. <a class="person-ref" id="occ-person-heath-1" href="../people/heath.html#person-heath" data-person="heath" title="Sir Thomas Little Heath (1861–1940) — Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">T. L. Heath</a>, 1897, pp. 91–98; <a class="person-ref" id="occ-person-heiberg-1" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">J. L. Heiberg</a>, Vol. I, pp. 258–271)</p>
+        <p class="rubric"><em>Dimensio Circuli</em> — <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (ed. <a class="person-ref" id="occ-person-heath-1" href="../people/heath.html" data-person="heath" title="Sir Thomas Little Heath (1861–1940): Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">T. L. Heath</a>, 1897, pp. 91–98; <a class="person-ref" id="occ-person-heiberg-1" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">J. L. Heiberg</a>, Vol. I, pp. 258–271)</p>
         <div class="admonition note">
         <p class="admonition-title">Note</p>
-        <p><strong>Edition Track (English)</strong>: Public-domain translation from <a class="citation-ref" id="occ-cite-heath-1897-1" href="../bibliography.html#cite-heath-1897" data-cite="heath:1897" title="Archimedes of Syracuse (ed. &amp; trans. T. L. Heath) — The Works of Archimedes, edited in modern notation with introductory chapters (Cambridge: At the University Press, 1897 (clxxxvi + 326 pp.))">heath:1897</a> (pp. 91–98), verified page-by-page against 300 DPI scans of Heath (1897) and collated with <a class="person-ref" id="occ-person-heiberg-2" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Heiberg's</a> critical Greek text (<a class="citation-ref" id="occ-cite-heiberg-1880-1" href="../bibliography.html#cite-heiberg-1880" data-cite="heiberg:1880" title="Archimedes of Syracuse (ed. Johan Ludvig Heiberg) — Archimedis Opera Omnia cum commentariis Eutocii, Vol. I (Leipzig: B. G. Teubner, 1880 (2nd rev. ed. 1910))">heiberg:1880</a>, Vol. I, pp. 258–271) and <a class="person-ref" id="occ-person-eutocius-1" href="../people/eutocius.html#person-eutocius" data-person="eutocius" title="Eutocius of Ascalon (c. 480–540 AD) — Author of the surviving Greek Commentaries on Archimedes">Eutocius's</a> arithmetic commentary (<a class="citation-ref" id="occ-cite-eutocius-in-archimedem-1" href="../bibliography.html#cite-eutocius-in-archimedem" data-cite="eutocius:in-archimedem" title="Eutocius of Ascalon — Commentarii in libros De Sphaera et Cylindro, In Dimensionem Circuli, In libros De Planorum Aequilibriis (Heiberg Vol. III (Teubner, 1881 / 1915))">eutocius:in-archimedem</a>). Switch tracks above for the <strong>Summary</strong> or <strong>Notes</strong>.</p>
+        <p><strong>Edition Track (English)</strong>: Public-domain translation from <a class="citation-ref" id="occ-cite-heath-1897-1" href="../bibliography.html#cite-heath-1897" data-cite="heath:1897" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">heath:1897</a> (pp. 91–98), verified page-by-page against 300 DPI scans of Heath (1897) and collated with <a class="person-ref" id="occ-person-heiberg-2" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Heiberg's</a> critical Greek text (<a class="citation-ref" id="occ-cite-heiberg-1880-1" href="../bibliography.html#cite-heiberg-1880" data-cite="heiberg:1880" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">heiberg:1880</a>, Vol. I, pp. 258–271) and <a class="person-ref" id="occ-person-eutocius-1" href="../people/eutocius.html" data-person="eutocius" title="Eutocius of Ascalon (c. 480–540 AD): Author of the surviving Greek Commentaries on Archimedes">Eutocius's</a> arithmetic commentary (<a class="citation-ref" id="occ-cite-eutocius-in-archimedem-1" href="../bibliography.html#cite-eutocius-in-archimedem" data-cite="eutocius:in-archimedem" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">eutocius:in-archimedem</a>). Switch tracks above for the <strong>Summary</strong> or <strong>Notes</strong>.</p>
         </div>
         <div class="title-page docutils container">
         <div class="line-block">
         <div class="line"><strong>ΚΥΚΛΟΥ ΜΕΤΡΗΣΙΣ</strong></div>
         <div class="line"><em>ARCHIMEDIS DIMENSIO CIRCULI</em></div>
         <div class="line"><br /></div>
-        <div class="line"><strong>Author</strong>: <a class="person-ref" id="occ-person-archimedes-2" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (c. 287–212 BC)</div>
-        <div class="line"><strong>Critical Greek Edition</strong>: <a class="person-ref" id="occ-person-heiberg-3" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Johan Ludvig Heiberg</a> (Leipzig: Teubner, 1880–1881 / 1910–1915)</div>
-        <div class="line"><strong>Public-Domain English Edition</strong>: <a class="person-ref" id="occ-person-heath-2" href="../people/heath.html#person-heath" data-person="heath" title="Sir Thomas Little Heath (1861–1940) — Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">Sir Thomas Little Heath</a> (Cambridge University Press, 1897 &amp; 1912)</div>
+        <div class="line"><strong>Author</strong>: <a class="person-ref" id="occ-person-archimedes-2" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (c. 287–212 BC)</div>
+        <div class="line"><strong>Critical Greek Edition</strong>: <a class="person-ref" id="occ-person-heiberg-3" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Johan Ludvig Heiberg</a> (Leipzig: Teubner, 1880–1881 / 1910–1915)</div>
+        <div class="line"><strong>Public-Domain English Edition</strong>: <a class="person-ref" id="occ-person-heath-2" href="../people/heath.html" data-person="heath" title="Sir Thomas Little Heath (1861–1940): Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">Sir Thomas Little Heath</a> (Cambridge University Press, 1897 &amp; 1912)</div>
         </div>
         </div>
         <blockquote class="epigraph">
         <div><p>“The area of any circle is equal to a right-angled triangle in which one of the sides about the right angle is equal to the radius, and the other to the circumference, of the circle.”</p>
-        <p class="attribution">—<a class="person-ref" id="occ-person-archimedes-3" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, <em>Measurement of a Circle</em>, Proposition 1</p>
+        <p class="attribution">—<a class="person-ref" id="occ-person-archimedes-3" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, <em>Measurement of a Circle</em>, Proposition 1</p>
         </div></blockquote>
         <hr class="docutils" />
         <section class="level-2" id="table-of-contents">
         <h2>Table of Contents<a class="headerlink" href="#table-of-contents" title="Link to this heading">¶</a></h2>
             <section class="collection ">
-              <article class="excerpt">
-                <div class="content">
-                  <figure class="excerpt-svg">
-                    <a href="prop_01.html" aria-label="Proposition 1: Circle Area Equal to Right-Angled Triangle">
-                      <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 290" width="620" height="290" data-graphic-id="fig_circle_96gon" data-proposition="Dimensio Circuli 1 &amp; 3" data-svg-scope="s-221f84fb">
+        <article class="card excerpt"
+                 data-card-id="measurement_of_a_circle/prop_01"
+                 data-card-type="proposition"
+                 data-title="Proposition 1: Circle Area Equal to Right-Angled Triangle"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 1: Circle Area Equal to Right-Angled Triangle The area of any circle is equal to a right-angled triangle in which one of the sides about the right angle is equal to the radius, and the other to the circumference, of the circle.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="prop_01.html" aria-label="Proposition 1: Circle Area Equal to Right-Angled Triangle">
+                <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 290" width="620" height="290" data-graphic-id="fig_circle_96gon" data-proposition="Dimensio Circuli 1 &amp; 3" data-svg-scope="s-221f84fb">
           <style>
             svg[data-svg-scope="s-221f84fb"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-221f84fb"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; fill: none }
@@ -243,30 +256,66 @@
             <text x="465.00" y="272.00" text-anchor="middle" class="geom-label-assert">3 + 10/71 &lt; π &lt; 3 + 1/7</text>
           </g>
         </svg>
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="prop_01.html">Proposition 1: Circle Area Equal to Right-Angled Triangle</a></h2>
-                      <div class="enunciation">The area of any circle is equal to a right-angled triangle in which one of the sides about the right angle is equal to the radius, and the other to the circumference, of the circle.</div>
-                  </section>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_01.html">Proposition 1: Circle Area Equal to Right-Angled Triangle</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_02.html">Proposition 2: Circle Area to Square on Diameter as 11 : 14</a></h2>
-                      <div class="enunciation">The area of a circle is to the square on its diameter as <span class="geom-eq-marker" data-assert-equal="11" hidden></span> to <span class="geom-eq-marker" data-assert-equal="14" hidden></span>.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>The area of any circle is equal to a right-angled triangle in which one of the sides about the right angle is equal to the radius, and the other to the circumference, of the circle.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="measurement_of_a_circle/prop_02"
+                 data-card-type="proposition"
+                 data-title="Proposition 2: Circle Area to Square on Diameter as 11 : 14"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 2: Circle Area to Square on Diameter as 11 : 14 The area of a circle is to the square on its diameter as to .">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_02.html">Proposition 2: Circle Area to Square on Diameter as 11 : 14</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_03.html">Proposition 3: Circumference-to-Diameter Bounds (3 10/71 < π < 3 1/7)</a></h2>
-                      <div class="enunciation">The ratio of the circumference of any circle to its diameter is less than <span class="geom-eq-marker" data-assert-equal="3\frac{1}{7}" hidden></span> but greater than <span class="geom-eq-marker" data-assert-equal="3\frac{10}{71}" hidden></span>.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>The area of a circle is to the square on its diameter as <span class="geom-eq-marker" data-assert-equal="11" hidden></span> to <span class="geom-eq-marker" data-assert-equal="14" hidden></span>.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="measurement_of_a_circle/prop_03"
+                 data-card-type="proposition"
+                 data-title="Proposition 3: Circumference-to-Diameter Bounds (3 10/71 &lt; π &lt; 3 1/7)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 3: Circumference-to-Diameter Bounds (3 10/71 &lt; π &lt; 3 1/7) The ratio of the circumference of any circle to its diameter is less than but greater than .">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_03.html">Proposition 3: Circumference-to-Diameter Bounds (3 10/71 < π < 3 1/7)</a></h2>
                 </div>
-              </article>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>The ratio of the circumference of any circle to its diameter is less than <span class="geom-eq-marker" data-assert-equal="3\frac{1}{7}" hidden></span> but greater than <span class="geom-eq-marker" data-assert-equal="3\frac{10}{71}" hidden></span>.</p>
+              </div>
+            </section>
+          </div>
+        </article>
             </section><div class="toctree-wrapper compound">
         </div>
         <div class="toctree-wrapper compound">
@@ -282,13 +331,38 @@
             <a class="book-nav-btn" href="../index.html" title="Archimedes of Syracuse">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="#">Measurement of a Circle</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="#">Measurement of a Circle</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="prop_01.html" title="Proposition 1: Circle Area Equal to Right-Angled Triangle"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Measurement of a Circle</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -374,9 +448,10 @@
   <script src="../_static/documentation_options.js?v=59fadc99"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>

@@ -2,7 +2,7 @@
 :death_year: -230
 :death_label: 230 BC
 :lifespan: fl. c. 230 BC
-:excerpt: Original Name / Form: Ζεύξιππος*
+:description: Recipient of Archimedes' lost arithmetical treatise Principia
 
 .. _person-zeuxippus:
 

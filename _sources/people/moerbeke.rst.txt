@@ -2,7 +2,7 @@
 :death_year: 1286
 :death_label: 1286
 :lifespan: c. 1215–1286
-:excerpt: Original Name / Form: Guillelmus de Moerbeka*
+:description: Dominican translator of Archimedes Codices A and B at Viterbo (1269)
 
 .. _person-moerbeke:
 

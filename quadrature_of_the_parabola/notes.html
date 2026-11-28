@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
@@ -94,7 +94,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-folio="Heath 1897, pp. 233–252 · Heiberg II, 294–353" data-canonical-id="quadrature-of-parabola">
+    <article class="book-layout book-reading-pane" data-pagename="quadrature_of_the_parabola/notes" data-folio="Heath 1897, pp. 233–252 · Heiberg II, 294–353" data-canonical-id="quadrature-of-parabola" data-outline-src="outline-data.js" data-outline-url="outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -111,13 +111,17 @@
             <a class="book-nav-btn" href="../measurement_of_a_circle/prop_03.html" title="Proposition 3: Circumference-to-Diameter Bounds (3 10/71 &lt; π &lt; 3 1/7)">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <a class="book-track-item" href="index.html">Overview</a>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="summary.html">Summary</a>
-              <span class="book-track-sep">&middot;</span>
-              <strong class="book-track-item is-active" aria-current="page">Notes</strong>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <a class="book-track-item" href="index.html">Overview</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <strong class="book-track-item is-active" aria-current="page">Notes</strong>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="epistle.html" title="Prefatory Epistle to Dositheus &amp; Archimedes’ Lemma"><span class="nav-label">Next</span> &rarr;</a>
@@ -130,10 +134,10 @@
         <section class="level-2" id="title-pre-apollonian-conic-terminology">
         <h2>1. Title &amp; Pre-Apollonian Conic Terminology<a class="headerlink" href="#title-pre-apollonian-conic-terminology" title="Link to this heading">¶</a></h2>
         <ul class="simple">
-        <li><p>As <a class="person-ref" id="occ-person-heath-1" href="../people/heath.html#person-heath" data-person="heath" title="Sir Thomas Little Heath (1861–1940) — Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">Heath</a> (<a class="citation-ref" id="occ-cite-heath-1897-1" href="../bibliography.html#cite-heath-1897" data-cite="heath:1897" title="Archimedes of Syracuse (ed. &amp; trans. T. L. Heath) — The Works of Archimedes, edited in modern notation with introductory chapters (Cambridge: At the University Press, 1897 (clxxxvi + 326 pp.))">heath:1897</a>, p. 233) notes, the manuscript title <em>Τετραγωνισμὸς παραβολῆς</em> cannot have been <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes'</a> own original heading: throughout the body of the treatise (and in <em>Conoids and Spheroids</em> and <em>The Method</em>), Archimedes never writes <em>παραβολή</em> for the curve—a term coined shortly afterward by <a class="person-ref" id="occ-person-apollonius-1" href="../people/apollonius.html#person-apollonius" data-person="apollonius" title="Apollonius of Perga (c. 240–190 BC) — The &#x27;Great Geometer&#x27;, author of Conics &amp; Okytokion">Apollonius of Perga</a> from Pythagorean application of areas—but always <strong>ὀρθογωνίου κώνου τομή</strong> (<em>section of a right-angled cone</em>, <a class="term-ref glossary-term" id="occ-term-tmema-paraboles-1" href="../glossary.html#term-tmema-paraboles" data-term="tmema-paraboles" title="tmema orthogoniou konou tomes (τμῆμα ὀρθογωνίου κώνου τομῆς) (parabolic segment): Region comprehended by a straight chord AC and a &#x27;section of a right-angled cone&#x27; (Archimedes&#x27; pre-Apollonian term for a parabola); its area equals 4/3 of the inscribed triangle of greatest area having the same base AC and vertex B where the tangent is parallel to AC.">τμῆμα ὀρθογωνίου κώνου τομῆς</a>).</p></li>
+        <li><p>As <a class="person-ref" id="occ-person-heath-1" href="../people/heath.html" data-person="heath" title="Sir Thomas Little Heath (1861–1940): Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">Heath</a> (<a class="citation-ref" id="occ-cite-heath-1897-1" href="../bibliography.html#cite-heath-1897" data-cite="heath:1897" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">heath:1897</a>, p. 233) notes, the manuscript title <em>Τετραγωνισμὸς παραβολῆς</em> cannot have been <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes'</a> own original heading: throughout the body of the treatise (and in <em>Conoids and Spheroids</em> and <em>The Method</em>), Archimedes never writes <em>παραβολή</em> for the curve—a term coined shortly afterward by <a class="person-ref" id="occ-person-apollonius-1" href="../people/apollonius.html" data-person="apollonius" title="Apollonius of Perga (c. 240–190 BC): The ‘Great Geometer’, author of Conics &amp; Okytokion">Apollonius of Perga</a> from Pythagorean application of areas—but always <strong>ὀρθογωνίου κώνου τομή</strong> (<em>section of a right-angled cone</em>, <a class="term-ref glossary-term" id="occ-term-tmema-paraboles-1" href="../glossary.html#term-tmema-paraboles" data-term="tmema-paraboles" title="Greek–Latin–English Technical Glossary: Lexicon of Syracusan Doric, Hellenistic Koine, Arabic-Latin (Liber Assumptorum), and modern geometric terminology wired to the interactive…">τμῆμα ὀρθογωνίου κώνου τομῆς</a>).</p></li>
         <li><p>Notice the three-stage epistemological progression across Archimedes’ corpus:
         1. <strong>Heuristic Line-Slice Discovery</strong>: <a class="reference internal" href="../the_method/prop_02.html"><span class="doc">The Method, Prop. 1</span></a> (weighing chords <span class="geom-ref" data-ref="MO" title="MO">MO</span> one-by-one, discovered first).
-        2. <strong>Rigorous Mechanical Exhaustion</strong>: <em>Quadrature</em>, Props. 6–17 (replacing lines by finite-width trapezia compressed via <a class="term-ref glossary-term" id="occ-term-archimedes-lemma-1" href="../glossary.html#term-archimedes-lemma" data-term="archimedes-lemma" title="Archimedes&#x27; Lemma (Axiom of Archimedes) (continuity / comparability postulate): Of unequal lines, unequal surfaces, and unequal solids, the greater exceeds the less by such a magnitude as, when added to itself, can be made to exceed any assigned magnitude among those which are comparable with one another (credited by Archimedes to earlier geometers / Eudoxus; formalized as Hilbert Axiom V 1).">Archimedes' Lemma</a>).
+        2. <strong>Rigorous Mechanical Exhaustion</strong>: <em>Quadrature</em>, Props. 6–17 (replacing lines by finite-width trapezia compressed via <a class="term-ref glossary-term" id="occ-term-archimedes-lemma-1" href="../glossary.html#term-archimedes-lemma" data-term="archimedes-lemma" title="Greek–Latin–English Technical Glossary: Lexicon of Syracusan Doric, Hellenistic Koine, Arabic-Latin (Liber Assumptorum), and modern geometric terminology wired to the interactive…">Archimedes' Lemma</a>).
         3. <strong>Pure Synthetic Exhaustion</strong>: <em>Quadrature</em>, Props. 18–24 (eliminating mechanics altogether via the <span class="geom-eq-marker" data-assert-equal="1/4^n" hidden></span> triangle tree).</p></li>
         </ul>
         </section>
@@ -144,8 +148,8 @@
         <section class="level-2" id="geometor-cross-corpus-concordance">
         <h2>3. GEOMETOR Cross-Corpus Concordance<a class="headerlink" href="#geometor-cross-corpus-concordance" title="Link to this heading">¶</a></h2>
         <ul class="simple">
-        <li><p><strong>Euclid (`geometor/euclid`)</strong> (<a class="citation-ref" id="occ-cite-geometor-euclid-1" href="../bibliography.html#cite-geometor-euclid" data-cite="geometor:euclid" title="Sir Thomas Little Heath / GEOMETOR — GEOMETOR • euclid &amp; elements: The Thirteen Books of Euclid&#x27;s Elements (geometor/euclid &amp; geometor/elements)">geometor:euclid</a>): Directly cited via <code class="docutils literal notranslate"><span class="pre">archimedes:quadrature-of-parabola</span></code> in Heath’s commentary on <em>Elements</em> X.1 (bisection exhaustion) and XII.2/XII.10.</p></li>
-        <li><p><strong>Hilbert (`geometor/hilbert`)</strong> (<a class="citation-ref" id="occ-cite-hilbert-1899-1" href="../bibliography.html#cite-hilbert-1899" data-cite="hilbert:1899" title="David Hilbert / GEOMETOR — Grundlagen der Geometrie (Foundations of Geometry) (Axiom Group V: Axiom of Continuity / Archimedes&#x27; Axiom (geometor/hilbert))">hilbert:1899</a>): The Preface to <em>Quadrature of the Parabola</em> (alongside <em>Sphere and Cylinder</em> I, Assump. 5) is the locus classicus from which <strong>Axiom V 1 (Archimedes’ Axiom)</strong> enters modern axiomatic geometry and real analysis.</p></li>
+        <li><p><strong>Euclid (`geometor/euclid`)</strong> (<a class="citation-ref" id="occ-cite-geometor-euclid-1" href="../bibliography.html#cite-geometor-euclid" data-cite="geometor:euclid" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">geometor:euclid</a>): Directly cited via <code class="docutils literal notranslate"><span class="pre">archimedes:quadrature-of-parabola</span></code> in Heath’s commentary on <em>Elements</em> X.1 (bisection exhaustion) and XII.2/XII.10.</p></li>
+        <li><p><strong>Hilbert (`geometor/hilbert`)</strong> (<a class="citation-ref" id="occ-cite-hilbert-1899-1" href="../bibliography.html#cite-hilbert-1899" data-cite="hilbert:1899" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">hilbert:1899</a>): The Preface to <em>Quadrature of the Parabola</em> (alongside <em>Sphere and Cylinder</em> I, Assump. 5) is the locus classicus from which <strong>Axiom V 1 (Archimedes’ Axiom)</strong> enters modern axiomatic geometry and real analysis.</p></li>
         </ul>
         </section>
         </section>
@@ -158,13 +162,38 @@
             <a class="book-nav-btn" href="../measurement_of_a_circle/prop_03.html" title="Proposition 3: Circumference-to-Diameter Bounds (3 10/71 &lt; π &lt; 3 1/7)">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="index.html">Quadrature of the Parabola</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="index.html">Quadrature of the Parabola</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="epistle.html" title="Prefatory Epistle to Dositheus &amp; Archimedes’ Lemma"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Quadrature of the Parabola</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -250,9 +279,10 @@
   <script src="../_static/documentation_options.js?v=59fadc99"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>

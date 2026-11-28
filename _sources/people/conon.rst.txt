@@ -2,7 +2,7 @@
 :death_year: -220
 :death_label: 220 BC
 :lifespan: c. 280–220 BC
-:excerpt: Original Name / Form: Κόνων ὁ Σάμιος*
+:description: Court astronomer at Alexandria & closest mathematical confidant of Archimedes
 
 .. _person-conon:
 

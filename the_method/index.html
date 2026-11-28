@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
@@ -94,7 +94,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane">
+    <article class="book-layout book-reading-pane" data-pagename="the_method/index" data-outline-src="outline-data.js" data-outline-url="outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -106,13 +106,17 @@
             <a class="book-nav-btn" href="../sphere_and_spirals/conoids_spheroids.html" title="On Conoids and Spheroids: Paraboloids, Hyperboloids &amp; Spheroids">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <strong class="book-track-item is-active" aria-current="page">Overview</strong>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="summary.html">Summary</a>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="notes.html">Notes</a>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="epistle.html" title="Prefatory Letter to Eratosthenes &amp; Statical Lemmas 1–11"><span class="nav-label">Next</span> &rarr;</a>
@@ -122,42 +126,66 @@
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="the-method-of-mechanical-theorems">
         <span id="unit-method-of-mechanical-theorems-en"></span><span id="works-method-of-mechanical-theorems"></span><h1>The Method of Mechanical Theorems<a class="headerlink" href="#the-method-of-mechanical-theorems" title="Link to this heading">¶</a></h1>
-        <p class="rubric"><em>Περὶ τῶν μηχανικῶν θεωρημάτων πρὸς Ἐρατοσθένην ἔφοδος</em> — <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, deciphered by <a class="person-ref" id="occ-person-heiberg-1" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">J. L. Heiberg</a> (1906/1907), ed. &amp; trans. <a class="person-ref" id="occ-person-heath-1" href="../people/heath.html#person-heath" data-person="heath" title="Sir Thomas Little Heath (1861–1940) — Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">T. L. Heath</a> (<a class="citation-ref" id="occ-cite-heath-1912-1" href="../bibliography.html#cite-heath-1912" data-cite="heath:1912" title="Archimedes of Syracuse (ed. &amp; trans. T. L. Heath) — The Method of Archimedes, Recently Discovered by Heiberg: A Supplement to The Works of Archimedes, 1897 (Cambridge: At the University Press, 1912 (51 pp.))">heath:1912</a>, pp. 12–51)</p>
+        <p class="rubric"><em>Περὶ τῶν μηχανικῶν θεωρημάτων πρὸς Ἐρατοσθένην ἔφοδος</em> — <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, deciphered by <a class="person-ref" id="occ-person-heiberg-1" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">J. L. Heiberg</a> (1906/1907), ed. &amp; trans. <a class="person-ref" id="occ-person-heath-1" href="../people/heath.html" data-person="heath" title="Sir Thomas Little Heath (1861–1940): Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">T. L. Heath</a> (<a class="citation-ref" id="occ-cite-heath-1912-1" href="../bibliography.html#cite-heath-1912" data-cite="heath:1912" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">heath:1912</a>, pp. 12–51)</p>
         <div class="admonition note">
         <p class="admonition-title">Note</p>
-        <p><strong>Edition Track (English)</strong>: Public-domain Cambridge Supplement translation (<a class="citation-ref" id="occ-cite-heath-1912-2" href="../bibliography.html#cite-heath-1912" data-cite="heath:1912" title="Archimedes of Syracuse (ed. &amp; trans. T. L. Heath) — The Method of Archimedes, Recently Discovered by Heiberg: A Supplement to The Works of Archimedes, 1897 (Cambridge: At the University Press, 1912 (51 pp.))">heath:1912</a>, pp. 12–51; <a class="citation-ref" id="occ-cite-archimedes-methodus-1" href="../bibliography.html#cite-archimedes-methodus" data-cite="archimedes:methodus" title="Archimedes of Syracuse — The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος) (Heiberg II (2nd ed.), 426–507; Heath 1912, pp. 12–51)">archimedes:methodus</a>), verified page-by-page against 300 DPI scans of Heath (1912) and collated with <a class="person-ref" id="occ-person-heiberg-2" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Heiberg's</a> Palimpsest edition (<a class="citation-ref" id="occ-cite-heiberg-1907-1" href="../bibliography.html#cite-heiberg-1907" data-cite="heiberg:1907" title="Johan Ludvig Heiberg — Eine neue Archimedeshandschrift (Hermes: Zeitschrift für classische Philologie 42 (1907), pp. 235–303)">heiberg:1907</a>). Switch tracks above for the <strong>Summary</strong> or <strong>Notes</strong>.</p>
+        <p><strong>Edition Track (English)</strong>: Public-domain Cambridge Supplement translation (<a class="citation-ref" id="occ-cite-heath-1912-2" href="../bibliography.html#cite-heath-1912" data-cite="heath:1912" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">heath:1912</a>, pp. 12–51; <a class="citation-ref" id="occ-cite-archimedes-methodus-1" href="../bibliography.html#cite-archimedes-methodus" data-cite="archimedes:methodus" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">archimedes:methodus</a>), verified page-by-page against 300 DPI scans of Heath (1912) and collated with <a class="person-ref" id="occ-person-heiberg-2" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Heiberg's</a> Palimpsest edition (<a class="citation-ref" id="occ-cite-heiberg-1907-1" href="../bibliography.html#cite-heiberg-1907" data-cite="heiberg:1907" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">heiberg:1907</a>). Switch tracks above for the <strong>Summary</strong> or <strong>Notes</strong>.</p>
         </div>
         <div class="title-page docutils container">
         <div class="line-block">
         <div class="line"><strong>ΠΕΡΙ ΤΩΝ ΜΗΧΑΝΙΚΩΝ ΘΕΩΡΗΜΑΤΩΝ ΠΡΟΣ ΕΡΑΤΟΣΘΕΝΗΝ ΕΦΟΔΟΣ</strong></div>
         <div class="line"><em>ARCHIMEDIS METHODUS AD ERATOSTHENEM</em></div>
         <div class="line"><br /></div>
-        <div class="line"><strong>Author</strong>: <a class="person-ref" id="occ-person-archimedes-2" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (c. 287–212 BC)</div>
-        <div class="line"><strong>Critical Greek Edition</strong>: <a class="person-ref" id="occ-person-heiberg-3" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Johan Ludvig Heiberg</a> (Leipzig: Teubner, 1880–1881 / 1910–1915)</div>
-        <div class="line"><strong>Public-Domain English Edition</strong>: <a class="person-ref" id="occ-person-heath-2" href="../people/heath.html#person-heath" data-person="heath" title="Sir Thomas Little Heath (1861–1940) — Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">Sir Thomas Little Heath</a> (Cambridge University Press, 1897 &amp; 1912)</div>
+        <div class="line"><strong>Author</strong>: <a class="person-ref" id="occ-person-archimedes-2" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes of Syracuse</a> (c. 287–212 BC)</div>
+        <div class="line"><strong>Critical Greek Edition</strong>: <a class="person-ref" id="occ-person-heiberg-3" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">Johan Ludvig Heiberg</a> (Leipzig: Teubner, 1880–1881 / 1910–1915)</div>
+        <div class="line"><strong>Public-Domain English Edition</strong>: <a class="person-ref" id="occ-person-heath-2" href="../people/heath.html" data-person="heath" title="Sir Thomas Little Heath (1861–1940): Editor &amp; translator of The Works of Archimedes (1897) and The Method (1912)">Sir Thomas Little Heath</a> (Cambridge University Press, 1897 &amp; 1912)</div>
         </div>
         </div>
         <blockquote class="epigraph">
         <div><p>“For certain things first became clear to me by a mechanical method, although they had to be demonstrated by geometry afterwards because their investigation by the said method did not furnish an actual demonstration.”</p>
-        <p class="attribution">—<a class="person-ref" id="occ-person-archimedes-3" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, <em>The Method Addressed to Eratosthenes</em></p>
+        <p class="attribution">—<a class="person-ref" id="occ-person-archimedes-3" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, <em>The Method Addressed to Eratosthenes</em></p>
         </div></blockquote>
         <hr class="docutils" />
         <section class="level-2" id="table-of-contents">
         <h2>Table of Contents<a class="headerlink" href="#table-of-contents" title="Link to this heading">¶</a></h2>
             <section class="collection ">
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="epistle.html">Prefatory Letter to Eratosthenes & Statical Lemmas 1–11</a></h2>
-                      <p>“<strong>ARCHIMEDES TO ERATOSTHENES GREETING.</strong></p>
-                  </section>
+        <article class="card excerpt"
+                 data-card-id="the_method/epistle"
+                 data-card-type="section"
+                 data-title="Prefatory Letter to Eratosthenes &amp; Statical Lemmas 1–11"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Prefatory Letter to Eratosthenes &amp; Statical Lemmas 1–11 “ARCHIMEDES TO ERATOSTHENES GREETING.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="epistle.html">Prefatory Letter to Eratosthenes & Statical Lemmas 1–11</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure class="excerpt-svg">
-                    <a href="prop_01.html" aria-label="Proposition 1: Heuristic Slice Quadrature of the Parabola">
-                      <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 308" width="580" height="308" data-graphic-id="fig_method_lever" data-proposition="The Method 1" data-svg-scope="s-1515806e">
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>“<strong>ARCHIMEDES TO ERATOSTHENES GREETING.</strong></p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_01"
+                 data-card-type="proposition"
+                 data-title="Proposition 1: Heuristic Slice Quadrature of the Parabola"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 1: Heuristic Slice Quadrature of the Parabola Let ABC be a segment of a parabola bounded by the straight line AC and the parabola ABC. Bisect AC at D, draw DBE parallel to the diameter, and join AB, BC. Then shall the segment ABC be of the triangle ABC.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="prop_01.html" aria-label="Proposition 1: Heuristic Slice Quadrature of the Parabola">
+                <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 308" width="580" height="308" data-graphic-id="fig_method_lever" data-proposition="The Method 1" data-svg-scope="s-1515806e">
           <style>
             svg[data-svg-scope="s-1515806e"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif; font-style: normal; font-weight: 700 }
             svg[data-svg-scope="s-1515806e"] .geom-line { stroke: var(--geom-fg); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; fill: none }
@@ -238,130 +266,342 @@
             <text x="290.00" y="292.00" text-anchor="middle" class="geom-label-accent">Slice Equilibrium: KA · TG = AN · Slice(N)  ⇒  Heuristic Discovery Prior to Exhaustion</text>
           </g>
         </svg>
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="prop_01.html">Proposition 1: Heuristic Slice Quadrature of the Parabola</a></h2>
-                      <div class="enunciation">Let <span class="geom-ref" data-ref="ABC" title="ABC">ABC</span> be a <span class="term-ref glossary-term">segment of a parabola</span> bounded by the straight line <span class="geom-ref" data-ref="AC" title="AC">AC</span> and the parabola <span class="geom-ref" data-ref="ABC" title="ABC">ABC</span>. Bisect <span class="geom-ref" data-ref="AC" title="AC">AC</span> at <span class="geom-ref" data-ref="D" title="D">D</span>, draw <span class="geom-ref" data-ref="DBE" title="DBE">DBE</span> parallel to the diameter, and join <span class="geom-ref" data-ref="AB" title="AB">AB</span>, <span class="geom-ref" data-ref="BC" title="BC">BC</span>. Then shall the segment <span class="geom-ref" data-ref="ABC" title="ABC">ABC</span> be <span class="geom-eq-marker" data-assert-equal="\frac{4}{3}" hidden></span> of the triangle <span class="geom-ref" data-ref="ABC" title="ABC">ABC</span>.</div>
-                  </section>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_01.html">Proposition 1: Heuristic Slice Quadrature of the Parabola</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_02.html">Proposition 2: Mechanical Discovery of the Sphere Volume & Surface</a></h2>
-                      <div class="enunciation">
-                      <ol class="arabic simple">
-                      <li><p>Any sphere is (in respect of solid content) <strong>four times</strong> the cone with base equal to a great circle of the sphere and height equal to its radius; and (2) the cylinder with base equal to a great circle of the sphere and height equal to the diameter is <strong>:eq:`1frac{1}{2}` times</strong> the sphere.</p></li>
-                      </ol>
-                      </div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Let <span class="geom-ref" data-ref="ABC" title="ABC">ABC</span> be a <span class="term-ref glossary-term">segment of a parabola</span> bounded by the straight line <span class="geom-ref" data-ref="AC" title="AC">AC</span> and the parabola <span class="geom-ref" data-ref="ABC" title="ABC">ABC</span>. Bisect <span class="geom-ref" data-ref="AC" title="AC">AC</span> at <span class="geom-ref" data-ref="D" title="D">D</span>, draw <span class="geom-ref" data-ref="DBE" title="DBE">DBE</span> parallel to the diameter, and join <span class="geom-ref" data-ref="AB" title="AB">AB</span>, <span class="geom-ref" data-ref="BC" title="BC">BC</span>. Then shall the segment <span class="geom-ref" data-ref="ABC" title="ABC">ABC</span> be <span class="geom-eq-marker" data-assert-equal="\frac{4}{3}" hidden></span> of the triangle <span class="geom-ref" data-ref="ABC" title="ABC">ABC</span>.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_02"
+                 data-card-type="proposition"
+                 data-title="Proposition 2: Mechanical Discovery of the Sphere Volume &amp; Surface"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 2: Mechanical Discovery of the Sphere Volume &amp; Surface Any sphere is (in respect of solid content) four times the cone with base equal to a great circle of the sphere and height equal to its radius; and (2) the cylinder with base equal to a great circle of the sphere and height equal to the…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_02.html">Proposition 2: Mechanical Discovery of the Sphere Volume & Surface</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_03.html">Proposition 3: Volume of a Spheroid (Ellipsoid of Revolution)</a></h2>
-                      <div class="enunciation"><strong>Proposition 3.</strong> Any <span class="term-ref glossary-term">spheroid</span> is four times the cone which has its base equal to the greatest circle of the spheroid (perpendicular to the axis of revolution) and its height equal to half the axis; and the cylinder having the same base and height equal to the whole axis is <span class="geom-eq-marker" data-assert-equal="1\frac{1}{2}" hidden></span> times the spheroid.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Any sphere is (in respect of solid content) <strong>four times</strong> the cone with base equal to a great circle of the sphere and height equal to its radius; and (2) the cylinder with base equal to a great circle of the sphere and height equal to the diameter is <strong>:eq:`1frac{1}{2}` times</strong> the sphere.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_03"
+                 data-card-type="proposition"
+                 data-title="Proposition 3: Volume of a Spheroid (Ellipsoid of Revolution)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 3: Volume of a Spheroid (Ellipsoid of Revolution) Proposition 3. Any spheroid is four times the cone which has its base equal to the greatest circle of the spheroid (perpendicular to the axis of revolution) and its height equal to half the axis; and the cylinder having the same base and…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_03.html">Proposition 3: Volume of a Spheroid (Ellipsoid of Revolution)</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_04.html">Proposition 4: Volume of a Paraboloid of Revolution</a></h2>
-                      <div class="enunciation"><strong>Proposition 4.</strong> Any segment of a <span class="term-ref glossary-term">right-angled conoid</span> (paraboloid of revolution) cut off by a plane at right angles to the axis is <strong>:eq:`1frac{1}{2}` times</strong> the cone which has the same base as the segment and the same axis.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 3.</strong> Any <span class="term-ref glossary-term">spheroid</span> is four times the cone which has its base equal to the greatest circle of the spheroid (perpendicular to the axis of revolution) and its height equal to half the axis; and the cylinder having the same base and height equal to the whole axis is <span class="geom-eq-marker" data-assert-equal="1\frac{1}{2}" hidden></span> times the spheroid.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_04"
+                 data-card-type="proposition"
+                 data-title="Proposition 4: Volume of a Paraboloid of Revolution"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 4: Volume of a Paraboloid of Revolution Proposition 4. Any segment of a right-angled conoid (paraboloid of revolution) cut off by a plane at right angles to the axis is 1frac{1}{2} times the cone which has the same base as the segment and the same axis.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_04.html">Proposition 4: Volume of a Paraboloid of Revolution</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_05.html">Proposition 5: Centre of Gravity of a Paraboloid Segment</a></h2>
-                      <div class="enunciation"><strong>Proposition 5.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of a segment of a <span class="term-ref glossary-term">right-angled conoid</span> (paraboloid of revolution) cut off by a plane at right angles to the axis lies on the axis, dividing it so that the portion adjacent to the vertex is <strong>double</strong> the remaining portion adjacent to the base (<span class="geom-eq-marker" data-assert-equal="2 : 1" hidden></span> from vertex to base).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 4.</strong> Any segment of a <span class="term-ref glossary-term">right-angled conoid</span> (paraboloid of revolution) cut off by a plane at right angles to the axis is <strong>:eq:`1frac{1}{2}` times</strong> the cone which has the same base as the segment and the same axis.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_05"
+                 data-card-type="proposition"
+                 data-title="Proposition 5: Centre of Gravity of a Paraboloid Segment"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 5: Centre of Gravity of a Paraboloid Segment Proposition 5. The centre of gravity of a segment of a right-angled conoid (paraboloid of revolution) cut off by a plane at right angles to the axis lies on the axis, dividing it so that the portion adjacent to the vertex is double the…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_05.html">Proposition 5: Centre of Gravity of a Paraboloid Segment</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_06.html">Proposition 6: Centre of Gravity of a Hemisphere</a></h2>
-                      <div class="enunciation"><strong>Proposition 6.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of any hemisphere lies on its axis, dividing the radius in the ratio <span class="geom-eq-marker" data-assert-equal="5 : 3" hidden></span> from the vertex (pole) to the centre of the sphere (i.e. at distance <span class="geom-eq-marker" data-assert-equal="\frac{3}{8} r" hidden></span> from the base).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 5.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of a segment of a <span class="term-ref glossary-term">right-angled conoid</span> (paraboloid of revolution) cut off by a plane at right angles to the axis lies on the axis, dividing it so that the portion adjacent to the vertex is <strong>double</strong> the remaining portion adjacent to the base (<span class="geom-eq-marker" data-assert-equal="2 : 1" hidden></span> from vertex to base).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_06"
+                 data-card-type="proposition"
+                 data-title="Proposition 6: Centre of Gravity of a Hemisphere"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 6: Centre of Gravity of a Hemisphere Proposition 6. The centre of gravity of any hemisphere lies on its axis, dividing the radius in the ratio from the vertex (pole) to the centre of the sphere (i.e. at distance from the base).">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_06.html">Proposition 6: Centre of Gravity of a Hemisphere</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_07.html">Proposition 7: Volume of a Segment of a Sphere</a></h2>
-                      <div class="enunciation"><strong>Proposition 7.</strong> Any segment of a sphere has to the cone which has the same base as the segment and the same height the ratio which the sum of the radius of the sphere and the height of the complementary segment has to the height of the complementary segment (matching <em>Sphere and Cylinder</em> II.2).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 6.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of any hemisphere lies on its axis, dividing the radius in the ratio <span class="geom-eq-marker" data-assert-equal="5 : 3" hidden></span> from the vertex (pole) to the centre of the sphere (i.e. at distance <span class="geom-eq-marker" data-assert-equal="\frac{3}{8} r" hidden></span> from the base).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_07"
+                 data-card-type="proposition"
+                 data-title="Proposition 7: Volume of a Segment of a Sphere"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 7: Volume of a Segment of a Sphere Proposition 7. Any segment of a sphere has to the cone which has the same base as the segment and the same height the ratio which the sum of the radius of the sphere and the height of the complementary segment has to the height of the…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_07.html">Proposition 7: Volume of a Segment of a Sphere</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_08.html">Proposition 8: Volume of a Segment of a Spheroid</a></h2>
-                      <div class="enunciation"><strong>Proposition 8.</strong> Any segment of a <span class="term-ref glossary-term">spheroid</span> cut off by a plane at right angles to the axis bears to the cone with the same base and height the ratio of half the axis plus the height of the complementary segment to the height of the complementary segment (extending Prop. 7 to ellipsoids of revolution).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 7.</strong> Any segment of a sphere has to the cone which has the same base as the segment and the same height the ratio which the sum of the radius of the sphere and the height of the complementary segment has to the height of the complementary segment (matching <em>Sphere and Cylinder</em> II.2).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_08"
+                 data-card-type="proposition"
+                 data-title="Proposition 8: Volume of a Segment of a Spheroid"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 8: Volume of a Segment of a Spheroid Proposition 8. Any segment of a spheroid cut off by a plane at right angles to the axis bears to the cone with the same base and height the ratio of half the axis plus the height of the complementary segment to the height of the…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_08.html">Proposition 8: Volume of a Segment of a Spheroid</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_09.html">Proposition 9: Centre of Gravity of a Segment of a Sphere</a></h2>
-                      <div class="enunciation"><strong>Proposition 9.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of any segment of a sphere (of height <span class="geom-eq-marker" data-assert-equal="h" hidden></span> on a sphere of radius <span class="geom-eq-marker" data-assert-equal="r" hidden></span>) lies on its axis, dividing <span class="geom-eq-marker" data-assert-equal="h" hidden></span> from vertex to base in the ratio <span class="geom-eq-marker" data-assert-equal="(4r - h) : (2r - h) \cdot 2" hidden></span> — i.e., at distance <span class="geom-eq-marker" data-assert-equal="\frac{h(4r - h)}{4(3r - h)}" hidden></span> from the base.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 8.</strong> Any segment of a <span class="term-ref glossary-term">spheroid</span> cut off by a plane at right angles to the axis bears to the cone with the same base and height the ratio of half the axis plus the height of the complementary segment to the height of the complementary segment (extending Prop. 7 to ellipsoids of revolution).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_09"
+                 data-card-type="proposition"
+                 data-title="Proposition 9: Centre of Gravity of a Segment of a Sphere"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 9: Centre of Gravity of a Segment of a Sphere Proposition 9. The centre of gravity of any segment of a sphere (of height on a sphere of radius ) lies on its axis, dividing from vertex to base in the ratio — i.e., at distance from the base.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_09.html">Proposition 9: Centre of Gravity of a Segment of a Sphere</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_10.html">Proposition 10: Centre of Gravity of a Segment of a Spheroid</a></h2>
-                      <div class="enunciation"><strong>Proposition 10.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of any segment of a <span class="term-ref glossary-term">spheroid</span> cut off by a plane perpendicular to the axis divides the axis of the segment in the identical algebraic ratio to the corresponding spherical segment of Proposition 9.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 9.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of any segment of a sphere (of height <span class="geom-eq-marker" data-assert-equal="h" hidden></span> on a sphere of radius <span class="geom-eq-marker" data-assert-equal="r" hidden></span>) lies on its axis, dividing <span class="geom-eq-marker" data-assert-equal="h" hidden></span> from vertex to base in the ratio <span class="geom-eq-marker" data-assert-equal="(4r - h) : (2r - h) \cdot 2" hidden></span> — i.e., at distance <span class="geom-eq-marker" data-assert-equal="\frac{h(4r - h)}{4(3r - h)}" hidden></span> from the base.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_10"
+                 data-card-type="proposition"
+                 data-title="Proposition 10: Centre of Gravity of a Segment of a Spheroid"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 10: Centre of Gravity of a Segment of a Spheroid Proposition 10. The centre of gravity of any segment of a spheroid cut off by a plane perpendicular to the axis divides the axis of the segment in the identical algebraic ratio to the corresponding spherical segment of Proposition 9.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_10.html">Proposition 10: Centre of Gravity of a Segment of a Spheroid</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_11.html">Proposition 11: Hyperboloid Segment Volume & Centre of Gravity</a></h2>
-                      <div class="enunciation"><strong>Proposition 11.</strong> Determines by the mechanical slice-lever method both the volume ratio (to the inscribed cone) and the <span class="term-ref glossary-term">centre of gravity</span> along the axis of any segment of an <span class="term-ref glossary-term">obtuse-angled conoid</span> (two-sheeted hyperboloid of revolution), matching the results later proved by exhaustion in <em>On Conoids and Spheroids</em>.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 10.</strong> The <span class="term-ref glossary-term">centre of gravity</span> of any segment of a <span class="term-ref glossary-term">spheroid</span> cut off by a plane perpendicular to the axis divides the axis of the segment in the identical algebraic ratio to the corresponding spherical segment of Proposition 9.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_11"
+                 data-card-type="proposition"
+                 data-title="Proposition 11: Hyperboloid Segment Volume &amp; Centre of Gravity"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 11: Hyperboloid Segment Volume &amp; Centre of Gravity Proposition 11. Determines by the mechanical slice-lever method both the volume ratio (to the inscribed cone) and the centre of gravity along the axis of any segment of an obtuse-angled conoid (two-sheeted hyperboloid of revolution)…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_11.html">Proposition 11: Hyperboloid Segment Volume & Centre of Gravity</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_12.html">Proposition 12: Mechanical Slice Discovery of the Cylindrical Ungula</a></h2>
-                      <div class="enunciation"><strong>Proposition 12 (Cylindrical Ungula — Mechanical Method).</strong> If in a right prism with square base a cylinder be inscribed with its bases in opposite squares and its curved surface touching the four lateral faces, and a plane be drawn through one side of the square base and the centre of the opposite square, the <span class="term-ref glossary-term">cylindrical ungula</span> (hoof) cut off is <strong>one-sixth</strong> of the whole prism (<span class="geom-eq-marker" data-assert-equal="V = \frac{2}{3} r^2 h" hidden></span>).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 11.</strong> Determines by the mechanical slice-lever method both the volume ratio (to the inscribed cone) and the <span class="term-ref glossary-term">centre of gravity</span> along the axis of any segment of an <span class="term-ref glossary-term">obtuse-angled conoid</span> (two-sheeted hyperboloid of revolution), matching the results later proved by exhaustion in <em>On Conoids and Spheroids</em>.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_12"
+                 data-card-type="proposition"
+                 data-title="Proposition 12: Mechanical Slice Discovery of the Cylindrical Ungula"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 12: Mechanical Slice Discovery of the Cylindrical Ungula Proposition 12 (Cylindrical Ungula — Mechanical Method). If in a right prism with square base a cylinder be inscribed with its bases in opposite squares and its curved surface touching the four lateral faces, and a plane be drawn through…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_12.html">Proposition 12: Mechanical Slice Discovery of the Cylindrical Ungula</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_13.html">Proposition 13: Alternative Slice Balance for the Cylindrical Ungula</a></h2>
-                      <div class="enunciation"><strong>Proposition 13.</strong> Establishes the <span class="geom-eq-marker" data-assert-equal="1 : 6" hidden></span> prism-to-ungula ratio a second time via parabolic-section chords and vertical prism slices balanced in situ against a triangular prism, preparing the strict geometric exhaustion of Proposition 14.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 12 (Cylindrical Ungula — Mechanical Method).</strong> If in a right prism with square base a cylinder be inscribed with its bases in opposite squares and its curved surface touching the four lateral faces, and a plane be drawn through one side of the square base and the centre of the opposite square, the <span class="term-ref glossary-term">cylindrical ungula</span> (hoof) cut off is <strong>one-sixth</strong> of the whole prism (<span class="geom-eq-marker" data-assert-equal="V = \frac{2}{3} r^2 h" hidden></span>).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_13"
+                 data-card-type="proposition"
+                 data-title="Proposition 13: Alternative Slice Balance for the Cylindrical Ungula"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 13: Alternative Slice Balance for the Cylindrical Ungula Proposition 13. Establishes the prism-to-ungula ratio a second time via parabolic-section chords and vertical prism slices balanced in situ against a triangular prism, preparing the strict geometric exhaustion of Proposition 14.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_13.html">Proposition 13: Alternative Slice Balance for the Cylindrical Ungula</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_14.html">Proposition 14: Pure Geometric Exhaustion of the Cylindrical Ungula</a></h2>
-                      <div class="enunciation"><strong>Proposition 14.</strong> Strictly demonstrates geometrically—without mechanical postulates, using inscribed and circumscribed prism elements bounded by parabolic arcs and double indirect <span class="term-ref glossary-term">exhaustion</span>—that the <span class="term-ref glossary-term">cylindrical ungula</span> is <strong>one-sixth</strong> of the circumscribing square prism.</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 13.</strong> Establishes the <span class="geom-eq-marker" data-assert-equal="1 : 6" hidden></span> prism-to-ungula ratio a second time via parabolic-section chords and vertical prism slices balanced in situ against a triangular prism, preparing the strict geometric exhaustion of Proposition 14.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_14"
+                 data-card-type="proposition"
+                 data-title="Proposition 14: Pure Geometric Exhaustion of the Cylindrical Ungula"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 14: Pure Geometric Exhaustion of the Cylindrical Ungula Proposition 14. Strictly demonstrates geometrically—without mechanical postulates, using inscribed and circumscribed prism elements bounded by parabolic arcs and double indirect exhaustion—that the cylindrical ungula is one-sixth of the…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_14.html">Proposition 14: Pure Geometric Exhaustion of the Cylindrical Ungula</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="prop_15.html">Proposition 15: Mechanical & Geometric Cubature of the Bicylinder</a></h2>
-                      <div class="enunciation"><strong>Proposition 15 (The Archimedean Bicylinder).</strong> If two cylinders of equal diameter <span class="geom-eq-marker" data-assert-equal="2r" hidden></span> be inscribed at right angles to one another within a cube of edge <span class="geom-eq-marker" data-assert-equal="2r" hidden></span>, the solid common to both cylinders (<span class="term-ref glossary-term">bicylinder</span> / groin vault) is equal to <strong>two-thirds of the cube</strong> (<span class="geom-eq-marker" data-assert-equal="V = \frac{16}{3} r^3" hidden></span>).</div>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 14.</strong> Strictly demonstrates geometrically—without mechanical postulates, using inscribed and circumscribed prism elements bounded by parabolic arcs and double indirect <span class="term-ref glossary-term">exhaustion</span>—that the <span class="term-ref glossary-term">cylindrical ungula</span> is <strong>one-sixth</strong> of the circumscribing square prism.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="the_method/prop_15"
+                 data-card-type="proposition"
+                 data-title="Proposition 15: Mechanical &amp; Geometric Cubature of the Bicylinder"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 15: Mechanical &amp; Geometric Cubature of the Bicylinder Proposition 15 (The Archimedean Bicylinder). If two cylinders of equal diameter be inscribed at right angles to one another within a cube of edge , the solid common to both cylinders (bicylinder / groin vault) is equal to two-thirds of…">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_15.html">Proposition 15: Mechanical & Geometric Cubature of the Bicylinder</a></h2>
                 </div>
-              </article>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Proposition 15 (The Archimedean Bicylinder).</strong> If two cylinders of equal diameter <span class="geom-eq-marker" data-assert-equal="2r" hidden></span> be inscribed at right angles to one another within a cube of edge <span class="geom-eq-marker" data-assert-equal="2r" hidden></span>, the solid common to both cylinders (<span class="term-ref glossary-term">bicylinder</span> / groin vault) is equal to <strong>two-thirds of the cube</strong> (<span class="geom-eq-marker" data-assert-equal="V = \frac{16}{3} r^3" hidden></span>).</p>
+              </div>
+            </section>
+          </div>
+        </article>
             </section><div class="toctree-wrapper compound">
         </div>
         <div class="toctree-wrapper compound">
@@ -377,13 +617,38 @@
             <a class="book-nav-btn" href="../sphere_and_spirals/conoids_spheroids.html" title="On Conoids and Spheroids: Paraboloids, Hyperboloids &amp; Spheroids">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="#">The Method</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="#">The Method</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="epistle.html" title="Prefatory Letter to Eratosthenes &amp; Statical Lemmas 1–11"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">The Method</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -469,9 +734,10 @@
   <script src="../_static/documentation_options.js?v=59fadc99"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>

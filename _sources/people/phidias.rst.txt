@@ -2,7 +2,7 @@
 :death_year: -290
 :death_label: 290 BC
 :lifespan: fl. c. 290 BC
-:excerpt: Original Name / Form: Φειδίας*
+:description: Astronomer & father of Archimedes
 
 .. _person-phidias:
 

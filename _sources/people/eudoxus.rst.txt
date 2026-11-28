@@ -1,8 +1,9 @@
 :type: person
+:card_ref: catalog:people/eudoxus
 :death_year: -337
 :death_label: 337 BC
 :lifespan: c. 390–337 BC
-:excerpt: Original Name / Form: Εὔδοξος ὁ Κνίδιος*
+:description: Founder of the general theory of proportions & method of exhaustion
 
 .. _person-eudoxus:
 

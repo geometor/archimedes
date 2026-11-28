@@ -1,8 +1,9 @@
 :type: person
+:card_ref: catalog:people/thabit-ibn-qurra
 :death_year: 901
 :death_label: 901
 :lifespan: 836–901 AD
-:excerpt: Original Name / Form: Θάβιτ ἰμπν Κούρρα (ثابت بن قرة)*
+:description: Sabian mathematician & Arabic translator of Archimedes' Book of Lemmas
 
 .. _person-thabit-ibn-qurra:
 

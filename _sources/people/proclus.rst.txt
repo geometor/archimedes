@@ -1,10 +1,11 @@
 :type: person
+:card_ref: proclus:index
 :death_year: 485
 :death_label: 485
 :lifespan: 412–485 AD
 :site_url: https://geometor.github.io/proclus/
 :github_url: https://github.com/geometor/proclus
-:excerpt: Original Name / Form: Πρόκλος ὁ Διάδοχος*
+:description: Neoplatonic scholarch & historian of Greek geometry
 
 .. _person-proclus:
 

@@ -1,10 +1,11 @@
 :type: person
+:card_ref: kepler:index
 :death_year: 1630
 :death_label: 1630
 :lifespan: 1571–1630
 :site_url: https://geometor.github.io/kepler/
 :github_url: https://github.com/geometor/kepler
-:excerpt: Original Name / Form: Ioannes Keplerus*
+:description: Astronomer & geometer who re-proved all 13 Archimedean Solids
 
 .. _person-kepler:
 

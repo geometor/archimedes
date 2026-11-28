@@ -2,7 +2,7 @@
 :death_year: 1661
 :death_label: 1661
 :lifespan: 1608–1679 (ed. 1661
-:excerpt: Original Name / Form: Iohannes Alphonsus Borellius*
+:description: Editors of the 1661 Florence editio princeps of Liber Assumptorum
 
 .. _person-borelli:
 

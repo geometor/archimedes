@@ -4,7 +4,7 @@
 :lifespan: c. 287–212 BC
 :site_url: https://geometor.github.io/archimedes/
 :github_url: https://github.com/geometor/archimedes
-:excerpt: Original Name / Form: Ἀρχιμήδης ὁ Συρακούσιος*
+:description: Supreme geometer and founder of mathematical mechanics & hydrostatics
 
 .. _person-archimedes:
 

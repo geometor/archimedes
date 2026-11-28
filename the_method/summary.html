@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
@@ -94,7 +94,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-folio="Heath 1912, pp. 12–51 · Heiberg 1907 / II², 426–507" data-canonical-id="method-of-mechanical-theorems">
+    <article class="book-layout book-reading-pane" data-pagename="the_method/summary" data-folio="Heath 1912, pp. 12–51 · Heiberg 1907 / II², 426–507" data-canonical-id="method-of-mechanical-theorems" data-outline-src="outline-data.js" data-outline-url="outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -111,13 +111,17 @@
             <a class="book-nav-btn" href="../sphere_and_spirals/conoids_spheroids.html" title="On Conoids and Spheroids: Paraboloids, Hyperboloids &amp; Spheroids">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <a class="book-track-item" href="index.html">Overview</a>
-              <span class="book-track-sep">&middot;</span>
-              <strong class="book-track-item is-active" aria-current="page">Summary</strong>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="notes.html">Notes</a>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <a class="book-track-item" href="index.html">Overview</a>
+                <span class="book-track-sep">&middot;</span>
+                <strong class="book-track-item is-active" aria-current="page">Summary</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="epistle.html" title="Prefatory Letter to Eratosthenes &amp; Statical Lemmas 1–11"><span class="nav-label">Next</span> &rarr;</a>
@@ -130,7 +134,7 @@
         <p><em>Scope</em>: <strong>Heiberg (1907 / Vol. II², pp. 426–507)</strong> · <strong>Heath Supplement (1912), pp. 12–51</strong> · <em>Epistle to Eratosthenes, Lemmas 1–11 &amp; Propositions 1–15</em></p>
         <section class="level-2" id="unveiling-the-workshop-of-antiquity-s-greatest-geometer">
         <h2>Unveiling the Workshop of Antiquity’s Greatest Geometer<a class="headerlink" href="#unveiling-the-workshop-of-antiquity-s-greatest-geometer" title="Link to this heading">¶</a></h2>
-        <p>For over two millennia, <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html#person-archimedes" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC) — Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes'</a> published treatises inspired awe and perplexity: how did he guess exact ratios like <span class="geom-eq-marker" data-assert-equal="\frac{4}{3}" hidden></span>, <span class="geom-eq-marker" data-assert-equal="\frac{2}{3}" hidden></span>, <span class="geom-eq-marker" data-assert-equal="\frac{3}{8}r" hidden></span>, or <span class="geom-eq-marker" data-assert-equal="(AD + 3a) : (AD + 2a)" hidden></span> <em>before</em> setting up his intricate double-reductio exhaustion proofs? Deciphered by <a class="person-ref" id="occ-person-heiberg-1" href="../people/heiberg.html#person-heiberg" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928) — Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">J. L. Heiberg</a> in Constantinople in 1906 from the tenth-century Palimpsest (Codex C), <em>The Method</em> (<a class="citation-ref" id="occ-cite-archimedes-methodus-1" href="../bibliography.html#cite-archimedes-methodus" data-cite="archimedes:methodus" title="Archimedes of Syracuse — The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος) (Heiberg II (2nd ed.), 426–507; Heath 1912, pp. 12–51)">archimedes:methodus</a>) reveals Archimedes’ private analytic engine:</p>
+        <p>For over two millennia, <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes'</a> published treatises inspired awe and perplexity: how did he guess exact ratios like <span class="geom-eq-marker" data-assert-equal="\frac{4}{3}" hidden></span>, <span class="geom-eq-marker" data-assert-equal="\frac{2}{3}" hidden></span>, <span class="geom-eq-marker" data-assert-equal="\frac{3}{8}r" hidden></span>, or <span class="geom-eq-marker" data-assert-equal="(AD + 3a) : (AD + 2a)" hidden></span> <em>before</em> setting up his intricate double-reductio exhaustion proofs? Deciphered by <a class="person-ref" id="occ-person-heiberg-1" href="../people/heiberg.html" data-person="heiberg" title="Johan Ludvig Heiberg (1854–1928): Critical Teubner editor &amp; discoverer of the Archimedes Palimpsest (1906)">J. L. Heiberg</a> in Constantinople in 1906 from the tenth-century Palimpsest (Codex C), <em>The Method</em> (<a class="citation-ref" id="occ-cite-archimedes-methodus-1" href="../bibliography.html#cite-archimedes-methodus" data-cite="archimedes:methodus" title="Bibliography: Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works…">archimedes:methodus</a>) reveals Archimedes’ private analytic engine:</p>
         <ol class="arabic">
         <li><p><strong>Cavalieri Cross-Sections + Virtual Lever (:term:`ἔφοδος &lt;ephodion&gt;`)</strong>: Decompose an unknown area or solid <span class="geom-ref" data-ref="X" title="X">X</span> and a known comparison figure <span class="geom-ref" data-ref="Y" title="Y">Y</span> into one-parameter families of lower-dimensional slices <span class="geom-eq-marker" data-assert-equal="X(x), Y(x)" hidden></span> along axis <span class="geom-eq-marker" data-assert-equal="x \in [0, a]" hidden></span>. Using conic/quadric symptomata, construct a virtual lever arm <span class="geom-ref" data-ref="H" title="H">H</span> beyond the fulcrum <span class="geom-ref" data-ref="A" title="A">A</span> (<cite>HA = a</cite> or <cite>2r</cite>) so that <span class="geom-eq-marker" data-assert-equal="\frac{Y(x)}{X(x)} = \frac{HA}{x}" hidden></span>. Moving every slice <span class="geom-eq-marker" data-assert-equal="X(x)" hidden></span> to <span class="geom-ref" data-ref="H" title="H">H</span> concentrates <span class="geom-ref" data-ref="X" title="X">X</span> at a single point, balancing <span class="geom-ref" data-ref="Y" title="Y">Y</span> at its known centroid <span class="geom-eq-marker" data-assert-equal="\bar{x}_Y" hidden></span>:</p>
         <div class="math notranslate nohighlight">
@@ -207,13 +211,38 @@
             <a class="book-nav-btn" href="../sphere_and_spirals/conoids_spheroids.html" title="On Conoids and Spheroids: Paraboloids, Hyperboloids &amp; Spheroids">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="index.html">The Method</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="index.html">The Method</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="epistle.html" title="Prefatory Letter to Eratosthenes &amp; Statical Lemmas 1–11"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">The Method</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -299,9 +328,10 @@
   <script src="../_static/documentation_options.js?v=59fadc99"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../_static/js/search_highlight.js"></script>

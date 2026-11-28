@@ -2,7 +2,7 @@
 :death_year: 869
 :death_label: 869
 :lifespan: c. 790–869 AD
-:excerpt: Original Name / Form: Λέων ὁ Μαθηματικός*
+:description: Byzantine polymath & compiler of Archetype Codex A
 
 .. _person-leo-the-mathematician:
 
