@@ -2,7 +2,7 @@
 :death_year: -330
 :death_label: 330 BC
 :lifespan: fl. c. 330 BC
-:excerpt: Original Name / Form: Ἀρισταῖος ὁ Πρεσβύτερος*
+:description: Author of Solid Loci (Five Books on Conic Sections)
 
 .. _person-aristaeus:
 

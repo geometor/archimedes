@@ -1,10 +1,11 @@
 :type: person
+:card_ref: euclid:index
 :death_year: -300
 :death_label: 300 BC
 :lifespan: fl. c. 300 BC
 :site_url: https://geometor.github.io/euclid/
 :github_url: https://github.com/geometor/euclid
-:excerpt: Original Name / Form: Εὐκλείδης*
+:description: Author of the Elements & Conics
 
 .. _person-euclid:
 

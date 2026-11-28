@@ -1,8 +1,9 @@
 :type: person
+:card_ref: heron:index
 :lifespan: fl. c. 60 AD
 :site_url: https://geometor.github.io/heron/
 :github_url: https://github.com/geometor/heron
-:excerpt: Original Name / Form: Ἥρων ὁ Ἀλεξανδρεύς*
+:description: Geometer & engineer preserving citations to The Method and Mechanics
 
 .. _person-heron:
 

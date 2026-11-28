@@ -2,7 +2,7 @@
 :death_year: -216
 :death_label: 216 BC
 :lifespan: c. 266–216 BC
-:excerpt: Original Name / Form: Γέλων*
+:description: Co-regent of Syracuse & addressee of The Sand-Reckoner
 
 .. _person-gelon:
 

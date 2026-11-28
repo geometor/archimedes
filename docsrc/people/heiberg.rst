@@ -1,8 +1,9 @@
 :type: person
+:card_ref: catalog:people/heiberg
 :death_year: 1928
 :death_label: 1928
 :lifespan: 1854–1928
-:excerpt: Original Name / Form: Iohannes Ludovicus Heiberg*
+:description: Critical Teubner editor & discoverer of the Archimedes Palimpsest (1906)
 
 .. _person-heiberg:
 

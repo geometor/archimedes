@@ -2,7 +2,7 @@
 :death_year: -215
 :death_label: 215 BC
 :lifespan: c. 308–215 BC
-:excerpt: Original Name / Form: Ἱέρων Β΄*
+:description: Ruler of Syracuse & kinsman-patron of Archimedes
 
 .. _person-hiero-ii:
 

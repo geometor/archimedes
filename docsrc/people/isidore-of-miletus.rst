@@ -2,7 +2,7 @@
 :death_year: 537
 :death_label: 537
 :lifespan: c. 442–537 AD
-:excerpt: Original Name / Form: Ἰσίδωρος ὁ Μιλήσιος*
+:description: Architect of Hagia Sophia & editor of Archimedes' Byzantine recension
 
 .. _person-isidore-of-miletus:
 

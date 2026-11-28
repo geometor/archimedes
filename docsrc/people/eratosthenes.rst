@@ -1,8 +1,9 @@
 :type: person
+:card_ref: catalog:people/eratosthenes
 :death_year: -194
 :death_label: 194 BC
 :lifespan: c. 276–194 BC
-:excerpt: Original Name / Form: Ἐρατοσθένης ὁ Κυρηναῖος*
+:description: Chief Librarian at Alexandria, geometer & addressee of The Method
 
 .. _person-eratosthenes:
 

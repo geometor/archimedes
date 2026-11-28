@@ -1,10 +1,11 @@
 :type: person
+:card_ref: pacioli:index
 :death_year: 1517
 :death_label: 1517
 :lifespan: c. 1447–1517
 :site_url: https://geometor.github.io/pacioli/
 :github_url: https://github.com/geometor/pacioli
-:excerpt: Original Name / Form: Fra Luca Bartolomeo de Pacioli*
+:description: Franciscan geometer & author of De Divina Proportione (1509)
 
 .. _person-pacioli:
 

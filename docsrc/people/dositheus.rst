@@ -2,7 +2,7 @@
 :death_year: -230
 :death_label: 230 BC
 :lifespan: fl. c. 230 BC
-:excerpt: Original Name / Form: Δωσίθεος ὁ Πηλουσιώτης*
+:description: Alexandrian geometer, pupil of Conon & recipient of five Archimedean treatises
 
 .. _person-dositheus:
 

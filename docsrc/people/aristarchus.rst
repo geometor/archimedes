@@ -2,7 +2,7 @@
 :death_year: -230
 :death_label: 230 BC
 :lifespan: c. 310–230 BC
-:excerpt: Original Name / Form: Ἀρίσταρχος ὁ Σάμιος*
+:description: Mathematician & founder of ancient heliocentric astronomy
 
 .. _person-aristarchus:
 

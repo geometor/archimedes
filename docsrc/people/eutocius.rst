@@ -1,8 +1,9 @@
 :type: person
+:card_ref: catalog:people/eutocius
 :death_year: 540
 :death_label: 540
 :lifespan: c. 480–540 AD
-:excerpt: Original Name / Form: Εὐτόκιος ὁ Ἀσκαλωνίτης*
+:description: Author of the surviving Greek Commentaries on Archimedes
 
 .. _person-eutocius:
 

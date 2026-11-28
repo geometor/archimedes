@@ -2,7 +2,7 @@
 :death_year: -370
 :death_label: 370 BC
 :lifespan: c. 460–370 BC
-:excerpt: Original Name / Form: Δημόκριτος ὁ Ἀβδηρίτης*
+:description: Atomist philosopher & pioneer of infinitesimal volume discovery
 
 .. _person-democritus:
 

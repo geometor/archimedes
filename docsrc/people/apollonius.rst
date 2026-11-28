@@ -1,10 +1,11 @@
 :type: person
+:card_ref: apollonius:index
 :death_year: -190
 :death_label: 190 BC
 :lifespan: c. 240–190 BC
 :site_url: https://geometor.github.io/apollonius/
 :github_url: https://github.com/geometor/apollonius
-:excerpt: Original Name / Form: Ἀπολλώνιος ὁ Περγαῖος*
+:description: The 'Great Geometer', author of Conics & Okytokion
 
 .. _person-apollonius:
 
