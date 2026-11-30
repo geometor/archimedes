@@ -34,3 +34,4 @@ docsrc/modules/api/
 resources/sources/*.pdf
 resources/works/sources/*.pdf
 resources/works/scans/*.png
+docsrc/_static/social/*.png.sha
