@@ -596,27 +596,226 @@
         "unit-book-of-lemmas-summary"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/ecchellensis-borelli-1661": {
+      "id": "concordance/ecchellensis-borelli-1661",
+      "docname": "concordance/ecchellensis-borelli-1661",
+      "type": "reference",
+      "title": "Ecchellensis Borelli:1661",
+      "url": "https://geometor.github.io/archimedes/concordance/ecchellensis-borelli-1661.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[ecchellensis-borelli:1661] (1661) — Archimedis Liber Assumptorum, interprete Thebit Ben-Kora exponente Almochtasso [ecchellensis-borelli:1661] — Abraham Ecchellensis & Giovanni Alfonso Borelli (eds.)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Ecchellensis Borelli:1661",
+      "facets": {
+        "year": "1661",
+        "year_sort": 1661,
+        "year_display": "1661",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "ecchellensis_borelli_1661"
+      },
+      "labels": [
+        "cite-ecchellensis-borelli:1661"
+      ]
+    },
+    "concordance/geometor-etc": {
+      "id": "concordance/geometor-etc",
+      "docname": "concordance/geometor-etc",
+      "type": "reference",
+      "title": "Geometor:Etc",
+      "url": "https://geometor.github.io/archimedes/concordance/geometor-etc.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[geometor:etc] — GEOMETOR • etc: Encyclopedia of Triangle Centers [geometor:etc] — Clark Kimberling / GEOMETOR, GEOMETOR • etc: Encyclopedia of Triangle Centers (X(2) Centroid & Homogeneous Barycentric…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Geometor:Etc",
+      "facets": {
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "geometor_etc"
+      },
+      "labels": [
+        "cite-geometor:etc"
+      ]
+    },
+    "concordance/geometor-pacioli": {
+      "id": "concordance/geometor-pacioli",
+      "docname": "concordance/geometor-pacioli",
+      "type": "reference",
+      "title": "Geometor:Pacioli",
+      "url": "https://geometor.github.io/archimedes/concordance/geometor-pacioli.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[geometor:pacioli] (1509) — GEOMETOR • pacioli: De Divina Proportione (1509) [geometor:pacioli] — Luca Pacioli / GEOMETOR, GEOMETOR • pacioli: De Divina Proportione (1509) (geometor/pacioli). Renaissance…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Geometor:Pacioli",
+      "facets": {
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "geometor_pacioli"
+      },
+      "labels": [
+        "cite-geometor:pacioli"
+      ]
+    },
+    "concordance/geometor-pappus": {
+      "id": "concordance/geometor-pappus",
+      "docname": "concordance/geometor-pappus",
+      "type": "reference",
+      "title": "Geometor:Pappus",
+      "url": "https://geometor.github.io/archimedes/concordance/geometor-pappus.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[geometor:pappus] (ca. 340 CE) — GEOMETOR • pappus: Projective & Classical Configurations from the Synagoge [geometor:pappus] — Pappus of Alexandria / GEOMETOR, GEOMETOR • pappus: Projective & Classical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Geometor:Pappus",
+      "facets": {
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "geometor_pappus"
+      },
+      "labels": [
+        "cite-geometor:pappus"
+      ]
+    },
+    "concordance/geometor-wildberger": {
+      "id": "concordance/geometor-wildberger",
+      "docname": "concordance/geometor-wildberger",
+      "type": "reference",
+      "title": "Geometor:Wildberger",
+      "url": "https://geometor.github.io/archimedes/concordance/geometor-wildberger.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[geometor:wildberger] — GEOMETOR • wildberger: Divine Proportions & Rational Trigonometry [geometor:wildberger] — N. J. Wildberger / GEOMETOR, GEOMETOR • wildberger: Divine Proportions & Rational…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Geometor:Wildberger",
+      "facets": {
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "geometor_wildberger"
+      },
+      "labels": [
+        "cite-geometor:wildberger"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "apparatus",
       "title": "Heiberg–Heath–GEOMETOR Concordance",
-      "url": "https://geometor.github.io/archimedes/concordance.html",
+      "url": "https://geometor.github.io/archimedes/concordance/",
       "kicker": "GEOMETOR • archimedes",
       "description": "Master cross-reference of Archimedes’ canon across Johan Ludvig Heiberg’s critical Teubner editions (heiberg:1880, heiberg:1881), Sir Thomas Little Heath’s Cambridge editions (heath:1897, heath:1912), and the constructive & philosophical…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image_alt": "Heiberg–Heath–GEOMETOR Concordance",
       "labels": [
-        "works-concordance",
-        "cite-venatorius:1544",
-        "cite-ecchellensis-borelli:1661",
-        "cite-pappus:synagoge:iv",
-        "cite-pappus:synagoge:v",
-        "cite-geometor:etc",
-        "cite-geometor:pacioli",
-        "cite-geometor:pappus",
-        "cite-geometor:wildberger"
+        "works-concordance"
+      ]
+    },
+    "concordance/pappus-synagoge-iv": {
+      "id": "concordance/pappus-synagoge-iv",
+      "docname": "concordance/pappus-synagoge-iv",
+      "type": "reference",
+      "title": "Pappus:Synagoge:Iv",
+      "url": "https://geometor.github.io/archimedes/concordance/pappus-synagoge-iv.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[pappus:synagoge:iv] (ca. 340 CE) — Mathematical Collection (Συναγωγή), Book IV [pappus:synagoge:iv] — Pappus of Alexandria, Mathematical Collection (Συναγωγή), Book IV (Props. 14–25 & 36–44 (ed. Hultsch…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Pappus:Synagoge:Iv",
+      "facets": {
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1876",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge_iv"
+      },
+      "labels": [
+        "cite-pappus:synagoge:iv"
+      ]
+    },
+    "concordance/pappus-synagoge-v": {
+      "id": "concordance/pappus-synagoge-v",
+      "docname": "concordance/pappus-synagoge-v",
+      "type": "reference",
+      "title": "Pappus:Synagoge:V",
+      "url": "https://geometor.github.io/archimedes/concordance/pappus-synagoge-v.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[pappus:synagoge:v] (ca. 340 CE) — Mathematical Collection (Συναγωγή), Book V, Prop. 19 [pappus:synagoge:v] — Pappus of Alexandria, Mathematical Collection (Συναγωγή), Book V, Prop. 19 (Hultsch Vol. I, pp.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Pappus:Synagoge:V",
+      "facets": {
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1876",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge_v"
+      },
+      "labels": [
+        "cite-pappus:synagoge:v"
+      ]
+    },
+    "concordance/venatorius-1544": {
+      "id": "concordance/venatorius-1544",
+      "docname": "concordance/venatorius-1544",
+      "type": "reference",
+      "title": "Venatorius:1544",
+      "url": "https://geometor.github.io/archimedes/concordance/venatorius-1544.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[venatorius:1544] (1544) — Ἀρχιμήδους τοῦ Συρακουσίου τὰ μέχρι νῦν σωζόμενα ἅπαντα (Archimedis Syracusani Philosophi ac Geometrae Excellentissimi Opera [venatorius:1544] — Thomas Gechauff Venatorius (ed.)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Venatorius:1544",
+      "facets": {
+        "year": "1544",
+        "year_sort": 1544,
+        "year_display": "1544",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "venatorius_1544"
+      },
+      "labels": [
+        "cite-venatorius:1544"
       ]
     },
     "equilibrium_of_planes/book_02_prop_01": {
@@ -2437,6 +2636,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "heath_1897_archimedes"
+      },
       "labels": [
         "source-heath-1897-archimedes"
       ]
@@ -2986,15 +3188,15 @@
     "lemmas-neusis": "book_of_lemmas/prop_08",
     "lemmas-salinon": "book_of_lemmas/prop_14",
     "unit-book-of-lemmas-summary": "book_of_lemmas/summary",
-    "works-concordance": "concordance",
-    "cite-venatorius:1544": "concordance",
-    "cite-ecchellensis-borelli:1661": "concordance",
-    "cite-pappus:synagoge:iv": "concordance",
-    "cite-pappus:synagoge:v": "concordance",
-    "cite-geometor:etc": "concordance",
-    "cite-geometor:pacioli": "concordance",
-    "cite-geometor:pappus": "concordance",
-    "cite-geometor:wildberger": "concordance",
+    "cite-ecchellensis-borelli:1661": "concordance/ecchellensis-borelli-1661",
+    "cite-geometor:etc": "concordance/geometor-etc",
+    "cite-geometor:pacioli": "concordance/geometor-pacioli",
+    "cite-geometor:pappus": "concordance/geometor-pappus",
+    "cite-geometor:wildberger": "concordance/geometor-wildberger",
+    "works-concordance": "concordance/index",
+    "cite-pappus:synagoge:iv": "concordance/pappus-synagoge-iv",
+    "cite-pappus:synagoge:v": "concordance/pappus-synagoge-v",
+    "cite-venatorius:1544": "concordance/venatorius-1544",
     "works-equilibrium-of-planes": "equilibrium_of_planes/index",
     "unit-equilibrium-of-planes-en": "equilibrium_of_planes/index",
     "unit-equilibrium-of-planes-notes": "equilibrium_of_planes/notes",

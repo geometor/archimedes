@@ -4,7 +4,7 @@
 :year_label: ca. 520 CE
 :edition_year: 1915
 :citation_key: eutocius_in_archimedem
-:description: * [eutocius:in-archimedem] — Eutocius of Ascalon, Commentarii in libros De Sphaera et Cylindro, In Dimensionem Circuli, In libros De Planorum Aequilibriis (Heiberg Vol. III (Teubner, 1881 / 1915)). Sole ancient…
+:description: [eutocius:in-archimedem] — Eutocius of Ascalon, Commentarii in libros De Sphaera et Cylindro, In Dimensionem Circuli, In libros De Planorum Aequilibriis (Heiberg Vol. III (Teubner, 1881 / 1915)). Sole ancient…
 
 .. _cite-eutocius:in-archimedem:
 

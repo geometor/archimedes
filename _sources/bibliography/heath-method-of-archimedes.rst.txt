@@ -5,7 +5,7 @@
 :edition_year: 1912
 :card_ref: euclid:heath/index
 :citation_key: heath_method_of_archimedes
-:description: * [heath:method-of-archimedes] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Method of Archimedes, Recently Discovered by Heiberg (Cambridge: At the University Press, 1912). Cross-corpus canonical…
+:description: [heath:method-of-archimedes] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Method of Archimedes, Recently Discovered by Heiberg (Cambridge: At the University Press, 1912). Cross-corpus canonical…
 
 .. _cite-heath:method-of-archimedes:
 

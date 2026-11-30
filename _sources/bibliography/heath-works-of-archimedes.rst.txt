@@ -5,7 +5,7 @@
 :edition_year: 1897
 :card_ref: euclid:heath/index
 :citation_key: heath_works_of_archimedes
-:description: * [heath:works-of-archimedes] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Works of Archimedes (Cambridge: At the University Press, 1897). Cross-corpus canonical citation key matching…
+:description: [heath:works-of-archimedes] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Works of Archimedes (Cambridge: At the University Press, 1897). Cross-corpus canonical citation key matching…
 
 .. _cite-heath:works-of-archimedes:
 

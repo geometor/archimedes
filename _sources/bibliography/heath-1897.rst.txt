@@ -4,7 +4,7 @@
 :year_label: ca. 240 BCE
 :edition_year: 1897
 :citation_key: heath_1897
-:description: * [heath:1897] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Works of Archimedes, edited in modern notation with introductory chapters (Cambridge: At the University Press, 1897 (clxxxvi + 326 pp.)).…
+:description: [heath:1897] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Works of Archimedes, edited in modern notation with introductory chapters (Cambridge: At the University Press, 1897 (clxxxvi + 326 pp.)).…
 
 .. _cite-heath:1897:
 
