@@ -78,7 +78,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Archimedes, Dositheus, Eratosthenes, Eutocius, Thābit ibn Qurra, Heiberg, and Heath
-      * :doc:`Concordance <concordance>` & :doc:`Bibliography <bibliography>` — Proposition numbering across editions and critical sources
+      * :doc:`Concordance <concordance>` & :doc:`Bibliography </bibliography/index>` — Proposition numbering across editions and critical sources
       * :doc:`Glossary <glossary>` — Key Doric Greek, mechanical, and geometric terms
 
    .. container:: home-col
@@ -101,7 +101,7 @@ Reference & Project
    book_of_lemmas/index
    arenarius/index
    people/index
-   bibliography
+   bibliography/index
    concordance
    glossary
    usage/index

@@ -235,3 +235,48 @@ Canonical Proposition & Ecosystem Concordance
      - Heiberg II, 242–293 (2nd ed. II, 216–259); Heath 1897, pp. 221–232
      - Aristarchus's heliocentric cosmos, solar angular diameter bounds (90°/200 < d < 90°/164), myriad-octad exponents up to 10^(8·10^16), and < 10^63 (10^51 common) cosmic sand bound
      - **euclid**: IX.8–9 (geometric progressions & law of exponents)
+
+Subsequent Scholarship & Mathematical Lineage
+---------------------------------------------
+
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—housed here in the Concordance rather than the primary :doc:`Bibliography <bibliography/index>`:
+
+.. _cite-venatorius:1544:
+
+* **[venatorius:1544]** (1544) — *Ἀρχιμήδους τοῦ Συρακουσίου τὰ μέχρι νῦν σωζόμενα ἅπαντα (Archimedis Syracusani Philosophi ac Geometrae Excellentissimi Opera*
+  * [venatorius:1544] — Thomas Gechauff Venatorius (ed.), Ἀρχιμήδους τοῦ Συρακουσίου τὰ μέχρι νῦν σωζόμενα ἅπαντα (Archimedis Syracusani Philosophi ac Geometrae Excellentissimi Opera, Editio Princeps) (Basel…
+
+.. _cite-ecchellensis-borelli:1661:
+
+* **[ecchellensis-borelli:1661]** (1661) — *Archimedis Liber Assumptorum, interprete Thebit Ben-Kora exponente Almochtasso*
+  * [ecchellensis-borelli:1661] — Abraham Ecchellensis & Giovanni Alfonso Borelli (eds.), Archimedis Liber Assumptorum, interprete Thebit Ben-Kora exponente Almochtasso (Florence: Ex Typographia Stellae, 1661…
+
+.. _cite-pappus:synagoge:iv:
+
+* **[pappus:synagoge:iv]** (ca. 340 CE) — *Mathematical Collection (Συναγωγή), Book IV*
+  * [pappus:synagoge:iv] — Pappus of Alexandria, Mathematical Collection (Συναγωγή), Book IV (Props. 14–25 & 36–44 (ed. Hultsch, Vol. I, 1876)). Preserves the 'ancient proposition' on the infinite chain of tangent…
+
+.. _cite-pappus:synagoge:v:
+
+* **[pappus:synagoge:v]** (ca. 340 CE) — *Mathematical Collection (Συναγωγή), Book V, Prop. 19*
+  * [pappus:synagoge:v] — Pappus of Alexandria, Mathematical Collection (Συναγωγή), Book V, Prop. 19 (Hultsch Vol. I, pp. 350–358 (1876)). Primary ancient witness recording the exact face counts and polygon…
+
+.. _cite-geometor:etc:
+
+* **[geometor:etc]** — *GEOMETOR • etc: Encyclopedia of Triangle Centers*
+  * [geometor:etc] — Clark Kimberling / GEOMETOR, GEOMETOR • etc: Encyclopedia of Triangle Centers (X(2) Centroid & Homogeneous Barycentric Coordinates (geometor/etc)). Archimedes' On the Equilibrium of Planes…
+
+.. _cite-geometor:pacioli:
+
+* **[geometor:pacioli]** (1509) — *GEOMETOR • pacioli: De Divina Proportione (1509)*
+  * [geometor:pacioli] — Luca Pacioli / GEOMETOR, GEOMETOR • pacioli: De Divina Proportione (1509) (geometor/pacioli). Renaissance reconstruction of the truncated and semi-regular Archimedean polyhedra illustrated…
+
+.. _cite-geometor:pappus:
+
+* **[geometor:pappus]** (ca. 340 CE) — *GEOMETOR • pappus: Projective & Classical Configurations from the Synagoge*
+  * [geometor:pappus] — Pappus of Alexandria / GEOMETOR, GEOMETOR • pappus: Projective & Classical Configurations from the Synagoge (geometor/pappus). Companion constructive repository linking Pappus's Collection…
+
+.. _cite-geometor:wildberger:
+
+* **[geometor:wildberger]** — *GEOMETOR • wildberger: Divine Proportions & Rational Trigonometry*
+  * [geometor:wildberger] — N. J. Wildberger / GEOMETOR, GEOMETOR • wildberger: Divine Proportions & Rational Trigonometry (Archimedes' Function / Quadrea A(Q1, Q2, Q3) (geometor/wildberger)). Formalizes…

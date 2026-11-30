@@ -123,49 +123,227 @@
         "unit-semi-regular-solids-arenarius-summary"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
-      "type": "apparatus",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/archimedes/bibliography.html",
+    "bibliography/geometor-euclid": {
+      "id": "bibliography/geometor-euclid",
+      "docname": "bibliography/geometor-euclid",
+      "type": "reference",
+      "title": "GEOMETOR • euclid & elements: The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/archimedes/bibliography/geometor-euclid.html",
       "kicker": "GEOMETOR • archimedes",
-      "description": "Archival editions, ancient mathematical commentaries, and GEOMETOR companion codices referenced via the :cite: role throughout the Works and Method of Archimedes.",
-      "description_source": "fallback",
+      "description": "[geometor:euclid] — Sir Thomas Little Heath / GEOMETOR, GEOMETOR • euclid & elements: The Thirteen Books of Euclid’s Elements (geometor/euclid & geometor/elements). Sister Digital Scriptorium edition of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "GEOMETOR • euclid & elements: The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "[geometor:euclid]",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "geometor_euclid"
+      },
+      "labels": [
+        "cite-geometor:euclid"
+      ]
+    },
+    "bibliography/heath-1897": {
+      "id": "bibliography/heath-1897",
+      "docname": "bibliography/heath-1897",
+      "type": "reference",
+      "title": "The Works of Archimedes, edited in modern notation with introductory chapters",
+      "url": "https://geometor.github.io/archimedes/bibliography/heath-1897.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heath:1897] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Works of Archimedes, edited in modern notation with introductory chapters (Cambridge: At the University Press, 1897 (clxxxvi + 326 pp.)).…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "The Works of Archimedes, edited in modern notation with introductory chapters",
+      "facets": {
+        "author": "[heath:1897]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "heath_1897"
+      },
+      "labels": [
+        "cite-heath:1897"
+      ]
+    },
+    "bibliography/heath-1912": {
+      "id": "bibliography/heath-1912",
+      "docname": "bibliography/heath-1912",
+      "type": "reference",
+      "title": "The Method of Archimedes, Recently Discovered by Heiberg: A Supplement to The Works of Archimedes, 1897",
+      "url": "https://geometor.github.io/archimedes/bibliography/heath-1912.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heath:1912] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Method of Archimedes, Recently Discovered by Heiberg: A Supplement to The Works of Archimedes, 1897 (Cambridge: At the University Press…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "The Method of Archimedes, Recently Discovered by Heiberg: A Supplement to The Works of Archimedes, 1897",
+      "facets": {
+        "author": "[heath:1912]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1907"
+      },
+      "bib": {
+        "citation_key": "heath_1912"
+      },
+      "labels": [
+        "cite-heath:1912"
+      ]
+    },
+    "bibliography/heath-method-of-archimedes": {
+      "id": "bibliography/heath-method-of-archimedes",
+      "docname": "bibliography/heath-method-of-archimedes",
+      "type": "reference",
+      "title": "The Method of Archimedes, Recently Discovered by Heiberg",
+      "url": "https://geometor.github.io/archimedes/bibliography/heath-method-of-archimedes.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heath:method-of-archimedes] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Method of Archimedes, Recently Discovered by Heiberg (Cambridge: At the University Press, 1912). Cross-corpus canonical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "The Method of Archimedes, Recently Discovered by Heiberg",
+      "facets": {
+        "author": "[heath:method-of-archimedes]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1912"
+      },
+      "bib": {
+        "citation_key": "heath_method_of_archimedes"
+      },
+      "labels": [
+        "cite-heath:method-of-archimedes"
+      ]
+    },
+    "bibliography/heath-works-of-archimedes": {
+      "id": "bibliography/heath-works-of-archimedes",
+      "docname": "bibliography/heath-works-of-archimedes",
+      "type": "reference",
+      "title": "The Works of Archimedes",
+      "url": "https://geometor.github.io/archimedes/bibliography/heath-works-of-archimedes.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heath:works-of-archimedes] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Works of Archimedes (Cambridge: At the University Press, 1897). Cross-corpus canonical citation key matching…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "The Works of Archimedes",
+      "facets": {
+        "author": "[heath:works-of-archimedes]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "heath_works_of_archimedes"
+      },
+      "labels": [
+        "cite-heath:works-of-archimedes"
+      ]
+    },
+    "bibliography/heiberg-1880": {
+      "id": "bibliography/heiberg-1880",
+      "docname": "bibliography/heiberg-1880",
+      "type": "reference",
+      "title": "Archimedis Opera Omnia cum commentariis Eutocii, Vol. I",
+      "url": "https://geometor.github.io/archimedes/bibliography/heiberg-1880.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heiberg:1880] — Archimedes of Syracuse (ed. Johan Ludvig Heiberg), Archimedis Opera Omnia cum commentariis Eutocii, Vol. I (Leipzig: B. G. Teubner, 1880 (2nd rev. ed. 1910)). Critical Teubner Greek text of De…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Archimedis Opera Omnia cum commentariis Eutocii, Vol. I",
+      "facets": {
+        "author": "[heiberg:1880]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1910"
+      },
+      "bib": {
+        "citation_key": "heiberg_1880"
+      },
+      "labels": [
+        "cite-heiberg:1880"
+      ]
+    },
+    "bibliography/heiberg-1881": {
+      "id": "bibliography/heiberg-1881",
+      "docname": "bibliography/heiberg-1881",
+      "type": "reference",
+      "title": "Archimedis Opera Omnia cum commentariis Eutocii, Vol. II",
+      "url": "https://geometor.github.io/archimedes/bibliography/heiberg-1881.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heiberg:1881] — Archimedes of Syracuse (ed. Johan Ludvig Heiberg), Archimedis Opera Omnia cum commentariis Eutocii, Vol. II (Leipzig: B. G. Teubner, 1881 (2nd rev. ed. 1913)). Critical Teubner text of De…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Archimedis Opera Omnia cum commentariis Eutocii, Vol. II",
+      "facets": {
+        "author": "[heiberg:1881]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1913"
+      },
+      "bib": {
+        "citation_key": "heiberg_1881"
+      },
+      "labels": [
+        "cite-heiberg:1881"
+      ]
+    },
+    "bibliography/heiberg-archimedis-opera": {
+      "id": "bibliography/heiberg-archimedis-opera",
+      "docname": "bibliography/heiberg-archimedis-opera",
+      "type": "reference",
+      "title": "Archimedis Opera Omnia cum commentariis Eutocii (Vols. I–III)",
+      "url": "https://geometor.github.io/archimedes/bibliography/heiberg-archimedis-opera.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heiberg:archimedis-opera] — Archimedes of Syracuse (ed. Johan Ludvig Heiberg), Archimedis Opera Omnia cum commentariis Eutocii (Vols. I–III) (Leipzig: B. G. Teubner, 1880–1881 (2nd ed. 1910–1915)).…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Archimedis Opera Omnia cum commentariis Eutocii (Vols. I–III)",
+      "facets": {
+        "author": "[heiberg:archimedis-opera]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1915"
+      },
+      "bib": {
+        "citation_key": "heiberg_archimedis_opera"
+      },
+      "labels": [
+        "cite-heiberg:archimedis-opera"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/archimedes/bibliography/",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "Works cited and referenced inside the original treatises (through 212 BCE).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "works-bibliography",
-        "cite-heath:1897",
-        "cite-heath:works-of-archimedes",
-        "cite-heath:1912",
-        "cite-heath:method-of-archimedes",
-        "cite-heiberg:1880",
-        "cite-heiberg:1881",
-        "cite-heiberg:archimedis-opera",
-        "cite-heiberg:1907",
-        "cite-venatorius:1544",
-        "cite-ecchellensis-borelli:1661",
-        "cite-archimedes:sphere-and-cylinder",
-        "cite-archimedes:sphere-and-cylinder:ii-2",
-        "cite-archimedes:conoids-and-spheroids",
-        "cite-archimedes:equilibrium-of-planes:i-7",
-        "cite-archimedes:quadrature-of-parabola",
-        "cite-archimedes:liber-assumptorum",
-        "cite-archimedes:methodus",
-        "cite-euclid:elements",
-        "cite-eutocius:in-archimedem",
-        "cite-pappus:synagoge:iv",
-        "cite-pappus:synagoge:v",
-        "cite-pappus:synagoge:viii",
-        "cite-heron:metrica",
-        "cite-proclus:in-euclidem",
-        "cite-geometor:euclid",
-        "cite-geometor:etc",
-        "cite-geometor:pacioli",
-        "cite-geometor:pappus",
-        "cite-geometor:wildberger",
-        "cite-hilbert:1899"
+        "bibliography",
+        "works-bibliography"
       ]
     },
     "book_of_lemmas/index": {
@@ -430,7 +608,15 @@
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image_alt": "Heiberg–Heath–GEOMETOR Concordance",
       "labels": [
-        "works-concordance"
+        "works-concordance",
+        "cite-venatorius:1544",
+        "cite-ecchellensis-borelli:1661",
+        "cite-pappus:synagoge:iv",
+        "cite-pappus:synagoge:v",
+        "cite-geometor:etc",
+        "cite-geometor:pacioli",
+        "cite-geometor:pappus",
+        "cite-geometor:wildberger"
       ]
     },
     "equilibrium_of_planes/book_02_prop_01": {
@@ -1995,6 +2181,240 @@
         "unit-quadrature-of-parabola-summary"
       ]
     },
+    "sources/archimedes-conoids-and-spheroids": {
+      "id": "sources/archimedes-conoids-and-spheroids",
+      "docname": "sources/archimedes-conoids-and-spheroids",
+      "type": "source_record",
+      "title": "On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων)",
+      "url": "https://geometor.github.io/archimedes/sources/archimedes-conoids-and-spheroids.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:conoids-and-spheroids] — Archimedes of Syracuse, On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων) (Heiberg I, 272–499; Heath 1897, pp. 99–150). Quadrature of the ellipse and cubature of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων)",
+      "facets": {
+        "author": "[archimedes:conoids-and-spheroids]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_conoids_and_spheroids"
+      },
+      "labels": [
+        "cite-archimedes:conoids-and-spheroids"
+      ]
+    },
+    "sources/archimedes-equilibrium-of-planes-i-7": {
+      "id": "sources/archimedes-equilibrium-of-planes-i-7",
+      "docname": "sources/archimedes-equilibrium-of-planes-i-7",
+      "type": "source_record",
+      "title": "On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7",
+      "url": "https://geometor.github.io/archimedes/sources/archimedes-equilibrium-of-planes-i-7.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:equilibrium-of-planes:i-7] — Archimedes of Syracuse, On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7 (Heiberg II, 154–159; Heath 1897, pp. 193–194). Proof of the Law of the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7",
+      "facets": {
+        "author": "[archimedes:equilibrium-of-planes:i-7]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_equilibrium_of_planes_i_7"
+      },
+      "labels": [
+        "cite-archimedes:equilibrium-of-planes:i-7"
+      ]
+    },
+    "sources/archimedes-liber-assumptorum": {
+      "id": "sources/archimedes-liber-assumptorum",
+      "docname": "sources/archimedes-liber-assumptorum",
+      "type": "source_record",
+      "title": "Book of Lemmas (Liber Assumptorum / Kitāb al-Maʾkhūdhāt)",
+      "url": "https://geometor.github.io/archimedes/sources/archimedes-liber-assumptorum.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:liber-assumptorum] — Archimedes of Syracuse (tr. Thābit ibn Qurra), Book of Lemmas (Liber Assumptorum / Kitāb al-Maʾkhūdhāt) (Heiberg II, 426–445; Heath 1897, pp. 301–318). Fifteen planar lemmas…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Book of Lemmas (Liber Assumptorum / Kitāb al-Maʾkhūdhāt)",
+      "facets": {
+        "author": "[archimedes:liber-assumptorum]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_liber_assumptorum"
+      },
+      "labels": [
+        "cite-archimedes:liber-assumptorum"
+      ]
+    },
+    "sources/archimedes-methodus": {
+      "id": "sources/archimedes-methodus",
+      "docname": "sources/archimedes-methodus",
+      "type": "source_record",
+      "title": "The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος)",
+      "url": "https://geometor.github.io/archimedes/sources/archimedes-methodus.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:methodus] — Archimedes of Syracuse, The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος) (Heiberg II (2nd ed.), 426–507; Heath 1912, pp. 12–51). Palimpsest treatise unveiling…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος)",
+      "facets": {
+        "author": "[archimedes:methodus]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1912"
+      },
+      "bib": {
+        "citation_key": "archimedes_methodus"
+      },
+      "labels": [
+        "cite-archimedes:methodus"
+      ]
+    },
+    "sources/archimedes-quadrature-of-parabola": {
+      "id": "sources/archimedes-quadrature-of-parabola",
+      "docname": "sources/archimedes-quadrature-of-parabola",
+      "type": "source_record",
+      "title": "Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς)",
+      "url": "https://geometor.github.io/archimedes/sources/archimedes-quadrature-of-parabola.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:quadrature-of-parabola] — Archimedes of Syracuse, Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς) (Heiberg II, 294–353; Heath 1897, pp. 233–252). Dual mechanical (Props. 1–17) and geometric…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς)",
+      "facets": {
+        "author": "[archimedes:quadrature-of-parabola]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_quadrature_of_parabola"
+      },
+      "labels": [
+        "cite-archimedes:quadrature-of-parabola"
+      ]
+    },
+    "sources/archimedes-sphere-and-cylinder": {
+      "id": "sources/archimedes-sphere-and-cylinder",
+      "docname": "sources/archimedes-sphere-and-cylinder",
+      "type": "source_record",
+      "title": "On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II)",
+      "url": "https://geometor.github.io/archimedes/sources/archimedes-sphere-and-cylinder.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:sphere-and-cylinder] — Archimedes of Syracuse, On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II) (Heiberg I, 1–255; Heath 1897, pp. 1–90). Establishes convexity assumptions…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II)",
+      "facets": {
+        "author": "[archimedes:sphere-and-cylinder]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_sphere_and_cylinder"
+      },
+      "labels": [
+        "cite-archimedes:sphere-and-cylinder"
+      ]
+    },
+    "sources/archimedes-sphere-and-cylinder-ii-2": {
+      "id": "sources/archimedes-sphere-and-cylinder-ii-2",
+      "docname": "sources/archimedes-sphere-and-cylinder-ii-2",
+      "type": "source_record",
+      "title": "On the Sphere and Cylinder, Book II, Prop. 2",
+      "url": "https://geometor.github.io/archimedes/sources/archimedes-sphere-and-cylinder-ii-2.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:sphere-and-cylinder:ii-2] — Archimedes of Syracuse, On the Sphere and Cylinder, Book II, Prop. 2 (Heiberg I, 194–203; Heath 1897, pp. 59–62). Cubature of any spherical segment reduced to an…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "On the Sphere and Cylinder, Book II, Prop. 2",
+      "facets": {
+        "author": "[archimedes:sphere-and-cylinder:ii-2]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_sphere_and_cylinder_ii_2"
+      },
+      "labels": [
+        "cite-archimedes:sphere-and-cylinder:ii-2"
+      ]
+    },
+    "sources/euclid-elements": {
+      "id": "sources/euclid-elements",
+      "docname": "sources/euclid-elements",
+      "type": "source_record",
+      "title": "Elements (Στοιχεῖα, Books I–XIII)",
+      "url": "https://geometor.github.io/archimedes/sources/euclid-elements.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[euclid:elements] — Euclid of Alexandria, Elements (Στοιχεῖα, Books I–XIII) (Heath ed. 1908 (geometor/euclid & geometor/elements)). Axiomatic foundation presupposed throughout Archimedes’ canon: especially…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Elements (Στοιχεῖα, Books I–XIII)",
+      "facets": {
+        "author": "[euclid:elements]",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid:elements"
+      ]
+    },
+    "sources/eutocius-in-archimedem": {
+      "id": "sources/eutocius-in-archimedem",
+      "docname": "sources/eutocius-in-archimedem",
+      "type": "source_record",
+      "title": "Commentarii in libros De Sphaera et Cylindro, In Dimensionem Circuli, In libros De Planorum Aequilibriis",
+      "url": "https://geometor.github.io/archimedes/sources/eutocius-in-archimedem.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[eutocius:in-archimedem] — Eutocius of Ascalon, Commentarii in libros De Sphaera et Cylindro, In Dimensionem Circuli, In libros De Planorum Aequilibriis (Heiberg Vol. III (Teubner, 1881 / 1915)). Sole ancient…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Commentarii in libros De Sphaera et Cylindro, In Dimensionem Circuli, In libros De Planorum Aequilibriis",
+      "facets": {
+        "author": "[eutocius:in-archimedem]",
+        "year": "520",
+        "year_sort": 520,
+        "year_label": "ca. 520 CE",
+        "year_display": "ca. 520 CE",
+        "edition_year": "1915"
+      },
+      "bib": {
+        "citation_key": "eutocius_in_archimedem"
+      },
+      "labels": [
+        "cite-eutocius:in-archimedem"
+      ]
+    },
     "sources/heath-1897-archimedes": {
       "id": "sources/heath-1897-archimedes",
       "docname": "sources/heath-1897-archimedes",
@@ -2021,6 +2441,81 @@
         "source-heath-1897-archimedes"
       ]
     },
+    "sources/heiberg-1907": {
+      "id": "sources/heiberg-1907",
+      "docname": "sources/heiberg-1907",
+      "type": "source_record",
+      "title": "Eine neue Archimedeshandschrift",
+      "url": "https://geometor.github.io/archimedes/sources/heiberg-1907.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heiberg:1907] — Johan Ludvig Heiberg, Eine neue Archimedeshandschrift (Hermes: Zeitschrift für classische Philologie 42 (1907), pp. 235–303). Editio princeps of the Greek text of Archimedes’ Method deciphered…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Eine neue Archimedeshandschrift",
+      "facets": {
+        "author": "[heiberg:1907]",
+        "year": "1906",
+        "year_sort": 1906,
+        "year_display": "1906",
+        "edition_year": "1907"
+      },
+      "bib": {
+        "citation_key": "heiberg_1907"
+      },
+      "labels": [
+        "cite-heiberg:1907"
+      ]
+    },
+    "sources/heron-metrica": {
+      "id": "sources/heron-metrica",
+      "docname": "sources/heron-metrica",
+      "type": "source_record",
+      "title": "Metrica (Μετρικά, Books I–III)",
+      "url": "https://geometor.github.io/archimedes/sources/heron-metrica.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heron:metrica] — Heron of Alexandria, Metrica (Μετρικά, Books I–III) (ed. Hermann Schöne (Teubner, 1903)). Explicitly quotes Archimedes’ Measurement of a Circle, Sphere and Cylinder, Equilibrium, and The…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Metrica (Μετρικά, Books I–III)",
+      "facets": {
+        "author": "[heron:metrica]",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE",
+        "edition_year": "1903"
+      },
+      "bib": {
+        "citation_key": "heron_metrica"
+      },
+      "labels": [
+        "cite-heron:metrica"
+      ]
+    },
+    "sources/hilbert-1899": {
+      "id": "sources/hilbert-1899",
+      "docname": "sources/hilbert-1899",
+      "type": "source_record",
+      "title": "Grundlagen der Geometrie (Foundations of Geometry)",
+      "url": "https://geometor.github.io/archimedes/sources/hilbert-1899.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[hilbert:1899] — David Hilbert / GEOMETOR, Grundlagen der Geometrie (Foundations of Geometry) (Axiom Group V: Axiom of Continuity / Archimedes’ Axiom (geometor/hilbert)). Elevates Archimedes’ Lemma (Sphere and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Grundlagen der Geometrie (Foundations of Geometry)",
+      "facets": {
+        "author": "[hilbert:1899]",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert:1899"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -2033,6 +2528,57 @@
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/pappus-synagoge-viii": {
+      "id": "sources/pappus-synagoge-viii",
+      "docname": "sources/pappus-synagoge-viii",
+      "type": "source_record",
+      "title": "Mathematical Collection (Συναγωγή), Book VIII",
+      "url": "https://geometor.github.io/archimedes/sources/pappus-synagoge-viii.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[pappus:synagoge:viii] — Pappus of Alexandria, Mathematical Collection (Συναγωγή), Book VIII (Hultsch Vol. III, pp. 1022–1147 (1878)). Extends Archimedes’ theory of centers of gravity (κέντρα βαρῶν) and leads…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Mathematical Collection (Συναγωγή), Book VIII",
+      "facets": {
+        "author": "[pappus:synagoge:viii]",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1878"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge_viii"
+      },
+      "labels": [
+        "cite-pappus:synagoge:viii"
+      ]
+    },
+    "sources/proclus-in-euclidem": {
+      "id": "sources/proclus-in-euclidem",
+      "docname": "sources/proclus-in-euclidem",
+      "type": "source_record",
+      "title": "Commentary on the First Book of Euclid’s Elements",
+      "url": "https://geometor.github.io/archimedes/sources/proclus-in-euclidem.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[proclus:in-euclidem] — Proclus Diadochus, Commentary on the First Book of Euclid’s Elements (Friedlein pp. 63, 110 (geometor/proclus)). Cites Archimedes’ postulate that the straight line is the shortest of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Commentary on the First Book of Euclid’s Elements",
+      "facets": {
+        "author": "[proclus:in-euclidem]",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "proclus_in_euclidem"
+      },
+      "labels": [
+        "cite-proclus:in-euclidem"
       ]
     },
     "sphere_and_spirals/conoids_spheroids": {
@@ -2423,37 +2969,16 @@
     "unit-semi-regular-solids-arenarius-en": "arenarius/index",
     "unit-semi-regular-solids-arenarius-notes": "arenarius/notes",
     "unit-semi-regular-solids-arenarius-summary": "arenarius/summary",
-    "works-bibliography": "bibliography",
-    "cite-heath:1897": "bibliography",
-    "cite-heath:works-of-archimedes": "bibliography",
-    "cite-heath:1912": "bibliography",
-    "cite-heath:method-of-archimedes": "bibliography",
-    "cite-heiberg:1880": "bibliography",
-    "cite-heiberg:1881": "bibliography",
-    "cite-heiberg:archimedis-opera": "bibliography",
-    "cite-heiberg:1907": "bibliography",
-    "cite-venatorius:1544": "bibliography",
-    "cite-ecchellensis-borelli:1661": "bibliography",
-    "cite-archimedes:sphere-and-cylinder": "bibliography",
-    "cite-archimedes:sphere-and-cylinder:ii-2": "bibliography",
-    "cite-archimedes:conoids-and-spheroids": "bibliography",
-    "cite-archimedes:equilibrium-of-planes:i-7": "bibliography",
-    "cite-archimedes:quadrature-of-parabola": "bibliography",
-    "cite-archimedes:liber-assumptorum": "bibliography",
-    "cite-archimedes:methodus": "bibliography",
-    "cite-euclid:elements": "bibliography",
-    "cite-eutocius:in-archimedem": "bibliography",
-    "cite-pappus:synagoge:iv": "bibliography",
-    "cite-pappus:synagoge:v": "bibliography",
-    "cite-pappus:synagoge:viii": "bibliography",
-    "cite-heron:metrica": "bibliography",
-    "cite-proclus:in-euclidem": "bibliography",
-    "cite-geometor:euclid": "bibliography",
-    "cite-geometor:etc": "bibliography",
-    "cite-geometor:pacioli": "bibliography",
-    "cite-geometor:pappus": "bibliography",
-    "cite-geometor:wildberger": "bibliography",
-    "cite-hilbert:1899": "bibliography",
+    "cite-geometor:euclid": "bibliography/geometor-euclid",
+    "cite-heath:1897": "bibliography/heath-1897",
+    "cite-heath:1912": "bibliography/heath-1912",
+    "cite-heath:method-of-archimedes": "bibliography/heath-method-of-archimedes",
+    "cite-heath:works-of-archimedes": "bibliography/heath-works-of-archimedes",
+    "cite-heiberg:1880": "bibliography/heiberg-1880",
+    "cite-heiberg:1881": "bibliography/heiberg-1881",
+    "cite-heiberg:archimedis-opera": "bibliography/heiberg-archimedis-opera",
+    "bibliography": "bibliography/index",
+    "works-bibliography": "bibliography/index",
     "works-book-of-lemmas": "book_of_lemmas/index",
     "unit-book-of-lemmas-en": "book_of_lemmas/index",
     "unit-book-of-lemmas-notes": "book_of_lemmas/notes",
@@ -2462,6 +2987,14 @@
     "lemmas-salinon": "book_of_lemmas/prop_14",
     "unit-book-of-lemmas-summary": "book_of_lemmas/summary",
     "works-concordance": "concordance",
+    "cite-venatorius:1544": "concordance",
+    "cite-ecchellensis-borelli:1661": "concordance",
+    "cite-pappus:synagoge:iv": "concordance",
+    "cite-pappus:synagoge:v": "concordance",
+    "cite-geometor:etc": "concordance",
+    "cite-geometor:pacioli": "concordance",
+    "cite-geometor:pappus": "concordance",
+    "cite-geometor:wildberger": "concordance",
     "works-equilibrium-of-planes": "equilibrium_of_planes/index",
     "unit-equilibrium-of-planes-en": "equilibrium_of_planes/index",
     "unit-equilibrium-of-planes-notes": "equilibrium_of_planes/notes",
@@ -2509,8 +3042,22 @@
     "unit-quadrature-of-parabola-en": "quadrature_of_the_parabola/index",
     "unit-quadrature-of-parabola-notes": "quadrature_of_the_parabola/notes",
     "unit-quadrature-of-parabola-summary": "quadrature_of_the_parabola/summary",
+    "cite-archimedes:conoids-and-spheroids": "sources/archimedes-conoids-and-spheroids",
+    "cite-archimedes:equilibrium-of-planes:i-7": "sources/archimedes-equilibrium-of-planes-i-7",
+    "cite-archimedes:liber-assumptorum": "sources/archimedes-liber-assumptorum",
+    "cite-archimedes:methodus": "sources/archimedes-methodus",
+    "cite-archimedes:quadrature-of-parabola": "sources/archimedes-quadrature-of-parabola",
+    "cite-archimedes:sphere-and-cylinder": "sources/archimedes-sphere-and-cylinder",
+    "cite-archimedes:sphere-and-cylinder:ii-2": "sources/archimedes-sphere-and-cylinder-ii-2",
+    "cite-euclid:elements": "sources/euclid-elements",
+    "cite-eutocius:in-archimedem": "sources/eutocius-in-archimedem",
     "source-heath-1897-archimedes": "sources/heath-1897-archimedes",
+    "cite-heiberg:1907": "sources/heiberg-1907",
+    "cite-heron:metrica": "sources/heron-metrica",
+    "cite-hilbert:1899": "sources/hilbert-1899",
     "sources": "sources/index",
+    "cite-pappus:synagoge:viii": "sources/pappus-synagoge-viii",
+    "cite-proclus:in-euclidem": "sources/proclus-in-euclidem",
     "works-sphere-spirals-conoids": "sphere_and_spirals/index",
     "unit-sphere-spirals-conoids-en": "sphere_and_spirals/index",
     "unit-sphere-spirals-conoids-notes": "sphere_and_spirals/notes",
