@@ -11,6 +11,9 @@
 :year_label: ca. 250 BCE
 :edition_year: 1897
 :excerpt: Axiomatic statics, commensurable and incommensurable Law of the Lever (I.6–7), triangle centroid X(2) (I.13–14), and 3:2 parabolic segment centroid (II.8).
+:kicker: Heiberg II & Heath 1897 · 2 Books · 25 Propositions
+:description: Grounds theoretical statics in seven postulates, proves the Law of the Lever for commensurable and incommensurable magnitudes.
+:card_image: _static/figures/fig_triangle_centroid.svg
 
 .. _works-equilibrium-of-planes:
 .. _unit-equilibrium-of-planes-en:

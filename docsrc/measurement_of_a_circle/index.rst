@@ -11,6 +11,9 @@
 :year_label: ca. 250 BCE
 :edition_year: 1897
 :excerpt: Double exhaustion of circle area by a right triangle (A = ½Cr) and rational 96-gon bisection bounding 3 10/71 < π < 3 1/7.
+:kicker: Heiberg I & Heath 1897 · 3 Propositions
+:description: Proves by double exhaustion that a circle equals the right triangle on its circumference and radius.
+:card_image: _static/figures/fig_circle_96gon.svg
 
 .. _works-measurement-of-a-circle:
 .. _unit-measurement-of-a-circle-en:

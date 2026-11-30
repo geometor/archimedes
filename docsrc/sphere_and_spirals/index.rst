@@ -11,6 +11,9 @@
 :year_label: ca. 250 BCE
 :edition_year: 1897
 :excerpt: Curved surface area, volume, and 2:3 Tomb Theorem of the sphere and cylinder, Eutocius's Doric cubic intersection, spiral subtangent rectification, and quadrics of revolution.
+:kicker: Heiberg I–II & Heath 1897 · 4 Treatises
+:description: Unites Archimedes' grand Dositheus treatises: the surface and volume of the sphere (the 2:3 Tomb Theorem), tangent rectification.
+:card_image: _static/figures/fig_sphere_cylinder.svg
 
 .. _works-sphere-spirals-conoids:
 .. _unit-sphere-spirals-conoids-en:

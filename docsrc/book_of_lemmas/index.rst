@@ -11,6 +11,9 @@
 :year_label: ca. 250 BCE
 :edition_year: 1897
 :excerpt: Fifteen planar gemstones preserved in Arabic by Thābit ibn Qurra: the Arbelos (Prop. 4), Twin Circles (Prop. 5), Pappus chain (Prop. 6), Neusis trisection (Prop. 8), Salinon (Prop. 14), and golden section (Prop. 15).
+:kicker: Liber Assumptorum · Thābit ibn Qurra · Heath 1897 · 15 Propositions
+:description: Fifteen planar geometric gems preserved in Arabic by Thābit ibn Qurra, including the shoemaker's knife (Arbelos), Archimedes' Twin Circles, the Salinon, neusis angle trisection.
+:card_image: _static/figures/fig_arbelos_twins.svg
 
 .. _works-book-of-lemmas:
 .. _unit-book-of-lemmas-en:
