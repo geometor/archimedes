@@ -60,7 +60,7 @@ Key Features
 
       **Heiberg–Heath–Palimpsest Concordance**
 
-      Cross-reference every theorem across Heiberg's critical Greek volumes, Heath's 1897 *Works*, the 1912 *Method* Supplement, and Eutocius's commentaries in the :doc:`Concordance <concordance>`.
+      Cross-reference every theorem across Heiberg's critical Greek volumes, Heath's 1897 *Works*, the 1912 *Method* Supplement, and Eutocius's commentaries in the :doc:`Concordance </concordance/index>`.
 
    .. container:: home-feature-card
 
@@ -78,7 +78,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Archimedes, Dositheus, Eratosthenes, Eutocius, Thābit ibn Qurra, Heiberg, and Heath
-      * :doc:`Concordance <concordance>` & :doc:`Bibliography </bibliography/index>` — Proposition numbering across editions and critical sources
+      * :doc:`Concordance </concordance/index>` & :doc:`Bibliography </bibliography/index>` — Proposition numbering across editions and critical sources
       * :doc:`Glossary <glossary>` — Key Doric Greek, mechanical, and geometric terms
 
    .. container:: home-col
@@ -102,7 +102,7 @@ Reference & Project
    arenarius/index
    people/index
    bibliography/index
-   concordance
+   concordance/index
    glossary
    usage/index
    about/index

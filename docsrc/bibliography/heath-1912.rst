@@ -4,7 +4,7 @@
 :year_label: ca. 240 BCE
 :edition_year: 1907
 :citation_key: heath_1912
-:description: * [heath:1912] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Method of Archimedes, Recently Discovered by Heiberg: A Supplement to The Works of Archimedes, 1897 (Cambridge: At the University Press…
+:description: [heath:1912] — Archimedes of Syracuse (ed. & trans. T. L. Heath), The Method of Archimedes, Recently Discovered by Heiberg: A Supplement to The Works of Archimedes, 1897 (Cambridge: At the University Press…
 
 .. _cite-heath:1912:
 

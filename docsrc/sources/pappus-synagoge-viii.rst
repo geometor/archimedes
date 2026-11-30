@@ -5,7 +5,7 @@
 :edition_year: 1878
 :card_ref: pappus:synagoge/index
 :citation_key: pappus_synagoge_viii
-:description: * [pappus:synagoge:viii] — Pappus of Alexandria, Mathematical Collection (Συναγωγή), Book VIII (Hultsch Vol. III, pp. 1022–1147 (1878)). Extends Archimedes' theory of centers of gravity (κέντρα βαρῶν) and leads…
+:description: [pappus:synagoge:viii] — Pappus of Alexandria, Mathematical Collection (Συναγωγή), Book VIII (Hultsch Vol. III, pp. 1022–1147 (1878)). Extends Archimedes' theory of centers of gravity (κέντρα βαρῶν) and leads…
 
 .. _cite-pappus:synagoge:viii:
 

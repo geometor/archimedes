@@ -5,7 +5,7 @@
 :edition_year: 1908
 :card_ref: euclid:heath/index
 :citation_key: euclid_elements
-:description: * [euclid:elements] — Euclid of Alexandria, Elements (Στοιχεῖα, Books I–XIII) (Heath ed. 1908 (geometor/euclid & geometor/elements)). Axiomatic foundation presupposed throughout Archimedes' canon: especially…
+:description: [euclid:elements] — Euclid of Alexandria, Elements (Στοιχεῖα, Books I–XIII) (Heath ed. 1908 (geometor/euclid & geometor/elements)). Axiomatic foundation presupposed throughout Archimedes' canon: especially…
 
 .. _cite-euclid:elements:
 

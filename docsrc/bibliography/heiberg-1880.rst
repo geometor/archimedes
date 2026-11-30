@@ -4,7 +4,7 @@
 :year_label: ca. 240 BCE
 :edition_year: 1910
 :citation_key: heiberg_1880
-:description: * [heiberg:1880] — Archimedes of Syracuse (ed. Johan Ludvig Heiberg), Archimedis Opera Omnia cum commentariis Eutocii, Vol. I (Leipzig: B. G. Teubner, 1880 (2nd rev. ed. 1910)). Critical Teubner Greek text of De…
+:description: [heiberg:1880] — Archimedes of Syracuse (ed. Johan Ludvig Heiberg), Archimedis Opera Omnia cum commentariis Eutocii, Vol. I (Leipzig: B. G. Teubner, 1880 (2nd rev. ed. 1910)). Critical Teubner Greek text of De…
 
 .. _cite-heiberg:1880:
 

@@ -4,7 +4,7 @@
 :year_label: ca. 240 BCE
 :edition_year: 1897
 :citation_key: archimedes_sphere_and_cylinder
-:description: * [archimedes:sphere-and-cylinder] — Archimedes of Syracuse, On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II) (Heiberg I, 1–255; Heath 1897, pp. 1–90). Establishes convexity assumptions…
+:description: [archimedes:sphere-and-cylinder] — Archimedes of Syracuse, On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II) (Heiberg I, 1–255; Heath 1897, pp. 1–90). Establishes convexity assumptions…
 
 .. _cite-archimedes:sphere-and-cylinder:
 
