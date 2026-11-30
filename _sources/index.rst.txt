@@ -17,145 +17,33 @@ Archimedes of Syracuse
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero
+.. card:: measurement_of_a_circle/index
+   :layout: hero
+   :highlights: Proposition 1 <measurement_of_a_circle/prop_01>, 96-Gon Bounds (Prop. 3) <measurement_of_a_circle/prop_03>
 
-   .. container:: home-book-thumb
+.. card:: quadrature_of_the_parabola/index
+   :layout: hero
+   :highlights: the Epistle <quadrature_of_the_parabola/epistle>, Geometric Exhaustion (Prop. 24) <quadrature_of_the_parabola/prop_24>
 
-      .. image:: _static/figures/fig_circle_96gon.svg
-         :alt: Inscribed and circumscribed 96-gons bounding pi
-         :target: measurement_of_a_circle/index.html
+.. card:: equilibrium_of_planes/index
+   :layout: hero
+   :highlights: the Postulates <equilibrium_of_planes/postulates>, Triangle Centroid (I.13) <equilibrium_of_planes/prop_13>
 
-   .. container:: home-book-body
+.. card:: sphere_and_spirals/index
+   :layout: hero
+   :highlights: Sphere & Cylinder I <sphere_and_spirals/sphere_cylinder_i>, On Spirals <sphere_and_spirals/on_spirals>
 
-      .. rubric:: Heiberg I & Heath 1897 · 3 Propositions
+.. card:: the_method/index
+   :layout: hero
+   :highlights: Letter to Eratosthenes <the_method/epistle>, Parabola by Weighing (Prop. 1) <the_method/prop_01>
 
-      **Measurement of a Circle (*Dimensio Circuli*)** — Proves by double exhaustion that a circle equals the right triangle on its circumference and radius, and bounds :math:`\pi` between :math:`3\frac{10}{71}` and :math:`3\frac{1}{7}` using inscribed and circumscribed 96-gons.
+.. card:: book_of_lemmas/index
+   :layout: hero
+   :highlights: The Arbelos (Prop. 4) <book_of_lemmas/prop_04>, The Salinon (Prop. 14) <book_of_lemmas/prop_14>
 
-      .. container:: home-actions
-
-         * :doc:`Open Measurement of a Circle → <measurement_of_a_circle/index>`
-         * :doc:`Proposition 1 → <measurement_of_a_circle/prop_01>`
-         * :doc:`96-Gon Bounds (Prop. 3) → <measurement_of_a_circle/prop_03>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_parabola_exhaustion.svg
-         :alt: Exhaustion of a parabolic segment by inscribed triangles
-         :target: quadrature_of_the_parabola/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Heiberg II & Heath 1897 · Epistle · 24 Propositions
-
-      **Quadrature of the Parabola (*Quadratura Parabolae*)** — Establishes that the area of a parabolic segment is four-thirds of its inscribed triangle, proved first by mechanical balance and then by pure geometric exhaustion using the infinite series :math:`1 + \frac{1}{4} + \frac{1}{16} + \cdots`.
-
-      .. container:: home-actions
-
-         * :doc:`Open Quadrature of the Parabola → <quadrature_of_the_parabola/index>`
-         * :doc:`Read the Epistle → <quadrature_of_the_parabola/epistle>`
-         * :doc:`Geometric Exhaustion (Prop. 24) → <quadrature_of_the_parabola/prop_24>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_triangle_centroid.svg
-         :alt: Center of gravity of a triangle
-         :target: equilibrium_of_planes/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Heiberg II & Heath 1897 · 2 Books · 25 Propositions
-
-      **On the Equilibrium of Planes (*De Planorum Aequilibriis*)** — Grounds theoretical statics in seven postulates, proves the Law of the Lever for commensurable and incommensurable magnitudes, and locates the centers of gravity of triangles, parallelograms, and parabolic segments.
-
-      .. container:: home-actions
-
-         * :doc:`Open Equilibrium of Planes → <equilibrium_of_planes/index>`
-         * :doc:`Read the Postulates → <equilibrium_of_planes/postulates>`
-         * :doc:`Triangle Centroid (I.13) → <equilibrium_of_planes/prop_13>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_sphere_cylinder.svg
-         :alt: Sphere inscribed in a cylinder demonstrating the 2:3 ratio
-         :target: sphere_and_spirals/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Heiberg I–II & Heath 1897 · 4 Treatises
-
-      **Sphere and Cylinder, Spirals & Conoids** — Unites Archimedes' grand Dositheus treatises: the surface and volume of the sphere (the 2:3 *Tomb Theorem*), tangent rectification and quadrature of the Archimedean spiral, and cubatures of paraboloids, hyperboloids, and spheroids.
-
-      .. container:: home-actions
-
-         * :doc:`Open Sphere & Spirals → <sphere_and_spirals/index>`
-         * :doc:`Sphere & Cylinder I → <sphere_and_spirals/sphere_cylinder_i>`
-         * :doc:`On Spirals → <sphere_and_spirals/on_spirals>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_method_lever.svg
-         :alt: Mechanical slice balancing in The Method
-         :target: the_method/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Constantinople Palimpsest · Heiberg 1907 · Heath 1912 · 15 Propositions
-
-      **The Method of Mechanical Theorems** — Deciphered by J. L. Heiberg from the erased Constantinople Palimpsest, revealing Archimedes' private letter to Eratosthenes on how slicing solids into indivisible lines and weighing them on an imaginary lever led to his greatest discoveries.
-
-      .. container:: home-actions
-
-         * :doc:`Open The Method → <the_method/index>`
-         * :doc:`Letter to Eratosthenes → <the_method/epistle>`
-         * :doc:`Parabola by Weighing (Prop. 1) → <the_method/prop_01>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_arbelos_twins.svg
-         :alt: The Arbelos and Archimedes' Twin Circles
-         :target: book_of_lemmas/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Liber Assumptorum · Thābit ibn Qurra · Heath 1897 · 15 Propositions
-
-      **Book of Lemmas (*Kitāb al-Maʾkhūdhāt*)** — Fifteen planar geometric gems preserved in Arabic by Thābit ibn Qurra, including the shoemaker's knife (*Arbelos*), Archimedes' Twin Circles, the *Salinon*, neusis angle trisection, and a golden-section construction.
-
-      .. container:: home-actions
-
-         * :doc:`Open Book of Lemmas → <book_of_lemmas/index>`
-         * :doc:`The Arbelos (Prop. 4) → <book_of_lemmas/prop_04>`
-         * :doc:`The Salinon (Prop. 14) → <book_of_lemmas/prop_14>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_semi_regular_solids.svg
-         :alt: Semi-regular Archimedean solids diagram
-         :target: arenarius/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Heiberg II · Pappus V.19 · Heath 1897
-
-      **The Sand-Reckoner & Semi-Regular Solids** — Preserves Aristarchus's heliocentric universe and Archimedes' myriad-octad number system for counting grains of sand, paired with the 14-piece *Stomachion* square puzzle and Pappus's census of the thirteen Archimedean polyhedra.
-
-      .. container:: home-actions
-
-         * :doc:`Open The Sand-Reckoner → <arenarius/index>`
-         * :doc:`Read Arenarius → <arenarius/sand_reckoner>`
-         * :doc:`13 Semi-Regular Solids → <arenarius/semi_regular_solids>`
+.. card:: arenarius/index
+   :layout: hero
+   :highlights: Arenarius <arenarius/sand_reckoner>, 13 Semi-Regular Solids <arenarius/semi_regular_solids>
 
 Key Features
 ------------

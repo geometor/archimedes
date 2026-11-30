@@ -11,6 +11,9 @@
 :year_label: ca. 250 BCE
 :edition_year: 1897
 :excerpt: Mechanical balance quadrature and pure geometric exhaustion of the parabolic segment proving Area = 4/3 Triangle ABC via Archimedes' Lemma and 1/4^n series.
+:kicker: Heiberg II & Heath 1897 · Epistle · 24 Propositions
+:description: Establishes that the area of a parabolic segment is four-thirds of its inscribed triangle, proved first by mechanical balance.
+:card_image: _static/figures/fig_parabola_exhaustion.svg
 
 .. _works-quadrature-of-parabola:
 .. _unit-quadrature-of-parabola-en:

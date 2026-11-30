@@ -11,6 +11,9 @@
 :year_label: ca. 250 BCE
 :edition_year: 1912
 :excerpt: Deciphered by Heiberg from the Constantinople Palimpsest: Archimedes' secret mechanical slice-balancing discovery of the parabola, sphere, ungula (1/6 prism), and bicylinder (2/3 cube).
+:kicker: Constantinople Palimpsest · Heiberg 1907 · Heath 1912 · 15 Propositions
+:description: Deciphered by J. L. Heiberg from the erased Constantinople Palimpsest, revealing Archimedes' private letter to Eratosthenes on how slicing solids into indivisible lines.
+:card_image: _static/figures/fig_method_lever.svg
 
 .. _works-method-of-mechanical-theorems:
 .. _unit-method-of-mechanical-theorems-en:
