@@ -2380,64 +2380,35 @@
         "unit-quadrature-of-parabola-summary"
       ]
     },
-    "sources/archimedes-conoids-and-spheroids": {
-      "id": "sources/archimedes-conoids-and-spheroids",
-      "docname": "sources/archimedes-conoids-and-spheroids",
+    "sources/arenarius/index": {
+      "id": "sources/arenarius/index",
+      "docname": "sources/arenarius/index",
       "type": "source_record",
-      "title": "On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων)",
-      "url": "https://geometor.github.io/archimedes/sources/archimedes-conoids-and-spheroids.html",
+      "title": "The Sand-Reckoner & Semi-Regular Solids — Sources & Build",
+      "url": "https://geometor.github.io/archimedes/sources/arenarius/",
       "kicker": "GEOMETOR • archimedes",
-      "description": "[archimedes:conoids-and-spheroids] — Archimedes of Syracuse, On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων) (Heiberg I, 272–499; Heath 1897, pp. 99–150). Quadrature of the ellipse and cubature of…",
+      "description": "Preserves Aristarchus’s heliocentric universe and Archimedes’ myriad-octad number system for counting grains of sand.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
-      "image_alt": "On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων)",
+      "image": "https://geometor.github.io/archimedes/_static/figures/fig_semi_regular_solids.svg",
+      "image_alt": "The Sand-Reckoner & Semi-Regular Solids — Sources & Build",
       "facets": {
-        "author": "[archimedes:conoids-and-spheroids]",
-        "year": "-240",
-        "year_sort": -240,
-        "year_label": "ca. 240 BCE",
-        "year_display": "ca. 240 BCE",
-        "edition_year": "1897"
-      },
-      "bib": {
-        "citation_key": "archimedes_conoids_and_spheroids"
+        "author": "Archimedes of Syracuse",
+        "year": "-250",
+        "year_sort": -250,
+        "year_label": "ca. 250 BCE",
+        "year_display": "ca. 250 BCE"
       },
       "labels": [
-        "cite-archimedes:conoids-and-spheroids"
+        "sources-arenarius"
       ]
     },
-    "sources/archimedes-equilibrium-of-planes-i-7": {
-      "id": "sources/archimedes-equilibrium-of-planes-i-7",
-      "docname": "sources/archimedes-equilibrium-of-planes-i-7",
-      "type": "source_record",
-      "title": "On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7",
-      "url": "https://geometor.github.io/archimedes/sources/archimedes-equilibrium-of-planes-i-7.html",
-      "kicker": "GEOMETOR • archimedes",
-      "description": "[archimedes:equilibrium-of-planes:i-7] — Archimedes of Syracuse, On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7 (Heiberg II, 154–159; Heath 1897, pp. 193–194). Proof of the Law of the…",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
-      "image_alt": "On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7",
-      "facets": {
-        "author": "[archimedes:equilibrium-of-planes:i-7]",
-        "year": "-240",
-        "year_sort": -240,
-        "year_label": "ca. 240 BCE",
-        "year_display": "ca. 240 BCE",
-        "edition_year": "1897"
-      },
-      "bib": {
-        "citation_key": "archimedes_equilibrium_of_planes_i_7"
-      },
-      "labels": [
-        "cite-archimedes:equilibrium-of-planes:i-7"
-      ]
-    },
-    "sources/archimedes-liber-assumptorum": {
-      "id": "sources/archimedes-liber-assumptorum",
-      "docname": "sources/archimedes-liber-assumptorum",
+    "sources/book_of_lemmas/archimedes-liber-assumptorum": {
+      "id": "sources/book_of_lemmas/archimedes-liber-assumptorum",
+      "docname": "sources/book_of_lemmas/archimedes-liber-assumptorum",
       "type": "source_record",
       "title": "Book of Lemmas (Liber Assumptorum / Kitāb al-Maʾkhūdhāt)",
-      "url": "https://geometor.github.io/archimedes/sources/archimedes-liber-assumptorum.html",
+      "url": "https://geometor.github.io/archimedes/sources/book_of_lemmas/archimedes-liber-assumptorum.html",
       "kicker": "GEOMETOR • archimedes",
       "description": "[archimedes:liber-assumptorum] — Archimedes of Syracuse (tr. Thābit ibn Qurra), Book of Lemmas (Liber Assumptorum / Kitāb al-Maʾkhūdhāt) (Heiberg II, 426–445; Heath 1897, pp. 301–318). Fifteen planar lemmas…",
       "description_source": "meta",
@@ -2458,45 +2429,42 @@
         "cite-archimedes:liber-assumptorum"
       ]
     },
-    "sources/archimedes-methodus": {
-      "id": "sources/archimedes-methodus",
-      "docname": "sources/archimedes-methodus",
+    "sources/book_of_lemmas/index": {
+      "id": "sources/book_of_lemmas/index",
+      "docname": "sources/book_of_lemmas/index",
       "type": "source_record",
-      "title": "The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος)",
-      "url": "https://geometor.github.io/archimedes/sources/archimedes-methodus.html",
+      "title": "Book of Lemmas — Sources & Build",
+      "url": "https://geometor.github.io/archimedes/sources/book_of_lemmas/",
       "kicker": "GEOMETOR • archimedes",
-      "description": "[archimedes:methodus] — Archimedes of Syracuse, The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος) (Heiberg II (2nd ed.), 426–507; Heath 1912, pp. 12–51). Palimpsest treatise unveiling…",
+      "description": "Fifteen planar geometric gems preserved in Arabic by Thābit ibn Qurra, including the shoemaker’s knife (Arbelos), Archimedes’ Twin Circles, the Salinon, neusis angle trisection.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
-      "image_alt": "The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος)",
+      "image": "https://geometor.github.io/archimedes/_static/figures/fig_arbelos_twins.svg",
+      "image_alt": "Book of Lemmas — Sources & Build",
       "facets": {
-        "author": "[archimedes:methodus]",
-        "year": "-240",
-        "year_sort": -240,
-        "year_label": "ca. 240 BCE",
-        "year_display": "ca. 240 BCE",
-        "edition_year": "1912"
-      },
-      "bib": {
-        "citation_key": "archimedes_methodus"
+        "author": "Archimedes of Syracuse",
+        "year": "-250",
+        "year_sort": -250,
+        "year_label": "ca. 250 BCE",
+        "year_display": "ca. 250 BCE"
       },
       "labels": [
-        "cite-archimedes:methodus"
+        "sources-book-of-lemmas"
       ]
     },
-    "sources/archimedes-quadrature-of-parabola": {
-      "id": "sources/archimedes-quadrature-of-parabola",
-      "docname": "sources/archimedes-quadrature-of-parabola",
+    "sources/equilibrium_of_planes/archimedes-equilibrium-of-planes-i-7": {
+      "id": "sources/equilibrium_of_planes/archimedes-equilibrium-of-planes-i-7",
+      "docname": "sources/equilibrium_of_planes/archimedes-equilibrium-of-planes-i-7",
       "type": "source_record",
-      "title": "Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς)",
-      "url": "https://geometor.github.io/archimedes/sources/archimedes-quadrature-of-parabola.html",
+      "title": "On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7",
+      "url": "https://geometor.github.io/archimedes/sources/equilibrium_of_planes/archimedes-equilibrium-of-planes-i-7.html",
       "kicker": "GEOMETOR • archimedes",
-      "description": "[archimedes:quadrature-of-parabola] — Archimedes of Syracuse, Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς) (Heiberg II, 294–353; Heath 1897, pp. 233–252). Dual mechanical (Props. 1–17) and geometric…",
+      "description": "[archimedes:equilibrium-of-planes:i-7] — Archimedes of Syracuse, On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7 (Heiberg II, 154–159; Heath 1897, pp. 193–194). Proof of the Law of the…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
-      "image_alt": "Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς)",
+      "image_alt": "On the Equilibrium of Planes (Ἐπιπέδων ἰσορροπιῶν), Book I, Prop. 7",
       "facets": {
-        "author": "[archimedes:quadrature-of-parabola]",
+        "author": "[archimedes:equilibrium-of-planes:i-7]",
         "year": "-240",
         "year_sort": -240,
         "year_label": "ca. 240 BCE",
@@ -2504,62 +2472,33 @@
         "edition_year": "1897"
       },
       "bib": {
-        "citation_key": "archimedes_quadrature_of_parabola"
+        "citation_key": "archimedes_equilibrium_of_planes_i_7"
       },
       "labels": [
-        "cite-archimedes:quadrature-of-parabola"
+        "cite-archimedes:equilibrium-of-planes:i-7"
       ]
     },
-    "sources/archimedes-sphere-and-cylinder": {
-      "id": "sources/archimedes-sphere-and-cylinder",
-      "docname": "sources/archimedes-sphere-and-cylinder",
+    "sources/equilibrium_of_planes/index": {
+      "id": "sources/equilibrium_of_planes/index",
+      "docname": "sources/equilibrium_of_planes/index",
       "type": "source_record",
-      "title": "On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II)",
-      "url": "https://geometor.github.io/archimedes/sources/archimedes-sphere-and-cylinder.html",
+      "title": "On the Equilibrium of Planes — Sources & Build",
+      "url": "https://geometor.github.io/archimedes/sources/equilibrium_of_planes/",
       "kicker": "GEOMETOR • archimedes",
-      "description": "[archimedes:sphere-and-cylinder] — Archimedes of Syracuse, On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II) (Heiberg I, 1–255; Heath 1897, pp. 1–90). Establishes convexity assumptions…",
+      "description": "Grounds theoretical statics in seven postulates, proves the Law of the Lever for commensurable and incommensurable magnitudes.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
-      "image_alt": "On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II)",
+      "image": "https://geometor.github.io/archimedes/_static/figures/fig_triangle_centroid.svg",
+      "image_alt": "On the Equilibrium of Planes — Sources & Build",
       "facets": {
-        "author": "[archimedes:sphere-and-cylinder]",
-        "year": "-240",
-        "year_sort": -240,
-        "year_label": "ca. 240 BCE",
-        "year_display": "ca. 240 BCE",
-        "edition_year": "1897"
-      },
-      "bib": {
-        "citation_key": "archimedes_sphere_and_cylinder"
+        "author": "Archimedes of Syracuse",
+        "year": "-250",
+        "year_sort": -250,
+        "year_label": "ca. 250 BCE",
+        "year_display": "ca. 250 BCE"
       },
       "labels": [
-        "cite-archimedes:sphere-and-cylinder"
-      ]
-    },
-    "sources/archimedes-sphere-and-cylinder-ii-2": {
-      "id": "sources/archimedes-sphere-and-cylinder-ii-2",
-      "docname": "sources/archimedes-sphere-and-cylinder-ii-2",
-      "type": "source_record",
-      "title": "On the Sphere and Cylinder, Book II, Prop. 2",
-      "url": "https://geometor.github.io/archimedes/sources/archimedes-sphere-and-cylinder-ii-2.html",
-      "kicker": "GEOMETOR • archimedes",
-      "description": "[archimedes:sphere-and-cylinder:ii-2] — Archimedes of Syracuse, On the Sphere and Cylinder, Book II, Prop. 2 (Heiberg I, 194–203; Heath 1897, pp. 59–62). Cubature of any spherical segment reduced to an…",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
-      "image_alt": "On the Sphere and Cylinder, Book II, Prop. 2",
-      "facets": {
-        "author": "[archimedes:sphere-and-cylinder:ii-2]",
-        "year": "-240",
-        "year_sort": -240,
-        "year_label": "ca. 240 BCE",
-        "year_display": "ca. 240 BCE",
-        "edition_year": "1897"
-      },
-      "bib": {
-        "citation_key": "archimedes_sphere_and_cylinder_ii_2"
-      },
-      "labels": [
-        "cite-archimedes:sphere-and-cylinder:ii-2"
+        "sources-equilibrium-of-planes"
       ]
     },
     "sources/euclid-elements": {
@@ -2643,31 +2582,6 @@
         "source-heath-1897-archimedes"
       ]
     },
-    "sources/heiberg-1907": {
-      "id": "sources/heiberg-1907",
-      "docname": "sources/heiberg-1907",
-      "type": "source_record",
-      "title": "Eine neue Archimedeshandschrift",
-      "url": "https://geometor.github.io/archimedes/sources/heiberg-1907.html",
-      "kicker": "GEOMETOR • archimedes",
-      "description": "[heiberg:1907] — Johan Ludvig Heiberg, Eine neue Archimedeshandschrift (Hermes: Zeitschrift für classische Philologie 42 (1907), pp. 235–303). Editio princeps of the Greek text of Archimedes’ Method deciphered…",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
-      "image_alt": "Eine neue Archimedeshandschrift",
-      "facets": {
-        "author": "[heiberg:1907]",
-        "year": "1906",
-        "year_sort": 1906,
-        "year_display": "1906",
-        "edition_year": "1907"
-      },
-      "bib": {
-        "citation_key": "heiberg_1907"
-      },
-      "labels": [
-        "cite-heiberg:1907"
-      ]
-    },
     "sources/heron-metrica": {
       "id": "sources/heron-metrica",
       "docname": "sources/heron-metrica",
@@ -2725,11 +2639,35 @@
       "title": "Sources",
       "url": "https://geometor.github.io/archimedes/sources/",
       "kicker": "GEOMETOR • archimedes",
-      "description_source": "empty",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/measurement_of_a_circle/index": {
+      "id": "sources/measurement_of_a_circle/index",
+      "docname": "sources/measurement_of_a_circle/index",
+      "type": "source_record",
+      "title": "Measurement of a Circle — Sources & Build",
+      "url": "https://geometor.github.io/archimedes/sources/measurement_of_a_circle/",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "Proves by double exhaustion that a circle equals the right triangle on its circumference and radius.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image": "https://geometor.github.io/archimedes/_static/figures/fig_circle_96gon.svg",
+      "image_alt": "Measurement of a Circle — Sources & Build",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-250",
+        "year_sort": -250,
+        "year_label": "ca. 250 BCE",
+        "year_display": "ca. 250 BCE"
+      },
+      "labels": [
+        "sources-measurement-of-a-circle"
       ]
     },
     "sources/pappus-synagoge-viii": {
@@ -2781,6 +2719,230 @@
       },
       "labels": [
         "cite-proclus:in-euclidem"
+      ]
+    },
+    "sources/quadrature_of_the_parabola/archimedes-quadrature-of-parabola": {
+      "id": "sources/quadrature_of_the_parabola/archimedes-quadrature-of-parabola",
+      "docname": "sources/quadrature_of_the_parabola/archimedes-quadrature-of-parabola",
+      "type": "source_record",
+      "title": "Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς)",
+      "url": "https://geometor.github.io/archimedes/sources/quadrature_of_the_parabola/archimedes-quadrature-of-parabola.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:quadrature-of-parabola] — Archimedes of Syracuse, Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς) (Heiberg II, 294–353; Heath 1897, pp. 233–252). Dual mechanical (Props. 1–17) and geometric…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς)",
+      "facets": {
+        "author": "[archimedes:quadrature-of-parabola]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_quadrature_of_parabola"
+      },
+      "labels": [
+        "cite-archimedes:quadrature-of-parabola"
+      ]
+    },
+    "sources/quadrature_of_the_parabola/index": {
+      "id": "sources/quadrature_of_the_parabola/index",
+      "docname": "sources/quadrature_of_the_parabola/index",
+      "type": "source_record",
+      "title": "Quadrature of the Parabola — Sources & Build",
+      "url": "https://geometor.github.io/archimedes/sources/quadrature_of_the_parabola/",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "Establishes that the area of a parabolic segment is four-thirds of its inscribed triangle, proved first by mechanical balance.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image": "https://geometor.github.io/archimedes/_static/figures/fig_parabola_exhaustion.svg",
+      "image_alt": "Quadrature of the Parabola — Sources & Build",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-250",
+        "year_sort": -250,
+        "year_label": "ca. 250 BCE",
+        "year_display": "ca. 250 BCE"
+      },
+      "labels": [
+        "sources-quadrature-of-the-parabola"
+      ]
+    },
+    "sources/sphere_and_spirals/archimedes-conoids-and-spheroids": {
+      "id": "sources/sphere_and_spirals/archimedes-conoids-and-spheroids",
+      "docname": "sources/sphere_and_spirals/archimedes-conoids-and-spheroids",
+      "type": "source_record",
+      "title": "On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων)",
+      "url": "https://geometor.github.io/archimedes/sources/sphere_and_spirals/archimedes-conoids-and-spheroids.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:conoids-and-spheroids] — Archimedes of Syracuse, On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων) (Heiberg I, 272–499; Heath 1897, pp. 99–150). Quadrature of the ellipse and cubature of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων)",
+      "facets": {
+        "author": "[archimedes:conoids-and-spheroids]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_conoids_and_spheroids"
+      },
+      "labels": [
+        "cite-archimedes:conoids-and-spheroids"
+      ]
+    },
+    "sources/sphere_and_spirals/archimedes-sphere-and-cylinder": {
+      "id": "sources/sphere_and_spirals/archimedes-sphere-and-cylinder",
+      "docname": "sources/sphere_and_spirals/archimedes-sphere-and-cylinder",
+      "type": "source_record",
+      "title": "On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II)",
+      "url": "https://geometor.github.io/archimedes/sources/sphere_and_spirals/archimedes-sphere-and-cylinder.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:sphere-and-cylinder] — Archimedes of Syracuse, On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II) (Heiberg I, 1–255; Heath 1897, pp. 1–90). Establishes convexity assumptions…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου, Books I–II)",
+      "facets": {
+        "author": "[archimedes:sphere-and-cylinder]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_sphere_and_cylinder"
+      },
+      "labels": [
+        "cite-archimedes:sphere-and-cylinder"
+      ]
+    },
+    "sources/sphere_and_spirals/archimedes-sphere-and-cylinder-ii-2": {
+      "id": "sources/sphere_and_spirals/archimedes-sphere-and-cylinder-ii-2",
+      "docname": "sources/sphere_and_spirals/archimedes-sphere-and-cylinder-ii-2",
+      "type": "source_record",
+      "title": "On the Sphere and Cylinder, Book II, Prop. 2",
+      "url": "https://geometor.github.io/archimedes/sources/sphere_and_spirals/archimedes-sphere-and-cylinder-ii-2.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:sphere-and-cylinder:ii-2] — Archimedes of Syracuse, On the Sphere and Cylinder, Book II, Prop. 2 (Heiberg I, 194–203; Heath 1897, pp. 59–62). Cubature of any spherical segment reduced to an…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "On the Sphere and Cylinder, Book II, Prop. 2",
+      "facets": {
+        "author": "[archimedes:sphere-and-cylinder:ii-2]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_sphere_and_cylinder_ii_2"
+      },
+      "labels": [
+        "cite-archimedes:sphere-and-cylinder:ii-2"
+      ]
+    },
+    "sources/sphere_and_spirals/index": {
+      "id": "sources/sphere_and_spirals/index",
+      "docname": "sources/sphere_and_spirals/index",
+      "type": "source_record",
+      "title": "Sphere and Cylinder, Spirals & Conoids — Sources & Build",
+      "url": "https://geometor.github.io/archimedes/sources/sphere_and_spirals/",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "Unites Archimedes’ grand Dositheus treatises: the surface and volume of the sphere (the 2:3 Tomb Theorem), tangent rectification.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image": "https://geometor.github.io/archimedes/_static/figures/fig_sphere_cylinder.svg",
+      "image_alt": "Sphere and Cylinder, Spirals & Conoids — Sources & Build",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-250",
+        "year_sort": -250,
+        "year_label": "ca. 250 BCE",
+        "year_display": "ca. 250 BCE"
+      },
+      "labels": [
+        "sources-sphere-and-spirals"
+      ]
+    },
+    "sources/the_method/archimedes-methodus": {
+      "id": "sources/the_method/archimedes-methodus",
+      "docname": "sources/the_method/archimedes-methodus",
+      "type": "source_record",
+      "title": "The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος)",
+      "url": "https://geometor.github.io/archimedes/sources/the_method/archimedes-methodus.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[archimedes:methodus] — Archimedes of Syracuse, The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος) (Heiberg II (2nd ed.), 426–507; Heath 1912, pp. 12–51). Palimpsest treatise unveiling…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "The Method of Mechanical Theorems Addressed to Eratosthenes (Ἔφοδος)",
+      "facets": {
+        "author": "[archimedes:methodus]",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1912"
+      },
+      "bib": {
+        "citation_key": "archimedes_methodus"
+      },
+      "labels": [
+        "cite-archimedes:methodus"
+      ]
+    },
+    "sources/the_method/heiberg-1907": {
+      "id": "sources/the_method/heiberg-1907",
+      "docname": "sources/the_method/heiberg-1907",
+      "type": "source_record",
+      "title": "Eine neue Archimedeshandschrift",
+      "url": "https://geometor.github.io/archimedes/sources/the_method/heiberg-1907.html",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "[heiberg:1907] — Johan Ludvig Heiberg, Eine neue Archimedeshandschrift (Hermes: Zeitschrift für classische Philologie 42 (1907), pp. 235–303). Editio princeps of the Greek text of Archimedes’ Method deciphered…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image_alt": "Eine neue Archimedeshandschrift",
+      "facets": {
+        "author": "[heiberg:1907]",
+        "year": "1906",
+        "year_sort": 1906,
+        "year_display": "1906",
+        "edition_year": "1907"
+      },
+      "bib": {
+        "citation_key": "heiberg_1907"
+      },
+      "labels": [
+        "cite-heiberg:1907"
+      ]
+    },
+    "sources/the_method/index": {
+      "id": "sources/the_method/index",
+      "docname": "sources/the_method/index",
+      "type": "source_record",
+      "title": "The Method of Mechanical Theorems — Sources & Build",
+      "url": "https://geometor.github.io/archimedes/sources/the_method/",
+      "kicker": "GEOMETOR • archimedes",
+      "description": "Deciphered by J. L. Heiberg from the erased Constantinople Palimpsest, revealing Archimedes’ private letter to Eratosthenes on how slicing solids into indivisible lines.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
+      "image": "https://geometor.github.io/archimedes/_static/figures/fig_method_lever.svg",
+      "image_alt": "The Method of Mechanical Theorems — Sources & Build",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-250",
+        "year_sort": -250,
+        "year_label": "ca. 250 BCE",
+        "year_display": "ca. 250 BCE"
+      },
+      "labels": [
+        "sources-the-method"
       ]
     },
     "sphere_and_spirals/conoids_spheroids": {
@@ -3244,22 +3406,29 @@
     "unit-quadrature-of-parabola-en": "quadrature_of_the_parabola/index",
     "unit-quadrature-of-parabola-notes": "quadrature_of_the_parabola/notes",
     "unit-quadrature-of-parabola-summary": "quadrature_of_the_parabola/summary",
-    "cite-archimedes:conoids-and-spheroids": "sources/archimedes-conoids-and-spheroids",
-    "cite-archimedes:equilibrium-of-planes:i-7": "sources/archimedes-equilibrium-of-planes-i-7",
-    "cite-archimedes:liber-assumptorum": "sources/archimedes-liber-assumptorum",
-    "cite-archimedes:methodus": "sources/archimedes-methodus",
-    "cite-archimedes:quadrature-of-parabola": "sources/archimedes-quadrature-of-parabola",
-    "cite-archimedes:sphere-and-cylinder": "sources/archimedes-sphere-and-cylinder",
-    "cite-archimedes:sphere-and-cylinder:ii-2": "sources/archimedes-sphere-and-cylinder-ii-2",
+    "sources-arenarius": "sources/arenarius/index",
+    "cite-archimedes:liber-assumptorum": "sources/book_of_lemmas/archimedes-liber-assumptorum",
+    "sources-book-of-lemmas": "sources/book_of_lemmas/index",
+    "cite-archimedes:equilibrium-of-planes:i-7": "sources/equilibrium_of_planes/archimedes-equilibrium-of-planes-i-7",
+    "sources-equilibrium-of-planes": "sources/equilibrium_of_planes/index",
     "cite-euclid:elements": "sources/euclid-elements",
     "cite-eutocius:in-archimedem": "sources/eutocius-in-archimedem",
     "source-heath-1897-archimedes": "sources/heath-1897-archimedes",
-    "cite-heiberg:1907": "sources/heiberg-1907",
     "cite-heron:metrica": "sources/heron-metrica",
     "cite-hilbert:1899": "sources/hilbert-1899",
     "sources": "sources/index",
+    "sources-measurement-of-a-circle": "sources/measurement_of_a_circle/index",
     "cite-pappus:synagoge:viii": "sources/pappus-synagoge-viii",
     "cite-proclus:in-euclidem": "sources/proclus-in-euclidem",
+    "cite-archimedes:quadrature-of-parabola": "sources/quadrature_of_the_parabola/archimedes-quadrature-of-parabola",
+    "sources-quadrature-of-the-parabola": "sources/quadrature_of_the_parabola/index",
+    "cite-archimedes:conoids-and-spheroids": "sources/sphere_and_spirals/archimedes-conoids-and-spheroids",
+    "cite-archimedes:sphere-and-cylinder": "sources/sphere_and_spirals/archimedes-sphere-and-cylinder",
+    "cite-archimedes:sphere-and-cylinder:ii-2": "sources/sphere_and_spirals/archimedes-sphere-and-cylinder-ii-2",
+    "sources-sphere-and-spirals": "sources/sphere_and_spirals/index",
+    "cite-archimedes:methodus": "sources/the_method/archimedes-methodus",
+    "cite-heiberg:1907": "sources/the_method/heiberg-1907",
+    "sources-the-method": "sources/the_method/index",
     "works-sphere-spirals-conoids": "sphere_and_spirals/index",
     "unit-sphere-spirals-conoids-en": "sphere_and_spirals/index",
     "unit-sphere-spirals-conoids-notes": "sphere_and_spirals/notes",
