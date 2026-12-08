@@ -14,6 +14,7 @@
 :kicker: Liber Assumptorum · Thābit ibn Qurra · Heath 1897 · 15 Propositions
 :description: Fifteen planar geometric gems preserved in Arabic by Thābit ibn Qurra, including the shoemaker's knife (Arbelos), Archimedes' Twin Circles, the Salinon, neusis angle trisection.
 :card_image: _static/figures/fig_arbelos_twins.svg
+:media_style: vector
 
 .. _works-book-of-lemmas:
 .. _unit-book-of-lemmas-en:

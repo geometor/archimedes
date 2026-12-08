@@ -14,6 +14,7 @@
 :kicker: Heiberg I–II & Heath 1897 · 4 Treatises
 :description: Unites Archimedes' grand Dositheus treatises: the surface and volume of the sphere (the 2:3 Tomb Theorem), tangent rectification.
 :card_image: _static/figures/fig_sphere_cylinder.svg
+:media_style: vector
 
 .. _works-sphere-spirals-conoids:
 .. _unit-sphere-spirals-conoids-en:

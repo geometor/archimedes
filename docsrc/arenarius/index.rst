@@ -14,6 +14,7 @@
 :kicker: Heiberg II · Pappus V.19 · Heath 1897
 :description: Preserves Aristarchus's heliocentric universe and Archimedes' myriad-octad number system for counting grains of sand.
 :card_image: _static/figures/fig_semi_regular_solids.svg
+:media_style: vector
 
 .. _works-semi-regular-solids-arenarius:
 .. _unit-semi-regular-solids-arenarius-en:

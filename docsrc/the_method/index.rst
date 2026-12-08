@@ -14,6 +14,7 @@
 :kicker: Constantinople Palimpsest · Heiberg 1907 · Heath 1912 · 15 Propositions
 :description: Deciphered by J. L. Heiberg from the erased Constantinople Palimpsest, revealing Archimedes' private letter to Eratosthenes on how slicing solids into indivisible lines.
 :card_image: _static/figures/fig_method_lever.svg
+:media_style: vector
 
 .. _works-method-of-mechanical-theorems:
 .. _unit-method-of-mechanical-theorems-en:
