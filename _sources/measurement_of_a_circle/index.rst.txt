@@ -14,6 +14,7 @@
 :kicker: Heiberg I & Heath 1897 · 3 Propositions
 :description: Proves by double exhaustion that a circle equals the right triangle on its circumference and radius.
 :card_image: _static/figures/fig_circle_96gon.svg
+:media_style: vector
 
 .. _works-measurement-of-a-circle:
 .. _unit-measurement-of-a-circle-en:

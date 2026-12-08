@@ -14,6 +14,7 @@
 :kicker: Heiberg II & Heath 1897 · Epistle · 24 Propositions
 :description: Establishes that the area of a parabolic segment is four-thirds of its inscribed triangle, proved first by mechanical balance.
 :card_image: _static/figures/fig_parabola_exhaustion.svg
+:media_style: vector
 
 .. _works-quadrature-of-parabola:
 .. _unit-quadrature-of-parabola-en:

@@ -43,6 +43,7 @@
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image": "https://geometor.github.io/archimedes/_static/figures/fig_semi_regular_solids.svg",
       "image_alt": "The Sand-Reckoner & Semi-Regular Solids",
+      "media_style": "vector",
       "facets": {
         "author": "Archimedes of Syracuse",
         "year": "-250",
@@ -360,6 +361,7 @@
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image": "https://geometor.github.io/archimedes/_static/figures/fig_arbelos_twins.svg",
       "image_alt": "Book of Lemmas",
+      "media_style": "vector",
       "facets": {
         "author": "Archimedes of Syracuse",
         "year": "-250",
@@ -952,6 +954,7 @@
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image": "https://geometor.github.io/archimedes/_static/figures/fig_triangle_centroid.svg",
       "image_alt": "On the Equilibrium of Planes",
+      "media_style": "vector",
       "facets": {
         "author": "Archimedes of Syracuse",
         "year": "-250",
@@ -1278,6 +1281,7 @@
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image": "https://geometor.github.io/archimedes/_static/figures/fig_circle_96gon.svg",
       "image_alt": "Measurement of a Circle",
+      "media_style": "vector",
       "facets": {
         "author": "Archimedes of Syracuse",
         "year": "-250",
@@ -2048,6 +2052,7 @@
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image": "https://geometor.github.io/archimedes/_static/figures/fig_parabola_exhaustion.svg",
       "image_alt": "Quadrature of the Parabola",
+      "media_style": "vector",
       "facets": {
         "author": "Archimedes of Syracuse",
         "year": "-250",
@@ -2639,7 +2644,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/archimedes/sources/",
       "kicker": "GEOMETOR • archimedes",
-      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description": "Primary archival witnesses and critical editions underlying the works in this archive.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image_alt": "Sources",
@@ -2971,6 +2976,7 @@
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image": "https://geometor.github.io/archimedes/_static/figures/fig_sphere_cylinder.svg",
       "image_alt": "Sphere and Cylinder, Spirals & Conoids",
+      "media_style": "vector",
       "facets": {
         "author": "Archimedes of Syracuse",
         "year": "-250",
@@ -3078,6 +3084,7 @@
       "emblem": "https://geometor.github.io/archimedes/_static/medallion.svg",
       "image": "https://geometor.github.io/archimedes/_static/figures/fig_method_lever.svg",
       "image_alt": "The Method of Mechanical Theorems",
+      "media_style": "vector",
       "facets": {
         "author": "Archimedes of Syracuse",
         "year": "-250",

@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=7a4e6df1" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -85,6 +85,9 @@
           <a href="../bibliography/index.html"  >Bibliography</a>
         </li>
         <li>
+          <a href="../glossary.html"  >Glossary</a>
+        </li>
+        <li>
           <a href="../about/index.html"  >About</a>
         </li>
         <li>
@@ -134,16 +137,17 @@
         <h2>Architectural Argument<a class="headerlink" href="#architectural-argument" title="Link to this heading">¶</a></h2>
         <p>Although briefest among the extant works of <a class="person-ref" id="occ-person-archimedes-1" href="../people/archimedes.html" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BC): Supreme geometer and founder of mathematical mechanics &amp; hydrostatics">Archimedes</a>, <em>Measurement of a Circle</em> (<em>Κύκλου μέτρησις</em>) accomplishes two revolutions in Greek geometry:</p>
         <ol class="arabic">
-        <li><p><strong>Equivalence of Rectification and Quadrature (Prop. 1)</strong>: Where <a class="person-ref" id="occ-person-euclid-1" href="../people/euclid.html" data-person="euclid" title="Euclid of Alexandria (fl. c. 300 BC): Author of the Elements &amp; Conics">Euclid</a> in <span class="justification" data-ref-target="XII.2" title="XII.2">Elements XII. 2</span> (<a class="citation-ref" id="occ-cite-euclid-elements-1" href="../sources/euclid-elements.html" data-cite="euclid:elements" title="[euclid:elements] — Elements (Στοιχεῖα, Books I–XIII) (ca. 300 BCE): [euclid:elements] — Euclid of Alexandria, Elements (Στοιχεῖα, Books I–XIII) (Heath ed. 1908 (geometor/euclid &amp; geometor/elements)).…">euclid:elements</a>) proved only the <em>proportionality</em> of two circles to the squares on their diameters (<span class="geom-eq-marker" data-assert-equal="C_1 : C_2 = d_1^2 : d_2^2" hidden></span>), Archimedes establishes an <em>exact areal identity</em> between a curved boundary and a rectilinear figure: the circle equals the right-angled triangle whose legs are the radius <span class="geom-eq-marker" data-assert-equal="r" hidden></span> and the circumference <span class="geom-eq-marker" data-assert-equal="C" hidden></span>. Every question of circular area is thereby reduced to a single one-dimensional ratio <span class="geom-eq-marker" data-assert-equal="C : d" hidden></span>.</p></li>
+        <li><p><strong>Equivalence of Rectification and Quadrature (Prop. 1)</strong>: Where <a class="person-ref" id="occ-person-euclid-1" href="../people/euclid.html" data-person="euclid" title="Euclid of Alexandria (fl. c. 300 BC): Author of the Elements &amp; Conics">Euclid</a> in <span class="justification justification-inline" data-ref-target="XII.2" title="XII.2">Elements XII. 2</span> (<a class="citation-ref" id="occ-cite-euclid-elements-1" href="../sources/euclid-elements.html" data-cite="euclid:elements" title="[euclid:elements] — Elements (Στοιχεῖα, Books I–XIII) (ca. 300 BCE): [euclid:elements] — Euclid of Alexandria, Elements (Στοιχεῖα, Books I–XIII) (Heath ed. 1908 (geometor/euclid &amp; geometor/elements)).…">euclid:elements</a>) proved only the <em>proportionality</em> of two circles to the squares on their diameters (<span class="geom-eq-marker" data-assert-equal="C_1 : C_2 = d_1^2 : d_2^2" hidden></span>), Archimedes establishes an <em>exact areal identity</em> between a curved boundary and a rectilinear figure: the circle equals the right-angled triangle whose legs are the radius <span class="geom-eq-marker" data-assert-equal="r" hidden></span> and the circumference <span class="geom-eq-marker" data-assert-equal="C" hidden></span>. Every question of circular area is thereby reduced to a single one-dimensional ratio <span class="geom-eq-marker" data-assert-equal="C : d" hidden></span>.</p></li>
         <li><p><strong>Algorithmic Rational Interval Arithmetic (Prop. 3)</strong>: Starting from the regular hexagon (<span class="geom-eq-marker" data-assert-equal="\angle = 30^\circ" hidden></span>) and two extraordinary rational bounds for <span class="geom-eq-marker" data-assert-equal="\sqrt{3}" hidden></span>:</p>
         <div class="math notranslate nohighlight">
         \[\frac{265}{153} &lt; \sqrt{3} &lt; \frac{1351}{780}, \qquad \left(265^2 - 3\cdot 153^2 = -2, \quad 1351^2 - 3\cdot 780^2 = +1\right),\]</div>
-        <p>Archimedes iterates four half-angle recurrences (<span class="geom-eq-marker" data-assert-equal="6 \to 12 \to 24 \to 48 \to 96" hidden></span> sides) using only <span class="justification" data-ref-target="VI.3" title="VI.3">Eucl. VI. 3</span> (angle bisector) and <span class="justification" data-ref-target="I.47" title="I.47">Eucl. I. 47</span> (Pythagoras), systematically rounding every square root <em>downward</em> in the circumscribed recurrence and <em>upward</em> in the inscribed recurrence so that the inequalities remain 100% rigorous at every step.</p>
+        <p>Archimedes iterates four half-angle recurrences (<span class="geom-eq-marker" data-assert-equal="6 \to 12 \to 24 \to 48 \to 96" hidden></span> sides) using only <span class="justification justification-inline" data-ref-target="VI.3" title="VI.3">Eucl. VI. 3</span> (angle bisector) and <span class="justification justification-inline" data-ref-target="I.47" title="I.47">Eucl. I. 47</span> (Pythagoras), systematically rounding every square root <em>downward</em> in the circumscribed recurrence and <em>upward</em> in the inscribed recurrence so that the inequalities remain 100% rigorous at every step.</p>
         </li>
         </ol>
         </section>
         <section class="level-2" id="step-by-step-96-gon-bisection-ledger">
         <h2>Step-by-Step 96-Gon Bisection Ledger<a class="headerlink" href="#step-by-step-96-gon-bisection-ledger" title="Link to this heading">¶</a></h2>
+        <div class="table-wrap docutils container">
         <table class="docutils align-default">
         <colgroup>
         <col style="width: 14.0%" />
@@ -186,6 +190,7 @@
         </tr>
         </tbody>
         </table>
+        </div>
         </section>
         </section>
 
@@ -301,7 +306,6 @@
       <ul>
         <li><a href="../usage/index.html"  >Usage</a></li>
         <li><a href="../concordance/index.html"  >Concordance</a></li>
-        <li><a href="../glossary.html"  >Glossary</a></li>
         <li><a href="https://github.com/geometor/archimedes" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://github.com/geometor/archimedes/issues" target="_blank" rel="noopener">Support</a></li>
       </ul>
@@ -323,6 +327,7 @@
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

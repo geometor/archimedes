@@ -14,6 +14,7 @@
 :kicker: Heiberg II & Heath 1897 · 2 Books · 25 Propositions
 :description: Grounds theoretical statics in seven postulates, proves the Law of the Lever for commensurable and incommensurable magnitudes.
 :card_image: _static/figures/fig_triangle_centroid.svg
+:media_style: vector
 
 .. _works-equilibrium-of-planes:
 .. _unit-equilibrium-of-planes-en:
